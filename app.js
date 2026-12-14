@@ -314,6 +314,18 @@ function matches(input, answer) {
 }
 
 /* ---------- the question card ---------- */
+const slotBags = {};
+function dealSlot(n) {
+  let bag = slotBags[n];
+  if (!bag || !bag.length) {
+    bag = slotBags[n] = shuffle(Array.from({ length: n * 2 }, (_, i) => i % n));
+    // Never let a new bag begin with the slot the last one ended on.
+    if (bag.length > 1 && bag[bag.length - 1] === slotBags['last' + n]) bag.reverse();
+  }
+  const slot = bag.pop();
+  slotBags['last' + n] = slot;
+  return slot;
+}
 function askQ(host, q, o = {}) {
   return new Promise((resolve) => {
     const typed = S.recall && !o.forceMC;
@@ -354,7 +366,10 @@ function askQ(host, q, o = {}) {
       later(() => { if (tok === navTok && !done) input.focus({ preventScroll: true }); }, 60);
       if (o.timer) tId = later(() => { if (tok === navTok) check(true); }, o.timer * 1000);
     } else {
-      const opts = shuffle([q.a, ...shuffle(q.d).slice(0, (o.choices || 4) - 1)]);
+      // The right answer's slot is dealt from a shuffled bag of positions, so every slot comes up equally
+      // often and the answer cannot sit in the same place for a long run.
+      const opts = shuffle(q.d).slice(0, (o.choices || 4) - 1);
+      opts.splice(dealSlot(opts.length + 1), 0, q.a);
       const btns = opts.map((t, i) => h('button', { class: 'opt', onclick: () => choose(i) }, h('kbd', {}, i + 1), h('span', {}, t)));
       const choose = (i, timeout) => {
         if (done) return; done = true; clearTimeout(tId);
