@@ -437,15 +437,16 @@ VIEWS.home = () => {
   if (nextU < 0) nextU = 0;
   const three = [
     ['daily', undefined, 'Daily Seven', 'sun', 'seven', !!d, d ? (d.p ? sum(d.p).toLocaleString() + ' pts' : d.r.filter(Boolean).length + ' of 7') : run ? 'Resume' : 'Play'],
-    ['fourfold', 'daily', 'Fourfold', 'four', 'four', !!(ff && ff.over), ff && ff.over ? (ff.won ? (ff.lives === 4 ? 'Perfect' : 'Solved') : 'Missed') : ff ? 'Resume' : 'Play'],
-    ['namesake', 'daily', 'Namesake', 'letters', 'name', !!(ns && ns.over), ns && ns.over ? (ns.won ? ns.g.length + ' of 6' : 'Missed') : ns ? 'Resume' : 'Play'],
+    ['fourfold', 'daily', 'Fourfold', 'four', 'four', !!(ff && ff.over), ff && ff.over ? ptsFour(ff).toLocaleString() + ' pts' : ff ? 'Resume' : 'Play'],
+    ['namesake', 'daily', 'Namesake', 'letters', 'name', !!(ns && ns.over), ns && ns.over ? ptsName(ns).toLocaleString() + ' pts' : ns ? 'Resume' : 'Play'],
   ];
-  const doneN = three.filter((x) => x[5]).length;
+  const doneN = three.filter((x) => x[5]).length; const office = officeTotal(t);
   add(
-    h('div', { class: 'trihead' }, h('h3', {}, 'The Trinity'), h('span', {}, doneN === 3 ? 'All three done today' : `${dayLabel()} · ${doneN} of 3 done`)),
+    h('div', { class: 'trihead' }, h('h3', {}, 'The Daily Office'), h('span', {}, doneN === 3 ? 'All three done today' : `${dayLabel()} · ${doneN} of 3 done`)),
     h('div', { class: 'tri' }, three.map(([view, arg, name, ic, cls, done, label]) => h('button', { class: 'tcard ' + cls + (done ? ' done' : ''), onclick: () => go(view, arg) },
       done ? h('span', { class: 'tick' }, icon('check', 16)) : null, h('span', { class: 'ti' }, icon(ic, 30)), h('b', {}, name), h('span', { class: 'tgo' }, label)))),
-    doneN ? h('button', { class: 'sharebar', onclick: (e) => sendShare(shareAll(), e.currentTarget) }, doneN === 3 ? 'Share today’s results' : 'Share what you’ve done so far') : h('p', { class: 'trinote' }, 'The same three for everyone, once a day.'),
+    h('div', { class: 'office' }, h('div', {}, h('small', {}, doneN === 3 ? 'Today’s score' : doneN ? `Today’s score so far` : 'Today’s score'), h('b', {}, office.total.toLocaleString())),
+      doneN ? h('button', { class: 'btn', onclick: (e) => sendShare(shareAll(), e.currentTarget) }, 'Share') : h('span', {}, 'The same three for everyone, once a day. Best possible: 19,200.')),
     h('button', { class: 'hero', 'aria-label': 'See all ranks', onclick: () => go('ranks') }, mascot(n >= GOAL ? 'happy' : 'idle', 96),
       h('div', { class: 'herotext' }, h('div', { class: 'lvl' }, 'Level ' + lv.l), h('h1', {}, lv.title),
         h('div', { class: 'meter' }, h('i', { style: `width:${Math.max(3, lv.f * 100)}%` })), h('small', {}, `${lv.left} points to level ${lv.l + 1} · see all ranks`))),
@@ -583,14 +584,28 @@ const triDay = (t) => { S.tri = S.tri || {}; return (S.tri[t] = S.tri[t] || {});
 const dayLabel = () => new Date().toLocaleDateString(undefined, { month: 'short', day: 'numeric' });
 const sum = (a) => (a || []).reduce((x, y) => x + y, 0);
 const SQ = { ok: '\u{1F7E9}', no: '\u{1F7E5}', y: '\u{1F7E8}', b: '⬛', g4: ['\u{1F7E6}', '\u{1F7E9}', '\u{1F7E8}', '\u{1F7EA}'] };
+// Fourfold starts at 4,000 and loses 1,000 for each wrong guess. Namesake pays 4,000 for the word in one or two
+// guesses, then 3,000, 2,000, 1,000 and 500. An unsolved puzzle scores nothing.
+const NS_PTS = [4000, 4000, 3000, 2000, 1000, 500];
+const ptsFour = (f) => (f && f.won ? 1000 * f.lives : 0);
+const ptsName = (n) => (n && n.won ? NS_PTS[n.g.length - 1] || 0 : 0);
+const ptsSeven = (d) => (d && d.p ? sum(d.p) : 0);
+const pts = (n) => n.toLocaleString() + ' points';
+function officeTotal(t = dateKey()) {
+  const tri = triDay(t); const d = S.daily[t];
+  const done = [!!d, !!(tri.ff && tri.ff.over), !!(tri.ns && tri.ns.over)];
+  return { done, n: done.filter(Boolean).length, total: ptsSeven(d) + (done[1] ? ptsFour(tri.ff) : 0) + (done[2] ? ptsName(tri.ns) : 0) };
+}
 const shareSeven = (d) => `Canon Daily Seven · ${dayLabel()}\n${d.p ? sum(d.p).toLocaleString() + ' points · ' : ''}${d.r.filter(Boolean).length}/7\n${d.r.map((m) => (m ? SQ.ok : SQ.no)).join('')}`;
-const shareFour = (f) => `Canon Fourfold · ${dayLabel()}\n${f.won ? (f.lives === 4 ? 'Solved, no mistakes' : `Solved, ${4 - f.lives} mistake${f.lives === 3 ? '' : 's'}`) : 'Not solved'}\n${f.rows.map((r) => r.map((g) => SQ.g4[g]).join('')).join('\n')}`;
-const shareName = (n) => `Canon Namesake · ${dayLabel()}\n${n.won ? n.g.length : 'X'}/6\n${n.g.map((g) => nsScore(g, dailyWord().w).map((c) => (c === 'g' ? SQ.ok : c === 'y' ? SQ.y : SQ.b)).join('')).join('\n')}`;
+const shareFour = (f) => `Canon Fourfold · ${dayLabel()}\n${pts(ptsFour(f))} · ${f.won ? (f.lives === 4 ? 'Solved, no mistakes' : `Solved, ${4 - f.lives} mistake${f.lives === 3 ? '' : 's'}`) : 'Not solved'}\n${f.rows.map((r) => r.map((g) => SQ.g4[g]).join('')).join('\n')}`;
+const shareName = (n) => `Canon Namesake · ${dayLabel()}\n${pts(ptsName(n))} · ${n.won ? n.g.length : 'X'}/6\n${n.g.map((g) => nsScore(g, dailyWord().w).map((c) => (c === 'g' ? SQ.ok : c === 'y' ? SQ.y : SQ.b)).join('')).join('\n')}`;
 function shareAll() {
   const t = dateKey(); const tri = triDay(t); const out = [];
   if (S.daily[t]) out.push(shareSeven(S.daily[t]));
   if (tri.ff && tri.ff.over) out.push(shareFour(tri.ff));
   if (tri.ns && tri.ns.over) out.push(shareName(tri.ns));
+  const o = officeTotal(t);
+  if (o.n > 1) out.unshift(`Canon Daily Office · ${dayLabel()}\n${pts(o.total)}${o.n < 3 ? ` (${o.n} of 3 played)` : ''}`);
   return out.join('\n\n');
 }
 function sendShare(text, btn) {
@@ -826,10 +841,10 @@ VIEWS.fourfold = (mode) => {
   // The daily puzzle keeps its state, so leaving and coming back changes nothing.
   const F = (day && day.ff) || { rows: [], solved: [], lives: 4, tried: [], over: false, won: false };
   let tiles = shuffle(gs.flatMap((g, gi) => g.items.map((t) => ({ t, gi }))), r || Math.random).filter((x) => !F.solved.includes(x.gi));
-  const sel = new Set(); let note = F.over ? (F.won ? 'Solved. A new one arrives tomorrow.' : 'Here is how they sort. A new one arrives tomorrow.') : daily ? 'Today’s puzzle, the same for everyone.' : 'Find four groups of four.';
+  const sel = new Set(); let note = F.over ? (F.won ? `Solved for ${pts(ptsFour(F))}. A new one arrives tomorrow.` : 'Here is how they sort. A new one arrives tomorrow.') : daily ? 'Today’s puzzle, the same for everyone.' : 'Find four groups of four.';
   const keep = () => { if (day) { day.ff = F; save(); } };
   const draw = (shake) => {
-    st.status.replaceChildren('Mistakes left', h('span', { class: 'lives' }, [0, 1, 2, 3].map((i) => h('i', { class: i < F.lives ? '' : 'gone' }))));
+    st.status.replaceChildren(h('b', {}, (F.over ? ptsFour(F) : 1000 * F.lives).toLocaleString()), ' pts ', h('span', { class: 'lives' }, [0, 1, 2, 3].map((i) => h('i', { class: i < F.lives ? '' : 'gone' }))));
     st.host.replaceChildren(
       F.solved.map((gi) => h('div', { class: 'solved', style: '--c:' + gs[gi].color }, h('b', {}, gs[gi].title), h('span', {}, gs[gi].items.join(', ')))),
       h('div', { class: 'grid4' }, tiles.map((x) => h('button', { class: 'tile' + (sel.has(x) ? ' sel' : '') + (shake && sel.has(x) ? ' shake' : ''), onclick: () => { if (F.over) return; if (sel.has(x)) sel.delete(x); else if (sel.size < 4) sel.add(x); note = ''; draw(); } }, x.t))),
@@ -852,8 +867,8 @@ VIEWS.fourfold = (mode) => {
     F.rows.push(picks.map((x) => x.gi));
     if (gi >= 0) {
       F.solved.push(gi); tiles = tiles.filter((x) => x.gi !== gi); sel.clear();
-      note = tiles.length ? 'Yes.' : `Solved with ${4 - F.lives} mistake${F.lives === 3 ? '' : 's'}.`;
       if (!tiles.length) finish(true);
+      note = tiles.length ? 'Yes.' : `Solved with ${4 - F.lives} mistake${F.lives === 3 ? '' : 's'}: ${pts(ptsFour(F))}.`;
       keep(); return draw();
     }
     F.tried.push(key); F.lives--;
@@ -907,14 +922,14 @@ VIEWS.namesake = (mode) => {
   const draw = () => {
     const ks = keyState();
     const open = (i) => N.over || i === 0 || guesses.length >= i * 2;
-    st.status.textContent = `${L} letters · ${guesses.length} of ${MAX}`;
+    st.status.textContent = N.over ? pts(ptsName(N)) : `Guess ${guesses.length + 1} of ${MAX} · worth ${NS_PTS[guesses.length].toLocaleString()}`;
     st.host.replaceChildren(
       h('ul', { class: 'clues' }, W.clues.map((c, i) => h('li', { class: open(i) ? '' : 'lock' }, open(i) ? c : `Another clue after guess ${i * 2}`))),
       h('div', { class: 'wrows', style: '--n:' + L }, Array.from({ length: MAX }, (_, r) => {
         const g = guesses[r]; const res = g ? score(g) : null; const text = g || (r === guesses.length && !N.over ? cur : '');
         return h('div', { class: 'wrow' }, Array.from({ length: L }, (_, i) => h('i', { class: res ? res[i] : text[i] ? 'cur' : '' }, text[i] || '')));
       })),
-      h('div', { class: 'msg' }, N.over ? (N.won ? `Yes: ${word}.` : `It was ${word}.`) + (W.ref ? ' ' + W.ref : '') + (daily ? ' A new word arrives tomorrow.' : '') : note || (daily && !guesses.length ? 'Today’s word, the same for everyone.' : '')),
+      h('div', { class: 'msg' }, N.over ? (N.won ? `Yes: ${word}, for ${pts(ptsName(N))}.` : `It was ${word}.`) + (W.ref ? ' ' + W.ref : '') + (daily ? ' A new word arrives tomorrow.' : '') : note || (daily && !guesses.length ? 'Today’s word, the same for everyone.' : '')),
       N.over ? h('div', { class: 'row', style: 'justify-content:center' },
         daily ? h('button', { class: 'btn primary', onclick: (e) => sendShare(shareName(N), e.currentTarget) }, 'Share result') : null,
         h('button', { class: 'btn' + (daily ? '' : ' primary'), onclick: () => go('namesake') }, daily ? 'Play more' : 'Next word'), h('button', { class: 'btn', onclick: () => go('home') }, 'Home'))
