@@ -401,7 +401,7 @@ const MODES = [
   ['inorder', 'In Order', 'Sort the sequence', 'order', 4],
   ['review', 'Review', 'Misses come back', 'review', 2],
 ];
-const RANKS = ['Seeker', 'Hearer', 'Reader', 'Student', 'Disciple', 'Scribe', 'Teacher', 'Elder', 'Sage', 'Master'];
+const RANKS = ['Seeker', 'Hearer', 'Reader', 'Student', 'Disciple', 'Scribe', 'Teacher', 'Elder', 'Sage', 'Apostle'];
 function rank() {
   const l = Math.floor(Math.sqrt(S.xp / 60)) + 1;
   const a = 60 * (l - 1) ** 2, b = 60 * l * l;
