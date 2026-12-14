@@ -538,8 +538,9 @@ VIEWS.review = () => {
 /* ---------- daily seven ---------- */
 VIEWS.daily = () => {
   const t = dateKey();
-  const plan = [[1, 1, 2, 2, 2, 2, 2], [2, 2, 2, 3, 3, 3, 3], [2, 2, 3, 3, 3, 4, 4], [3, 3, 3, 3, 4, 4, 4]][S.level];
-  const r = rng(hash(t + ':' + S.level));
+  // The same seven for everyone, whatever their settings: one beginner, four easy, one medium, one hard.
+  const plan = [1, 2, 2, 2, 2, 3, 4];
+  const r = rng(hash('daily:' + t));
   const pool = D.questions.slice().sort((a, b) => (a.id < b.id ? -1 : 1));
   const qs = []; const usedSec = new Set();
   for (const d of plan) {
@@ -550,7 +551,7 @@ VIEWS.daily = () => {
     const q = c[Math.floor(r() * c.length)];
     qs.push(q); usedSec.add(q.sec); if (usedSec.size === 8) usedSec.clear();
   }
-  const share = (marks) => `Canon Daily Seven ${t}\n${LEVELS[S.level].name}: ${marks.filter(Boolean).length}/7\n${marks.map((m) => (m ? '\u{1F7E9}' : '\u{1F7E5}')).join('')}`;
+  const share = (marks) => `Canon Daily Seven ${t}\n${marks.filter(Boolean).length}/7\n${marks.map((m) => (m ? '\u{1F7E9}' : '\u{1F7E5}')).join('')}`;
   const copy = (marks, btn) => navigator.clipboard && navigator.clipboard.writeText(share(marks)).then(() => (btn.textContent = 'Copied'));
   const actions = (marks) => [['Home', () => go('home')], ['Copy result', (e) => copy(marks, e.target)], ['Free play', () => go('free')]];
   const d = S.daily[t];
