@@ -408,6 +408,27 @@ function rank() {
   return { l, title: RANKS[Math.min(RANKS.length - 1, Math.floor((l - 1) / 2))], f: (S.xp - a) / (b - a), left: b - S.xp };
 }
 const GOAL = 20;
+// A new rank every two levels; level l starts at 60 * (l - 1) squared points.
+const rankAt = (i) => 60 * (2 * i) ** 2;
+VIEWS.ranks = () => {
+  const st = stage('Ranks', () => go(curView));
+  const lv = rank(); const cur = Math.min(RANKS.length - 1, Math.floor((lv.l - 1) / 2));
+  const next = cur < RANKS.length - 1 ? rankAt(cur + 1) : null;
+  st.host.replaceChildren(
+    h('div', { class: 'card rankhead' }, mascot('happy', 84),
+      h('div', {}, h('div', { class: 'lvl' }, 'Level ' + lv.l), h('h2', {}, RANKS[cur]),
+        h('p', {}, next ? `${(next - S.xp).toLocaleString()} points to ${RANKS[cur + 1]}, at level ${2 * cur + 3}` : 'The highest rank. Levels keep counting.'))),
+    h('div', { class: 'ranks' }, RANKS.map((name, i) => {
+      const from = rankAt(i); const to = i < RANKS.length - 1 ? rankAt(i + 1) : null;
+      const f = i < cur ? 1 : i > cur ? 0 : to ? (S.xp - from) / (to - from) : 1;
+      return h('div', { class: 'rk' + (i < cur ? ' done' : i === cur ? ' cur' : '') },
+        h('span', { class: 'rn' }, i < cur ? icon('check', 18) : i + 1),
+        h('div', {}, h('b', {}, name), h('small', {}, `Levels ${2 * i + 1}${to ? ' and ' + (2 * i + 2) : ' and up'} · from ${from.toLocaleString()} points`),
+          i === cur && to ? h('div', { class: 'meter gold' }, h('i', { style: `width:${Math.max(3, f * 100)}%` })) : null),
+        i === cur ? h('span', { class: 'here' }, 'YOU') : i > cur ? h('span', { class: 'need' }, (from - S.xp).toLocaleString() + ' to go') : null);
+    })),
+    h('p', { class: 'hint', style: 'text-align:center;margin-top:14px' }, 'A right answer earns 5 points for a beginner question, 10 for easy, 15 for medium and 20 for hard. Games add bonuses.'));
+};
 VIEWS.home = () => {
   const t = dateKey(); const d = S.daily[t]; const lv = rank(); const n = S.days[t] || 0;
   const tri = triDay(t); const ff = tri.ff; const ns = tri.ns;
@@ -425,9 +446,9 @@ VIEWS.home = () => {
     h('div', { class: 'tri' }, three.map(([view, arg, name, ic, cls, done, label]) => h('button', { class: 'tcard ' + cls + (done ? ' done' : ''), onclick: () => go(view, arg) },
       done ? h('span', { class: 'tick' }, icon('check', 16)) : null, h('span', { class: 'ti' }, icon(ic, 30)), h('b', {}, name), h('span', { class: 'tgo' }, label)))),
     doneN ? h('button', { class: 'sharebar', onclick: (e) => sendShare(shareAll(), e.currentTarget) }, doneN === 3 ? 'Share today’s results' : 'Share what you’ve done so far') : h('p', { class: 'trinote' }, 'The same three for everyone, once a day.'),
-    h('div', { class: 'hero' }, mascot(n >= GOAL ? 'happy' : 'idle', 96),
+    h('button', { class: 'hero', 'aria-label': 'See all ranks', onclick: () => go('ranks') }, mascot(n >= GOAL ? 'happy' : 'idle', 96),
       h('div', { class: 'herotext' }, h('div', { class: 'lvl' }, 'Level ' + lv.l), h('h1', {}, lv.title),
-        h('div', { class: 'meter' }, h('i', { style: `width:${Math.max(3, lv.f * 100)}%` })), h('small', {}, `${lv.left} points to level ${lv.l + 1}`))),
+        h('div', { class: 'meter' }, h('i', { style: `width:${Math.max(3, lv.f * 100)}%` })), h('small', {}, `${lv.left} points to level ${lv.l + 1} · see all ranks`))),
     h('div', { class: 'goal' }, h('b', {}, n >= GOAL ? 'Daily goal met' : 'Daily goal'), h('div', { class: 'meter gold' }, h('i', { style: `width:${Math.min(100, (n / GOAL) * 100)}%` })), h('span', {}, `${n}/${GOAL}`)),
     h('h3', { class: 'sect' }, 'Additional Games'),
     h('button', { class: 'banner road', onclick: () => go('lesson', nextU) }, h('span', { class: 'bi' }, icon('road', 30)),
@@ -957,6 +978,7 @@ VIEWS.progress = () => {
   const io = h('textarea', { placeholder: 'Paste a backup here, then press Restore', spellcheck: 'false' });
   add(
     h('div', { class: 'brand' }, h('h1', {}, 'Progress')),
+    h('button', { class: 'setpill', style: 'margin:10px 0 0', onclick: () => go('ranks') }, icon('crown', 18), `Level ${rank().l} · ${rank().title} · see all ranks`),
     h('div', { class: 'stats4', style: 'margin-top:12px' },
       h('div', { class: 'stat' }, h('b', {}, S.n), h('span', {}, 'Answered')),
       h('div', { class: 'stat' }, h('b', {}, pct(S.c, S.n) + '%'), h('span', {}, 'Correct')),
