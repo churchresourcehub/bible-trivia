@@ -148,18 +148,47 @@ function icon(name, size = 24) {
   return s;
 }
 // The lamp: "Your word is a lamp to my feet."
-function mascot(mood, size = 96) {
+// The lamp mascot. It gains something at every rank: 0 Seeker (plain), 1 Hearer (bow tie), 2 Reader (glasses),
+// 3 Student (cap), 4 Disciple (staff and cross), 5 Scribe (quill), 6 Teacher (mortarboard), 7 Elder (beard),
+// 8 Sage (sparkles), 9 Apostle (halo). The flame grows a little each time.
+const WEAR = [[], ['bow'], ['glasses'], ['cap', 'glasses'], ['staff', 'cross'], ['quill', 'glasses', 'cross'], ['board', 'glasses', 'bow'], ['staff', 'beard'], ['staff', 'beard', 'glasses', 'stars'], ['halo', 'staff', 'beard', 'cross', 'stars']];
+const star = (x, y, r, d) => `<path class="tw" style="animation-delay:${d}s;transform-origin:${x}px ${y}px" d="M${x} ${y - r}l${r * 0.3} ${r * 0.7} ${r * 0.7} ${r * 0.3}-${r * 0.7} ${r * 0.3}-${r * 0.3} ${r * 0.7}-${r * 0.3}-${r * 0.7}-${r * 0.7}-${r * 0.3} ${r * 0.7}-${r * 0.3}z" fill="#ffe27a"/>`;
+const PART = {
+  halo: '<circle cx="60" cy="30" r="27" fill="#ffe27a" opacity=".22"/><circle class="tw" style="transform-origin:60px 30px" cx="60" cy="30" r="27" fill="none" stroke="#ffd84a" stroke-width="3.5"/>',
+  staff: '<path d="M7 117V50q0-11 9-11t9 9" fill="none" stroke="#9a6a3a" stroke-width="5" stroke-linecap="round"/>',
+  quill: '<path d="M99 74q16-28 9-54-17 15-13 52z" fill="#fff" stroke="#c3cede" stroke-width="1.5" stroke-linejoin="round"/><path d="M99 76l8-52" stroke="#c3cede" stroke-width="1.5" stroke-linecap="round"/>',
+  cap: '<path d="M37 70q0-17 23-17t23 17z" fill="#2f80ff"/><rect x="34" y="66" width="52" height="8" rx="4" fill="#1c5fd0"/>',
+  board: '<path d="M43 63v9q17 7 34 0v-9z" fill="#2b3d5c"/><path d="M27 60l33-10 33 10-33 10z" fill="#1b2a41"/><path d="M91 61v12" stroke="#ffc21a" stroke-width="2.5" stroke-linecap="round"/><circle cx="91" cy="75" r="3.5" fill="#ffc21a"/>',
+  beard: '<path d="M39 93q1 23 21 23t21-23q-5 5-10 3-5 5-11 2-6 3-11-2-5 2-10-3z" fill="#fff"/>',
+  cross: '<path d="M41 98q19 15 38 0" fill="none" stroke="#7a4a1e" stroke-width="2" stroke-linecap="round"/><path d="M60 104v10M56 107.500h8" stroke="#7a4a1e" stroke-width="3" stroke-linecap="round"/>'.replace(/(\.\d)00/g, '$1'),
+  bow: '<path d="M60 106l-12-7v14zM60 106l12-7v14z" fill="#f2545b"/><circle cx="60" cy="106" r="3.500" fill="#c2303a"/>'.replace(/(\.\d)00/g, '$1'),
+  glasses: '<g fill="rgba(255,255,255,.18)" stroke="#1b2a41" stroke-width="2.500"><circle cx="45" cy="83" r="11.500"/><circle cx="75" cy="83" r="11.500"/></g><path d="M56.500 82h7" stroke="#1b2a41" stroke-width="2.500"/>'.replace(/(\.\d)00/g, '$1'),
+  stars: star(20, 28, 7, 0) + star(101, 22, 5.5, 0.5) + star(108, 52, 4.5, 1),
+};
+function mascot(mood, size = 96, rk) {
+  if (rk == null) rk = Math.min(RANKS.length - 1, Math.floor((rank().l - 1) / 2));
+  const w = WEAR[rk] || [];
+  const has = (k) => (w.includes(k) ? PART[k] : '');
   const s = h('svg', { class: 'mascot', viewBox: '0 0 120 120', width: size, height: size, 'aria-hidden': 'true' });
-  const mouth = mood === 'sad' ? 'M50 96q10-8 20 0' : mood === 'happy' ? 'M47 88q13 14 26 0z' : 'M50 90q10 8 20 0';
+  const ey = mood === 'sad' ? 85 : 83;
+  const mouth = mood === 'sad' ? 'M52 97q8-6 16 0' : mood === 'happy' ? 'M50 91q10 11 20 0z' : 'M52 92q8 6 16 0';
+  const k = (0.78 + rk * 0.03).toFixed(2);
   s.innerHTML =
+    has('halo') + has('staff') + has('quill') +
+    `<g transform="translate(60 52) scale(${k}) translate(-60 -52)"><g class="flk">` +
     '<path d="M60 4c9 13 17 19 17 31a17 17 0 0 1-34 0c0-12 8-18 17-31z" fill="#ffc21a"/>' +
-    '<path d="M60 22c4 6 8 9 8 15a8 8 0 0 1-16 0c0-6 4-9 8-15z" fill="#fff4bf"/>' +
-    '<path d="M12 74c0-6 6-8 12-5l8 4h56c10 0 18 8 18 18s-8 21-46 21S16 100 16 88c0-2 .5-4 1.500-6C14 80 12 77 12 74z" fill="#ff8a1f"/>' +
+    '<path d="M60 22c4 6 8 9 8 15a8 8 0 0 1-16 0c0-6 4-9 8-15z" fill="#fff4bf"/></g></g>' +
+    '<path d="M12 74c0-6 6-8 12-5l8 4h56c10 0 18 8 18 18s-8 21-46 21S16 100 16 88c0-2 .5-4 1.500-6C14 80 12 77 12 74z" fill="#ff8a1f"/>'.replace(/(\.\d)00/g, '$1') +
+    '<path d="M30 96q30 14 62 2" fill="none" stroke="#ffab5c" stroke-width="4" stroke-linecap="round" opacity=".55"/>' +
     '<path d="M88 73c14-2 24 4 24 14s-10 14-18 10" fill="none" stroke="#e06c00" stroke-width="7" stroke-linecap="round"/>' +
     '<ellipse cx="60" cy="72" rx="20" ry="6" fill="#e06c00"/>' +
-    '<circle cx="46" cy="82" r="7" fill="#fff"/><circle cx="74" cy="82" r="7" fill="#fff"/>' +
-    `<circle cx="47" cy="${mood === 'sad' ? 84 : 82}" r="3.400" fill="#1b2a41"/><circle cx="75" cy="${mood === 'sad' ? 84 : 82}" r="3.400" fill="#1b2a41"/>` +
-    `<path d="${mouth}" fill="${mood === 'happy' ? '#7a2e00' : 'none'}" stroke="#7a2e00" stroke-width="3.500" stroke-linecap="round" stroke-linejoin="round"/>`;
+    has('cap') + has('board') + has('beard') +
+    '<circle cx="34" cy="93" r="5" fill="#ff5f6d" opacity=".45"/><circle cx="86" cy="93" r="5" fill="#ff5f6d" opacity=".45"/>' +
+    `<g class="eyes" style="transform-origin:60px ${ey}px"><circle cx="45" cy="${ey}" r="8.500" fill="#fff"/><circle cx="75" cy="${ey}" r="8.500" fill="#fff"/>`.replace(/(\.\d)00/g, '$1') +
+    `<circle cx="46" cy="${ey + 0.5}" r="4.600" fill="#1b2a41"/><circle cx="76" cy="${ey + 0.5}" r="4.600" fill="#1b2a41"/>`.replace(/(\.\d)00/g, '$1') +
+    `<circle cx="47.800" cy="${ey - 1.5}" r="1.700" fill="#fff"/><circle cx="77.800" cy="${ey - 1.5}" r="1.700" fill="#fff"/></g>`.replace(/(\.\d)00/g, '$1') +
+    `<path d="${mouth}" fill="${mood === 'happy' ? '#7a2e00' : 'none'}" stroke="#7a2e00" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>` +
+    has('glasses') + has('cross') + has('bow') + has('stars');
   return s;
 }
 
@@ -432,14 +461,15 @@ VIEWS.ranks = () => {
   const lv = rank(); const cur = Math.min(RANKS.length - 1, Math.floor((lv.l - 1) / 2));
   const next = cur < RANKS.length - 1 ? rankAt(cur + 1) : null;
   st.host.replaceChildren(
-    h('div', { class: 'card rankhead' }, mascot('happy', 84),
+    h('div', { class: 'card rankhead' }, mascot('happy', 96),
       h('div', {}, h('div', { class: 'lvl' }, 'Level ' + lv.l), h('h2', {}, RANKS[cur]),
         h('p', {}, next ? `${(next - S.xp).toLocaleString()} points to ${RANKS[cur + 1]}, at level ${2 * cur + 3}` : 'The highest rank. Levels keep counting.'))),
+    h('p', { class: 'hint', style: 'text-align:center;margin:12px 0 0' }, 'Your lamp picks up something new at every rank, and its flame grows.'),
     h('div', { class: 'ranks' }, RANKS.map((name, i) => {
       const from = rankAt(i); const to = i < RANKS.length - 1 ? rankAt(i + 1) : null;
       const f = i < cur ? 1 : i > cur ? 0 : to ? (S.xp - from) / (to - from) : 1;
       return h('div', { class: 'rk' + (i < cur ? ' done' : i === cur ? ' cur' : '') },
-        h('span', { class: 'rn' }, i < cur ? icon('check', 18) : i + 1),
+        h('span', { class: 'rm' + (i > cur ? ' ahead' : '') }, mascot(i <= cur ? 'happy' : 'idle', 52, i)),
         h('div', {}, h('b', {}, name), h('small', {}, `Levels ${2 * i + 1}${to ? ' and ' + (2 * i + 2) : ' and up'} · from ${from.toLocaleString()} points`),
           i === cur && to ? h('div', { class: 'meter gold' }, h('i', { style: `width:${Math.max(3, f * 100)}%` })) : null),
         i === cur ? h('span', { class: 'here' }, 'YOU') : i > cur ? h('span', { class: 'need' }, (from - S.xp).toLocaleString() + ' to go') : null);
