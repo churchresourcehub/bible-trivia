@@ -149,12 +149,12 @@ function icon(name, size = 24) {
 }
 // The lamp: "Your word is a lamp to my feet."
 // The lamp mascot. It gains something at every rank: 0 Seeker (plain), 1 Hearer (bow tie), 2 Reader (glasses),
-// 3 Student (cap), 4 Disciple (staff and cross), 5 Scribe (quill), 6 Teacher (mortarboard), 7 Elder (beard),
+// 3 Student (cap), 4 Disciple (cross), 5 Scribe (quill), 6 Teacher (mortarboard), 7 Elder (beard),
 // 8 Sage (sparkles), 9 Apostle (halo). The flame grows a little each time.
-const WEAR = [[], ['bow'], ['glasses'], ['cap', 'glasses'], ['staff', 'cross'], ['quill', 'glasses', 'cross'], ['board', 'glasses', 'bow'], ['staff', 'beard'], ['staff', 'beard', 'glasses', 'stars'], ['halo', 'staff', 'beard', 'cross', 'stars']];
+const WEAR = [[], ['bow'], ['glasses'], ['cap', 'glasses'], ['cross'], ['quill', 'glasses', 'cross'], ['board', 'glasses', 'bow'], ['staff', 'beard'], ['staff', 'beard', 'glasses', 'stars'], ['halo', 'staff', 'beard', 'cross', 'stars']];
 const star = (x, y, r, d) => `<path class="tw" style="animation-delay:${d}s;transform-origin:${x}px ${y}px" d="M${x} ${y - r}l${r * 0.3} ${r * 0.7} ${r * 0.7} ${r * 0.3}-${r * 0.7} ${r * 0.3}-${r * 0.3} ${r * 0.7}-${r * 0.3}-${r * 0.7}-${r * 0.7}-${r * 0.3} ${r * 0.7}-${r * 0.3}z" fill="#ffe27a"/>`;
 const PART = {
-  halo: '<circle cx="60" cy="30" r="27" fill="#ffe27a" opacity=".22"/><circle class="tw" style="transform-origin:60px 30px" cx="60" cy="30" r="27" fill="none" stroke="#ffd84a" stroke-width="3.5"/>',
+  halo: '<circle cx="60" cy="31" r="27" fill="#ffe27a" opacity=".22"/><circle class="tw" style="transform-origin:60px 31px" cx="60" cy="31" r="27" fill="none" stroke="#ffd84a" stroke-width="3.5"/>',
   staff: '<path d="M7 117V50q0-11 9-11t9 9" fill="none" stroke="#9a6a3a" stroke-width="5" stroke-linecap="round"/>',
   quill: '<path d="M99 74q16-28 9-54-17 15-13 52z" fill="#fff" stroke="#c3cede" stroke-width="1.5" stroke-linejoin="round"/><path d="M99 76l8-52" stroke="#c3cede" stroke-width="1.5" stroke-linecap="round"/>',
   cap: '<path d="M37 70q0-17 23-17t23 17z" fill="#2f80ff"/><rect x="34" y="66" width="52" height="8" rx="4" fill="#1c5fd0"/>',
@@ -172,18 +172,19 @@ function mascot(mood, size = 96, rk) {
   const s = h('svg', { class: 'mascot', viewBox: '0 0 120 120', width: size, height: size, 'aria-hidden': 'true' });
   const ey = mood === 'sad' ? 85 : 83;
   const mouth = mood === 'sad' ? 'M52 97q8-6 16 0' : mood === 'happy' ? 'M50 91q10 11 20 0z' : 'M52 92q8 6 16 0';
-  const k = (0.78 + rk * 0.03).toFixed(2);
+  const k = (0.62 + rk * 0.03).toFixed(2);
   s.innerHTML =
     has('halo') + has('staff') + has('quill') +
-    `<g transform="translate(60 52) scale(${k}) translate(-60 -52)"><g class="flk">` +
-    '<path d="M60 4c9 13 17 19 17 31a17 17 0 0 1-34 0c0-12 8-18 17-31z" fill="#ffc21a"/>' +
-    '<path d="M60 22c4 6 8 9 8 15a8 8 0 0 1-16 0c0-6 4-9 8-15z" fill="#fff4bf"/></g></g>' +
-    '<path d="M12 74c0-6 6-8 12-5l8 4h56c10 0 18 8 18 18s-8 21-46 21S16 100 16 88c0-2 .5-4 1.500-6C14 80 12 77 12 74z" fill="#ff8a1f"/>'.replace(/(\.\d)00/g, '$1') +
-    '<path d="M30 96q30 14 62 2" fill="none" stroke="#ffab5c" stroke-width="4" stroke-linecap="round" opacity=".55"/>' +
-    '<path d="M88 73c14-2 24 4 24 14s-10 14-18 10" fill="none" stroke="#e06c00" stroke-width="7" stroke-linecap="round"/>' +
-    '<ellipse cx="60" cy="72" rx="20" ry="6" fill="#e06c00"/>' +
-    has('cap') + has('board') + has('beard') +
-    '<circle cx="34" cy="93" r="5" fill="#ff5f6d" opacity=".45"/><circle cx="86" cy="93" r="5" fill="#ff5f6d" opacity=".45"/>' +
+    `<g transform="translate(60 58) scale(${k}) translate(-60 -52)"><g class="flk">` +
+    '<path d="M60 4c9 13 17 19 17 31a17 17 0 0 1-34 0c0-12 8-18 17-31z" fill="#ff9d2e"/>' +
+    '<path d="M60 22c4 6 8 9 8 15a8 8 0 0 1-16 0c0-6 4-9 8-15z" fill="#fff1b0"/></g></g>' +
+    '<path d="M42 110h36q6 0 6 5t-6 5H42q-6 0-6-5t6-5z" fill="#d9901a"/>' +
+    '<path d="M60 56c23 0 36 13 36 31s-14 29-36 29-36-11-36-29 13-31 36-31z" fill="#ffcb52"/>' +
+    '<path d="M27 96c5 13 17 20 33 20s28-7 33-20c-8 9-19 13-33 13s-25-4-33-13z" fill="#f2ae33"/>' +
+    '<ellipse cx="60" cy="60" rx="15" ry="4.5" fill="#d9901a"/>' +
+    '<ellipse cx="38" cy="74" rx="4" ry="8" transform="rotate(28 38 74)" fill="#fff" opacity=".4"/>' +
+    '<g transform="translate(0 -11)">' + has('cap') + has('board') + '</g>' + has('beard') +
+    '<circle cx="34" cy="93" r="5" fill="#ff7a59" opacity=".5"/><circle cx="86" cy="93" r="5" fill="#ff7a59" opacity=".5"/>' +
     `<g class="eyes" style="transform-origin:60px ${ey}px"><circle cx="45" cy="${ey}" r="8.500" fill="#fff"/><circle cx="75" cy="${ey}" r="8.500" fill="#fff"/>`.replace(/(\.\d)00/g, '$1') +
     `<circle cx="46" cy="${ey + 0.5}" r="4.600" fill="#1b2a41"/><circle cx="76" cy="${ey + 0.5}" r="4.600" fill="#1b2a41"/>`.replace(/(\.\d)00/g, '$1') +
     `<circle cx="47.800" cy="${ey - 1.5}" r="1.700" fill="#fff"/><circle cx="77.800" cy="${ey - 1.5}" r="1.700" fill="#fff"/></g>`.replace(/(\.\d)00/g, '$1') +
