@@ -616,10 +616,20 @@ function sendShare(text, btn) {
 
 /* ---------- daily seven ---------- */
 const DAILY_SECS = 15;
+// To wipe a day's Daily Seven for everyone and deal a fresh seven, add that date here with a number (raise the
+// number to reset the same day again). Results saved under an older number are thrown away on the next open.
+const DAILY_RESET = { '2026-12-14': 2 };
+const dailyVer = (t) => DAILY_RESET[t] || 0;
+(() => {
+  const t = dateKey(); const v = dailyVer(t); let changed = false;
+  if (S.daily[t] && (S.daily[t].v || 0) !== v) { delete S.daily[t]; changed = true; }
+  if (S.dailyRun && S.dailyRun.t === t && (S.dailyRun.v || 0) !== v) { delete S.dailyRun; changed = true; }
+  if (changed) save();
+})();
 function dailyQs(t) {
   // The same seven for everyone, whatever their settings: one beginner, four easy, one medium, one hard.
   const plan = [1, 2, 2, 2, 2, 3, 4];
-  const r = rng(hash('daily:' + t));
+  const r = rng(hash('daily:' + t + (dailyVer(t) ? ':' + dailyVer(t) : '')));
   const pool = D.questions.slice().sort((a, b) => (a.id < b.id ? -1 : 1));
   const qs = []; const usedSec = new Set();
   for (const d of plan) {
@@ -645,10 +655,10 @@ VIEWS.daily = () => {
   if (S.daily[t]) return result(S.daily[t]);
   if (qs.length < 7) { st.host.append(h('p', {}, 'Not enough questions loaded.')); return; }
   let run = S.dailyRun && S.dailyRun.t === t ? S.dailyRun : null;
-  const finish = () => { S.daily[t] = { r: run.r, p: run.p, l: S.level }; delete S.dailyRun; save(); st.setProg(1); st.status.textContent = ''; result(S.daily[t]); };
+  const finish = () => { S.daily[t] = { r: run.r, p: run.p, l: S.level, v: dailyVer(t) }; delete S.dailyRun; save(); st.setProg(1); st.status.textContent = ''; result(S.daily[t]); };
   const play = async () => {
     const tok = ++navTok;
-    if (!run) run = S.dailyRun = { t, r: [], p: [], at: 0 };
+    if (!run) run = S.dailyRun = { t, r: [], p: [], at: 0, v: dailyVer(t) };
     // A question that was on screen when the player left counts as a miss.
     while (run.r.length < run.at) { run.r.push(0); run.p.push(0); }
     for (let i = run.r.length; i < 7; i++) {
