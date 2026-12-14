@@ -1,0 +1,2117 @@
+[
+  {
+    "id": "1sa-001",
+    "q": "At which town did Eli serve as priest at the house of the LORD?",
+    "a": "Shiloh",
+    "d": [
+      "Bethel",
+      "Gilgal",
+      "Nob"
+    ],
+    "ref": "1 Samuel 1:3",
+    "book": "1 Samuel",
+    "cat": "places",
+    "diff": 2,
+    "note": "Hannah prayed there for a son."
+  },
+  {
+    "id": "1sa-002",
+    "q": "What were the names of Eli's two sons?",
+    "a": "Hophni and Phinehas",
+    "d": [
+      "Nadab and Abihu",
+      "Joel and Abijah",
+      "Gershom and Eliezer"
+    ],
+    "ref": "1 Samuel 1:3",
+    "book": "1 Samuel",
+    "cat": "people",
+    "diff": 2
+  },
+  {
+    "id": "1sa-003",
+    "q": "Which chapter of 1 Samuel contains Hannah's song of praise?",
+    "a": "1 Samuel 2",
+    "d": [
+      "1 Samuel 1",
+      "1 Samuel 3",
+      "1 Samuel 7"
+    ],
+    "ref": "1 Samuel 2:1-10",
+    "book": "1 Samuel",
+    "cat": "structure",
+    "diff": 3
+  },
+  {
+    "id": "1sa-004",
+    "q": "What name did Eli's dying daughter-in-law give her newborn son when the ark was captured?",
+    "a": "Ichabod",
+    "d": [
+      "Ahitub",
+      "Ahijah",
+      "Abiathar"
+    ],
+    "ref": "1 Samuel 4:21",
+    "book": "1 Samuel",
+    "cat": "people",
+    "diff": 3,
+    "note": "She said the glory had departed from Israel."
+  },
+  {
+    "id": "1sa-005",
+    "q": "How long was the ark of the LORD in the country of the Philistines?",
+    "a": "Seven months",
+    "d": [
+      "Three months",
+      "Twenty years",
+      "Forty days"
+    ],
+    "ref": "1 Samuel 6:1",
+    "book": "1 Samuel",
+    "cat": "numbers",
+    "diff": 4
+  },
+  {
+    "id": "1sa-006",
+    "q": "To which town in Israel did the cows pulling the cart carry the ark from the Philistines?",
+    "a": "Beth-shemesh",
+    "d": [
+      "Kiriath-jearim",
+      "Shiloh",
+      "Gibeah"
+    ],
+    "ref": "1 Samuel 6:12",
+    "book": "1 Samuel",
+    "cat": "places",
+    "diff": 3
+  },
+  {
+    "id": "1sa-007",
+    "q": "What name did Samuel give the stone he set up after the Philistines were routed?",
+    "a": "Ebenezer",
+    "d": [
+      "Galeed",
+      "Bethel",
+      "Gilgal"
+    ],
+    "ref": "1 Samuel 7:12",
+    "book": "1 Samuel",
+    "cat": "objects",
+    "diff": 2
+  },
+  {
+    "id": "1sa-008",
+    "q": "In which town did Samuel's sons Joel and Abijah serve as judges?",
+    "a": "Beer-sheba",
+    "d": [
+      "Ramah",
+      "Bethel",
+      "Hebron"
+    ],
+    "ref": "1 Samuel 8:2",
+    "book": "1 Samuel",
+    "cat": "places",
+    "diff": 4
+  },
+  {
+    "id": "1sa-009",
+    "q": "What lost animals was Saul searching for when he first met Samuel?",
+    "a": "Donkeys",
+    "d": [
+      "Sheep",
+      "Oxen",
+      "Goats"
+    ],
+    "ref": "1 Samuel 9:3",
+    "book": "1 Samuel",
+    "cat": "objects",
+    "diff": 2
+  },
+  {
+    "id": "1sa-010",
+    "q": "At which town did Samuel gather the tribes when Saul was chosen by lot?",
+    "a": "Mizpah",
+    "d": [
+      "Gilgal",
+      "Ramah",
+      "Shiloh"
+    ],
+    "ref": "1 Samuel 10:17-21",
+    "book": "1 Samuel",
+    "cat": "places",
+    "diff": 4
+  },
+  {
+    "id": "1sa-011",
+    "q": "What did Nahash the Ammonite demand as the price of a treaty with a besieged Israelite town?",
+    "a": "Every man's right eye",
+    "d": [
+      "Every man's right thumb",
+      "Every household's firstborn",
+      "Every family's harvest"
+    ],
+    "ref": "1 Samuel 11:2",
+    "book": "1 Samuel",
+    "cat": "events",
+    "diff": 3
+  },
+  {
+    "id": "1sa-012",
+    "q": "What did Jonathan eat in the forest, unaware of Saul's oath against eating that day?",
+    "a": "Honey",
+    "d": [
+      "Figs",
+      "Grapes",
+      "Bread"
+    ],
+    "ref": "1 Samuel 14:27",
+    "book": "1 Samuel",
+    "cat": "objects",
+    "diff": 3
+  },
+  {
+    "id": "1sa-013",
+    "q": "Who was Saul's wife, the daughter of Ahimaaz?",
+    "a": "Ahinoam",
+    "d": [
+      "Rizpah",
+      "Maacah",
+      "Abigail"
+    ],
+    "ref": "1 Samuel 14:50",
+    "book": "1 Samuel",
+    "cat": "people",
+    "diff": 4
+  },
+  {
+    "id": "1sa-014",
+    "q": "Which Amalekite king did Saul spare against the LORD's command?",
+    "a": "Agag",
+    "d": [
+      "Nahash",
+      "Achish",
+      "Eglon"
+    ],
+    "ref": "1 Samuel 15:8-9",
+    "book": "1 Samuel",
+    "cat": "people",
+    "diff": 2
+  },
+  {
+    "id": "1sa-015",
+    "q": "Who said, 'Surely, to obey is better than sacrifice'?",
+    "a": "Samuel",
+    "d": [
+      "Nathan",
+      "Elijah",
+      "Eli"
+    ],
+    "ref": "1 Samuel 15:22",
+    "book": "1 Samuel",
+    "cat": "sayings",
+    "diff": 2,
+    "note": "He said it to Saul after the campaign against Amalek."
+  },
+  {
+    "id": "1sa-016",
+    "q": "Which of Jesse's sons did Samuel see first and assume was the LORD's anointed?",
+    "a": "Eliab",
+    "d": [
+      "Abinadab",
+      "Shammah",
+      "Abishai"
+    ],
+    "ref": "1 Samuel 16:6",
+    "book": "1 Samuel",
+    "cat": "people",
+    "diff": 3
+  },
+  {
+    "id": "1sa-017",
+    "q": "How many smooth stones did David choose from the wadi before facing Goliath?",
+    "a": "Five",
+    "d": [
+      "Three",
+      "Seven",
+      "Four"
+    ],
+    "ref": "1 Samuel 17:40",
+    "book": "1 Samuel",
+    "cat": "numbers",
+    "diff": 1
+  },
+  {
+    "id": "1sa-018",
+    "q": "How many Philistine foreskins did Saul ask as the marriage present for his daughter Michal?",
+    "a": "One hundred",
+    "d": [
+      "Fifty",
+      "Three hundred",
+      "One thousand"
+    ],
+    "ref": "1 Samuel 18:25",
+    "book": "1 Samuel",
+    "cat": "numbers",
+    "diff": 3
+  },
+  {
+    "id": "1sa-019",
+    "q": "Which priest at Nob gave David the holy bread?",
+    "a": "Ahimelech",
+    "d": [
+      "Ahitub",
+      "Zadok",
+      "Ahijah"
+    ],
+    "ref": "1 Samuel 21:1-6",
+    "book": "1 Samuel",
+    "cat": "law-worship",
+    "diff": 3
+  },
+  {
+    "id": "1sa-020",
+    "q": "Before which Philistine king did David pretend to be mad?",
+    "a": "Achish",
+    "d": [
+      "Maoch",
+      "Hanun",
+      "Talmai"
+    ],
+    "ref": "1 Samuel 21:12-13",
+    "book": "1 Samuel",
+    "cat": "people",
+    "diff": 3
+  },
+  {
+    "id": "1sa-021",
+    "q": "Who carried out Saul's order to kill the priests of Nob?",
+    "a": "Doeg",
+    "d": [
+      "Abner",
+      "Ziba",
+      "Joab"
+    ],
+    "ref": "1 Samuel 22:18",
+    "book": "1 Samuel",
+    "cat": "events",
+    "diff": 3,
+    "note": "Saul's own guards had refused to strike the priests."
+  },
+  {
+    "id": "1sa-022",
+    "q": "How many priests who wore the linen ephod were killed at Saul's command?",
+    "a": "Eighty-five",
+    "d": [
+      "Seventy",
+      "Forty-two",
+      "One hundred twenty"
+    ],
+    "ref": "1 Samuel 22:18",
+    "book": "1 Samuel",
+    "cat": "numbers",
+    "diff": 4
+  },
+  {
+    "id": "1sa-023",
+    "q": "Which town did David rescue from the Philistines, only to learn its people would hand him over to Saul?",
+    "a": "Keilah",
+    "d": [
+      "Ziph",
+      "Maon",
+      "Carmel"
+    ],
+    "ref": "1 Samuel 23:1-12",
+    "book": "1 Samuel",
+    "cat": "places",
+    "diff": 4
+  },
+  {
+    "id": "1sa-024",
+    "q": "In which wilderness was the cave where David cut off a corner of Saul's cloak?",
+    "a": "En-gedi",
+    "d": [
+      "Ziph",
+      "Maon",
+      "Paran"
+    ],
+    "ref": "1 Samuel 24:1-4",
+    "book": "1 Samuel",
+    "cat": "places",
+    "diff": 3
+  },
+  {
+    "id": "1sa-025",
+    "q": "Who was Abigail's husband before she married David?",
+    "a": "Nabal",
+    "d": [
+      "Naboth",
+      "Laban",
+      "Achan"
+    ],
+    "ref": "1 Samuel 25:3",
+    "book": "1 Samuel",
+    "cat": "people",
+    "diff": 2
+  },
+  {
+    "id": "1sa-026",
+    "q": "To whom did Saul give his daughter Michal after David fled?",
+    "a": "Palti",
+    "d": [
+      "Adriel",
+      "Abner",
+      "Phinehas"
+    ],
+    "ref": "1 Samuel 25:44",
+    "book": "1 Samuel",
+    "cat": "people",
+    "diff": 4,
+    "note": "Adriel was the husband of her sister Merab."
+  },
+  {
+    "id": "1sa-027",
+    "q": "What two things did David take from beside Saul's head as he slept in the camp?",
+    "a": "Spear and water jar",
+    "d": [
+      "Sword and shield",
+      "Cloak and sandals",
+      "Bow and armlet"
+    ],
+    "ref": "1 Samuel 26:12",
+    "book": "1 Samuel",
+    "cat": "objects",
+    "diff": 3
+  },
+  {
+    "id": "1sa-028",
+    "q": "Who went with David into Saul's camp by night and offered to pin Saul to the ground?",
+    "a": "Abishai",
+    "d": [
+      "Joab",
+      "Asahel",
+      "Benaiah"
+    ],
+    "ref": "1 Samuel 26:6-8",
+    "book": "1 Samuel",
+    "cat": "events",
+    "diff": 4
+  },
+  {
+    "id": "1sa-029",
+    "q": "In which town did Saul consult a medium the night before his death?",
+    "a": "Endor",
+    "d": [
+      "Shunem",
+      "Jezreel",
+      "Ramah"
+    ],
+    "ref": "1 Samuel 28:7",
+    "book": "1 Samuel",
+    "cat": "places",
+    "diff": 2
+  },
+  {
+    "id": "1sa-030",
+    "q": "How many of David's men were too exhausted to cross the Wadi Besor?",
+    "a": "Two hundred",
+    "d": [
+      "One hundred",
+      "Four hundred",
+      "Six hundred"
+    ],
+    "ref": "1 Samuel 30:10",
+    "book": "1 Samuel",
+    "cat": "numbers",
+    "diff": 4,
+    "note": "The other four hundred went on with David in pursuit."
+  },
+  {
+    "id": "1sa-031",
+    "q": "On which mountain did Saul and his sons die?",
+    "a": "Mount Gilboa",
+    "d": [
+      "Mount Tabor",
+      "Mount Carmel",
+      "Mount Hermon"
+    ],
+    "ref": "1 Samuel 31:1-8",
+    "book": "1 Samuel",
+    "cat": "places",
+    "diff": 2
+  },
+  {
+    "id": "1sa-032",
+    "q": "Men of which town travelled all night to recover the bodies of Saul and his sons?",
+    "a": "Jabesh-gilead",
+    "d": [
+      "Ramoth-gilead",
+      "Mahanaim",
+      "Gibeah"
+    ],
+    "ref": "1 Samuel 31:11-13",
+    "book": "1 Samuel",
+    "cat": "places",
+    "diff": 3
+  },
+  {
+    "id": "2sa-001",
+    "q": "What was the nationality of the man who told David he had killed Saul?",
+    "a": "Amalekite",
+    "d": [
+      "Philistine",
+      "Edomite",
+      "Egyptian"
+    ],
+    "ref": "2 Samuel 1:8-13",
+    "book": "2 Samuel",
+    "cat": "people",
+    "diff": 3
+  },
+  {
+    "id": "2sa-002",
+    "q": "In which city was David first anointed king over the house of Judah?",
+    "a": "Hebron",
+    "d": [
+      "Bethlehem",
+      "Ziklag",
+      "Gibeon"
+    ],
+    "ref": "2 Samuel 2:1-4",
+    "book": "2 Samuel",
+    "cat": "places",
+    "diff": 2
+  },
+  {
+    "id": "2sa-003",
+    "q": "Which son of Saul did Abner make king over Israel after Saul's death?",
+    "a": "Ishbaal",
+    "d": [
+      "Malchishua",
+      "Abinadab",
+      "Armoni"
+    ],
+    "ref": "2 Samuel 2:8-9",
+    "book": "2 Samuel",
+    "cat": "people",
+    "diff": 3,
+    "note": "Many translations call him Ish-bosheth."
+  },
+  {
+    "id": "2sa-004",
+    "q": "At which town east of the Jordan did Abner set up Saul's son as king?",
+    "a": "Mahanaim",
+    "d": [
+      "Jabesh-gilead",
+      "Penuel",
+      "Succoth"
+    ],
+    "ref": "2 Samuel 2:8",
+    "book": "2 Samuel",
+    "cat": "places",
+    "diff": 4
+  },
+  {
+    "id": "2sa-005",
+    "q": "How long did David reign over Judah alone before becoming king of all Israel?",
+    "a": "Seven and a half years",
+    "d": [
+      "Three and a half years",
+      "Five and a half years",
+      "Ten and a half years"
+    ],
+    "ref": "2 Samuel 2:11",
+    "book": "2 Samuel",
+    "cat": "numbers",
+    "diff": 3
+  },
+  {
+    "id": "2sa-006",
+    "q": "Which two brothers murdered Saul's son on his bed and brought his head to David?",
+    "a": "Rechab and Baanah",
+    "d": [
+      "Joab and Abishai",
+      "Ahio and Uzzah",
+      "Jonathan and Ahimaaz"
+    ],
+    "ref": "2 Samuel 4:5-8",
+    "book": "2 Samuel",
+    "cat": "events",
+    "diff": 4
+  },
+  {
+    "id": "2sa-007",
+    "q": "From which people did David capture the stronghold of Zion?",
+    "a": "The Jebusites",
+    "d": [
+      "The Amorites",
+      "The Hivites",
+      "The Philistines"
+    ],
+    "ref": "2 Samuel 5:6-7",
+    "book": "2 Samuel",
+    "cat": "events",
+    "diff": 2
+  },
+  {
+    "id": "2sa-008",
+    "q": "Who was struck dead for taking hold of the ark on its way from Abinadab's house?",
+    "a": "Uzzah",
+    "d": [
+      "Ahio",
+      "Eleazar",
+      "Obed-edom"
+    ],
+    "ref": "2 Samuel 6:6-7",
+    "book": "2 Samuel",
+    "cat": "events",
+    "diff": 2
+  },
+  {
+    "id": "2sa-009",
+    "q": "Which chapter of 2 Samuel records the LORD's promise to establish David's house forever?",
+    "a": "2 Samuel 7",
+    "d": [
+      "2 Samuel 5",
+      "2 Samuel 9",
+      "2 Samuel 12"
+    ],
+    "ref": "2 Samuel 7:11-16",
+    "book": "2 Samuel",
+    "cat": "structure",
+    "diff": 3
+  },
+  {
+    "id": "2sa-010",
+    "q": "Which son of Jonathan, lame in both feet, ate at David's table?",
+    "a": "Mephibosheth",
+    "d": [
+      "Mica",
+      "Ziba",
+      "Machir"
+    ],
+    "ref": "2 Samuel 9:6-13",
+    "book": "2 Samuel",
+    "cat": "people",
+    "diff": 2
+  },
+  {
+    "id": "2sa-011",
+    "q": "In which town was Jonathan's son living when David sent for him?",
+    "a": "Lo-debar",
+    "d": [
+      "Mahanaim",
+      "Rogelim",
+      "Gibeah"
+    ],
+    "ref": "2 Samuel 9:4-5",
+    "book": "2 Samuel",
+    "cat": "places",
+    "diff": 4
+  },
+  {
+    "id": "2sa-012",
+    "q": "Who was Bathsheba's husband?",
+    "a": "Uriah the Hittite",
+    "d": [
+      "Ittai the Gittite",
+      "Araunah the Jebusite",
+      "Ahimelech the Hittite"
+    ],
+    "ref": "2 Samuel 11:3",
+    "book": "2 Samuel",
+    "cat": "people",
+    "diff": 1
+  },
+  {
+    "id": "2sa-013",
+    "q": "According to 2 Samuel, who was Bathsheba's father?",
+    "a": "Eliam",
+    "d": [
+      "Ahithophel",
+      "Eliab",
+      "Abiel"
+    ],
+    "ref": "2 Samuel 11:3",
+    "book": "2 Samuel",
+    "cat": "people",
+    "diff": 4
+  },
+  {
+    "id": "2sa-014",
+    "q": "Which Ammonite city was Joab besieging while David remained in Jerusalem and saw Bathsheba?",
+    "a": "Rabbah",
+    "d": [
+      "Medeba",
+      "Heshbon",
+      "Helam"
+    ],
+    "ref": "2 Samuel 11:1",
+    "book": "2 Samuel",
+    "cat": "places",
+    "diff": 3
+  },
+  {
+    "id": "2sa-015",
+    "q": "Which prophet told David, 'You are the man'?",
+    "a": "Nathan",
+    "d": [
+      "Gad",
+      "Samuel",
+      "Ahijah"
+    ],
+    "ref": "2 Samuel 12:7",
+    "book": "2 Samuel",
+    "cat": "sayings",
+    "diff": 2
+  },
+  {
+    "id": "2sa-016",
+    "q": "What second name was Solomon given at birth by the LORD's message through a prophet?",
+    "a": "Jedidiah",
+    "d": [
+      "Jeshurun",
+      "Lemuel",
+      "Ithiel"
+    ],
+    "ref": "2 Samuel 12:25",
+    "book": "2 Samuel",
+    "cat": "people",
+    "diff": 3
+  },
+  {
+    "id": "2sa-017",
+    "q": "Which son of David did Absalom have killed for violating Tamar?",
+    "a": "Amnon",
+    "d": [
+      "Adonijah",
+      "Chileab",
+      "Shephatiah"
+    ],
+    "ref": "2 Samuel 13:28-29",
+    "book": "2 Samuel",
+    "cat": "events",
+    "diff": 2
+  },
+  {
+    "id": "2sa-018",
+    "q": "In which kingdom did Absalom spend three years in exile?",
+    "a": "Geshur",
+    "d": [
+      "Zobah",
+      "Maacah",
+      "Hamath"
+    ],
+    "ref": "2 Samuel 13:37-38",
+    "book": "2 Samuel",
+    "cat": "places",
+    "diff": 3,
+    "note": "Its king, Talmai, was his mother's father."
+  },
+  {
+    "id": "2sa-019",
+    "q": "Which counselor of David joined Absalom's conspiracy?",
+    "a": "Ahithophel",
+    "d": [
+      "Jonadab",
+      "Jehoshaphat",
+      "Seraiah"
+    ],
+    "ref": "2 Samuel 15:12",
+    "book": "2 Samuel",
+    "cat": "people",
+    "diff": 2
+  },
+  {
+    "id": "2sa-020",
+    "q": "Which friend of David returned to Jerusalem to pose as Absalom's supporter?",
+    "a": "Hushai",
+    "d": [
+      "Ittai",
+      "Ziba",
+      "Shobi"
+    ],
+    "ref": "2 Samuel 15:32-37",
+    "book": "2 Samuel",
+    "cat": "people",
+    "diff": 3
+  },
+  {
+    "id": "2sa-021",
+    "q": "Whom did Absalom set over the army in place of Joab?",
+    "a": "Amasa",
+    "d": [
+      "Abishai",
+      "Ittai",
+      "Benaiah"
+    ],
+    "ref": "2 Samuel 17:25",
+    "book": "2 Samuel",
+    "cat": "events",
+    "diff": 4
+  },
+  {
+    "id": "2sa-022",
+    "q": "In what kind of tree was Absalom's head caught as his mule went on?",
+    "a": "An oak",
+    "d": [
+      "A cedar",
+      "A sycamore",
+      "A palm"
+    ],
+    "ref": "2 Samuel 18:9",
+    "book": "2 Samuel",
+    "cat": "objects",
+    "diff": 2
+  },
+  {
+    "id": "2sa-023",
+    "q": "Which Gileadite, eighty years old, declined David's invitation to live with him in Jerusalem?",
+    "a": "Barzillai",
+    "d": [
+      "Machir",
+      "Shobi",
+      "Chimham"
+    ],
+    "ref": "2 Samuel 19:31-37",
+    "book": "2 Samuel",
+    "cat": "people",
+    "diff": 3
+  },
+  {
+    "id": "2sa-024",
+    "q": "Who raised the cry, 'We have no portion in David'?",
+    "a": "Sheba son of Bichri",
+    "d": [
+      "Shimei son of Gera",
+      "Amasa son of Jether",
+      "Abner son of Ner"
+    ],
+    "ref": "2 Samuel 20:1",
+    "book": "2 Samuel",
+    "cat": "sayings",
+    "diff": 3
+  },
+  {
+    "id": "2sa-025",
+    "q": "Which concubine of Saul kept watch over the bodies of seven of his descendants from harvest until the rains?",
+    "a": "Rizpah",
+    "d": [
+      "Ahinoam",
+      "Merab",
+      "Abishag"
+    ],
+    "ref": "2 Samuel 21:8-10",
+    "book": "2 Samuel",
+    "cat": "people",
+    "diff": 4
+  },
+  {
+    "id": "2sa-026",
+    "q": "Which chapter begins, 'Now these are the last words of David'?",
+    "a": "2 Samuel 23",
+    "d": [
+      "2 Samuel 22",
+      "1 Kings 2",
+      "1 Chronicles 29"
+    ],
+    "ref": "2 Samuel 23:1",
+    "book": "2 Samuel",
+    "cat": "structure",
+    "diff": 4
+  },
+  {
+    "id": "2sa-027",
+    "q": "How many people died in the pestilence that followed David's census?",
+    "a": "Seventy thousand",
+    "d": [
+      "Twenty-four thousand",
+      "Fifty thousand",
+      "Thirty thousand"
+    ],
+    "ref": "2 Samuel 24:15",
+    "book": "2 Samuel",
+    "cat": "numbers",
+    "diff": 4
+  },
+  {
+    "id": "2sa-028",
+    "q": "According to 2 Samuel, whose threshing floor did David buy to build an altar?",
+    "a": "Araunah",
+    "d": [
+      "Nacon",
+      "Obed-edom",
+      "Atad"
+    ],
+    "ref": "2 Samuel 24:18-24",
+    "book": "2 Samuel",
+    "cat": "people",
+    "diff": 3
+  },
+  {
+    "id": "1ki-001",
+    "q": "Which son of David declared 'I will be king' while David was old?",
+    "a": "Adonijah",
+    "d": [
+      "Absalom",
+      "Shephatiah",
+      "Ithream"
+    ],
+    "ref": "1 Kings 1:5",
+    "book": "1 Kings",
+    "cat": "people",
+    "diff": 2
+  },
+  {
+    "id": "1ki-002",
+    "q": "What did Solomon call for to settle the dispute between two women over a living child?",
+    "a": "A sword",
+    "d": [
+      "A lot",
+      "A scale",
+      "A witness"
+    ],
+    "ref": "1 Kings 3:24",
+    "book": "1 Kings",
+    "cat": "objects",
+    "diff": 1
+  },
+  {
+    "id": "1ki-003",
+    "q": "How many proverbs does 1 Kings say Solomon composed?",
+    "a": "Three thousand",
+    "d": [
+      "One thousand",
+      "Five thousand",
+      "Seven hundred"
+    ],
+    "ref": "1 Kings 4:32",
+    "book": "1 Kings",
+    "cat": "numbers",
+    "diff": 4
+  },
+  {
+    "id": "1ki-004",
+    "q": "Which king of Tyre supplied Solomon with cedar and cypress timber?",
+    "a": "Hiram",
+    "d": [
+      "Ben-hadad",
+      "Ethbaal",
+      "Rezon"
+    ],
+    "ref": "1 Kings 5:8-10",
+    "book": "1 Kings",
+    "cat": "people",
+    "diff": 2
+  },
+  {
+    "id": "1ki-005",
+    "q": "How many years did Solomon spend building the house of the LORD?",
+    "a": "Seven",
+    "d": [
+      "Thirteen",
+      "Twenty",
+      "Forty"
+    ],
+    "ref": "1 Kings 6:38",
+    "book": "1 Kings",
+    "cat": "numbers",
+    "diff": 2,
+    "note": "His own house took thirteen years."
+  },
+  {
+    "id": "1ki-006",
+    "q": "Of what wood were the two cherubim in the inner sanctuary made?",
+    "a": "Olivewood",
+    "d": [
+      "Cedar",
+      "Cypress",
+      "Acacia"
+    ],
+    "ref": "1 Kings 6:23",
+    "book": "1 Kings",
+    "cat": "law-worship",
+    "diff": 4
+  },
+  {
+    "id": "1ki-007",
+    "q": "What were the two bronze pillars at the temple vestibule named?",
+    "a": "Jachin and Boaz",
+    "d": [
+      "Urim and Thummim",
+      "Ebal and Gerizim",
+      "Bozez and Seneh"
+    ],
+    "ref": "1 Kings 7:21",
+    "book": "1 Kings",
+    "cat": "law-worship",
+    "diff": 3
+  },
+  {
+    "id": "1ki-008",
+    "q": "What name was given to the twenty Galilean cities Solomon handed over in payment for timber and gold?",
+    "a": "Cabul",
+    "d": [
+      "Millo",
+      "Tadmor",
+      "Gezer"
+    ],
+    "ref": "1 Kings 9:11-13",
+    "book": "1 Kings",
+    "cat": "places",
+    "diff": 4
+  },
+  {
+    "id": "1ki-009",
+    "q": "How many talents of gold did the queen of Sheba give Solomon?",
+    "a": "One hundred twenty",
+    "d": [
+      "Four hundred twenty",
+      "Six hundred sixty-six",
+      "Two hundred"
+    ],
+    "ref": "1 Kings 10:10",
+    "book": "1 Kings",
+    "cat": "numbers",
+    "diff": 4
+  },
+  {
+    "id": "1ki-010",
+    "q": "How many wives of royal rank did Solomon have?",
+    "a": "Seven hundred",
+    "d": [
+      "Three hundred",
+      "One thousand",
+      "Sixty"
+    ],
+    "ref": "1 Kings 11:3",
+    "book": "1 Kings",
+    "cat": "numbers",
+    "diff": 2
+  },
+  {
+    "id": "1ki-011",
+    "q": "Which prophet tore his new garment into twelve pieces before Jeroboam?",
+    "a": "Ahijah",
+    "d": [
+      "Shemaiah",
+      "Iddo",
+      "Nathan"
+    ],
+    "ref": "1 Kings 11:29-31",
+    "book": "1 Kings",
+    "cat": "people",
+    "diff": 3
+  },
+  {
+    "id": "1ki-012",
+    "q": "In which city did all Israel gather to make Rehoboam king?",
+    "a": "Shechem",
+    "d": [
+      "Shiloh",
+      "Hebron",
+      "Gibeon"
+    ],
+    "ref": "1 Kings 12:1",
+    "book": "1 Kings",
+    "cat": "places",
+    "diff": 3
+  },
+  {
+    "id": "1ki-013",
+    "q": "Which king told Israel, 'I will discipline you with scorpions'?",
+    "a": "Rehoboam",
+    "d": [
+      "Jeroboam",
+      "Solomon",
+      "Ahab"
+    ],
+    "ref": "1 Kings 12:14",
+    "book": "1 Kings",
+    "cat": "sayings",
+    "diff": 2
+  },
+  {
+    "id": "1ki-014",
+    "q": "In which two places did Jeroboam set up golden calves?",
+    "a": "Bethel and Dan",
+    "d": [
+      "Shechem and Penuel",
+      "Gilgal and Beer-sheba",
+      "Samaria and Tirzah"
+    ],
+    "ref": "1 Kings 12:28-29",
+    "book": "1 Kings",
+    "cat": "places",
+    "diff": 2
+  },
+  {
+    "id": "1ki-015",
+    "q": "Who was Rehoboam's mother?",
+    "a": "Naamah",
+    "d": [
+      "Maacah",
+      "Zeruah",
+      "Bathsheba"
+    ],
+    "ref": "1 Kings 14:21",
+    "book": "1 Kings",
+    "cat": "people",
+    "diff": 4,
+    "note": "She was an Ammonite."
+  },
+  {
+    "id": "1ki-016",
+    "q": "Which son of Jeroboam fell sick, prompting the queen to visit a prophet in disguise?",
+    "a": "Abijah",
+    "d": [
+      "Nadab",
+      "Elah",
+      "Abijam"
+    ],
+    "ref": "1 Kings 14:1-2",
+    "book": "1 Kings",
+    "cat": "people",
+    "diff": 4
+  },
+  {
+    "id": "1ki-017",
+    "q": "According to 1 Kings, who succeeded Rehoboam as king of Judah?",
+    "a": "Abijam",
+    "d": [
+      "Asa",
+      "Jehoshaphat",
+      "Ahaziah"
+    ],
+    "ref": "1 Kings 14:31",
+    "book": "1 Kings",
+    "cat": "people",
+    "diff": 3,
+    "note": "Chronicles calls him Abijah."
+  },
+  {
+    "id": "1ki-018",
+    "q": "Which king of Judah removed Maacah from being queen mother because of her Asherah image?",
+    "a": "Asa",
+    "d": [
+      "Jehoshaphat",
+      "Hezekiah",
+      "Joash"
+    ],
+    "ref": "1 Kings 15:13",
+    "book": "1 Kings",
+    "cat": "events",
+    "diff": 3
+  },
+  {
+    "id": "1ki-019",
+    "q": "Who killed Nadab son of Jeroboam and destroyed all the house of Jeroboam?",
+    "a": "Baasha",
+    "d": [
+      "Zimri",
+      "Omri",
+      "Jehu"
+    ],
+    "ref": "1 Kings 15:27-29",
+    "book": "1 Kings",
+    "cat": "events",
+    "diff": 3
+  },
+  {
+    "id": "1ki-020",
+    "q": "Which king of Israel reigned seven days before dying in the burning palace at Tirzah?",
+    "a": "Zimri",
+    "d": [
+      "Elah",
+      "Shallum",
+      "Nadab"
+    ],
+    "ref": "1 Kings 16:15-18",
+    "book": "1 Kings",
+    "cat": "events",
+    "diff": 3
+  },
+  {
+    "id": "1ki-021",
+    "q": "Who was followed by half the people as a rival to Omri for the throne of Israel?",
+    "a": "Tibni",
+    "d": [
+      "Elah",
+      "Arza",
+      "Ginath"
+    ],
+    "ref": "1 Kings 16:21-22",
+    "book": "1 Kings",
+    "cat": "people",
+    "diff": 4
+  },
+  {
+    "id": "1ki-022",
+    "q": "Which king of Israel bought the hill of Samaria and built a city on it?",
+    "a": "Omri",
+    "d": [
+      "Ahab",
+      "Jeroboam",
+      "Jehu"
+    ],
+    "ref": "1 Kings 16:24",
+    "book": "1 Kings",
+    "cat": "events",
+    "diff": 3,
+    "note": "He paid Shemer two talents of silver for it."
+  },
+  {
+    "id": "1ki-023",
+    "q": "Who was Jezebel's father, king of the Sidonians?",
+    "a": "Ethbaal",
+    "d": [
+      "Hiram",
+      "Ben-hadad",
+      "Hazael"
+    ],
+    "ref": "1 Kings 16:31",
+    "book": "1 Kings",
+    "cat": "people",
+    "diff": 3
+  },
+  {
+    "id": "1ki-024",
+    "q": "Who rebuilt Jericho in Ahab's time at the cost of two sons?",
+    "a": "Hiel",
+    "d": [
+      "Segub",
+      "Shemer",
+      "Naboth"
+    ],
+    "ref": "1 Kings 16:34",
+    "book": "1 Kings",
+    "cat": "events",
+    "diff": 4,
+    "note": "Hiel of Bethel lost Abiram and Segub."
+  },
+  {
+    "id": "1ki-025",
+    "q": "By which wadi did ravens bring Elijah bread and meat?",
+    "a": "Cherith",
+    "d": [
+      "Kishon",
+      "Kidron",
+      "Jabbok"
+    ],
+    "ref": "1 Kings 17:3-6",
+    "book": "1 Kings",
+    "cat": "places",
+    "diff": 2
+  },
+  {
+    "id": "1ki-026",
+    "q": "In which town did a widow feed Elijah from a jar of meal and a jug of oil?",
+    "a": "Zarephath",
+    "d": [
+      "Shunem",
+      "Nain",
+      "Dothan"
+    ],
+    "ref": "1 Kings 17:9-16",
+    "book": "1 Kings",
+    "cat": "places",
+    "diff": 2
+  },
+  {
+    "id": "1ki-027",
+    "q": "How many prophets of Baal faced Elijah on Mount Carmel?",
+    "a": "Four hundred fifty",
+    "d": [
+      "Four hundred",
+      "Eight hundred fifty",
+      "One hundred"
+    ],
+    "ref": "1 Kings 18:22",
+    "book": "1 Kings",
+    "cat": "numbers",
+    "diff": 3
+  },
+  {
+    "id": "1ki-028",
+    "q": "How many in Israel did the LORD tell Elijah had not bowed to Baal?",
+    "a": "Seven thousand",
+    "d": [
+      "Seven hundred",
+      "Ten thousand",
+      "Four thousand"
+    ],
+    "ref": "1 Kings 19:18",
+    "book": "1 Kings",
+    "cat": "numbers",
+    "diff": 2
+  },
+  {
+    "id": "1ki-029",
+    "q": "Which prophet, hated by Ahab for never prophesying good about him, foretold his defeat?",
+    "a": "Micaiah",
+    "d": [
+      "Zedekiah",
+      "Obadiah",
+      "Hanani"
+    ],
+    "ref": "1 Kings 22:8-17",
+    "book": "1 Kings",
+    "cat": "people",
+    "diff": 3
+  },
+  {
+    "id": "1ki-030",
+    "q": "At which city was Ahab fatally wounded by an arrow?",
+    "a": "Ramoth-gilead",
+    "d": [
+      "Jabesh-gilead",
+      "Aphek",
+      "Jezreel"
+    ],
+    "ref": "1 Kings 22:29-35",
+    "book": "1 Kings",
+    "cat": "places",
+    "diff": 3
+  },
+  {
+    "id": "2ki-001",
+    "q": "Which prophet was taken up to heaven in a whirlwind?",
+    "a": "Elijah",
+    "d": [
+      "Elisha",
+      "Samuel",
+      "Isaiah"
+    ],
+    "ref": "2 Kings 2:11",
+    "book": "2 Kings",
+    "cat": "events",
+    "diff": 1
+  },
+  {
+    "id": "2ki-002",
+    "q": "What did Elisha ask to inherit from his master?",
+    "a": "A double share of his spirit",
+    "d": [
+      "His mantle and his staff",
+      "A sign from the LORD",
+      "Leave to go with him"
+    ],
+    "ref": "2 Kings 2:9",
+    "book": "2 Kings",
+    "cat": "sayings",
+    "diff": 2
+  },
+  {
+    "id": "2ki-003",
+    "q": "Which king of Moab, a sheep breeder, rebelled against Israel after Ahab died?",
+    "a": "Mesha",
+    "d": [
+      "Balak",
+      "Eglon",
+      "Hanun"
+    ],
+    "ref": "2 Kings 3:4-5",
+    "book": "2 Kings",
+    "cat": "people",
+    "diff": 4
+  },
+  {
+    "id": "2ki-004",
+    "q": "Who was Elisha's servant, struck with leprosy for his greed?",
+    "a": "Gehazi",
+    "d": [
+      "Baruch",
+      "Ziba",
+      "Obadiah"
+    ],
+    "ref": "2 Kings 5:20-27",
+    "book": "2 Kings",
+    "cat": "people",
+    "diff": 2
+  },
+  {
+    "id": "2ki-005",
+    "q": "Which two rivers of Damascus did Naaman think better than the Jordan?",
+    "a": "Abana and Pharpar",
+    "d": [
+      "Pishon and Gihon",
+      "Arnon and Jabbok",
+      "Chebar and Ulai"
+    ],
+    "ref": "2 Kings 5:12",
+    "book": "2 Kings",
+    "cat": "places",
+    "diff": 3
+  },
+  {
+    "id": "2ki-006",
+    "q": "Which king of Israel did Jehu shoot between the shoulders with an arrow?",
+    "a": "Joram",
+    "d": [
+      "Ahaziah",
+      "Ahab",
+      "Jehoahaz"
+    ],
+    "ref": "2 Kings 9:24",
+    "book": "2 Kings",
+    "cat": "events",
+    "diff": 3
+  },
+  {
+    "id": "2ki-007",
+    "q": "Who joined Jehu in his chariot to see his zeal for the LORD?",
+    "a": "Jehonadab",
+    "d": [
+      "Bidkar",
+      "Jehoiada",
+      "Obadiah"
+    ],
+    "ref": "2 Kings 10:15-16",
+    "book": "2 Kings",
+    "cat": "people",
+    "diff": 4,
+    "note": "He was the son of Rechab."
+  },
+  {
+    "id": "2ki-008",
+    "q": "Who seized the throne of Judah and set out to destroy the royal family after Ahaziah's death?",
+    "a": "Athaliah",
+    "d": [
+      "Jezebel",
+      "Maacah",
+      "Zibiah"
+    ],
+    "ref": "2 Kings 11:1",
+    "book": "2 Kings",
+    "cat": "events",
+    "diff": 2
+  },
+  {
+    "id": "2ki-009",
+    "q": "According to 2 Kings, which sister of King Ahaziah hid the infant Joash in a bedroom?",
+    "a": "Jehosheba",
+    "d": [
+      "Zibiah",
+      "Jehoaddin",
+      "Azubah"
+    ],
+    "ref": "2 Kings 11:2",
+    "book": "2 Kings",
+    "cat": "people",
+    "diff": 3
+  },
+  {
+    "id": "2ki-010",
+    "q": "Whose bones brought a dead man back to life when the body touched them?",
+    "a": "Elisha",
+    "d": [
+      "Samuel",
+      "Joseph",
+      "Elijah"
+    ],
+    "ref": "2 Kings 13:21",
+    "book": "2 Kings",
+    "cat": "events",
+    "diff": 2
+  },
+  {
+    "id": "2ki-011",
+    "q": "In which city was King Amaziah of Judah killed after fleeing a conspiracy in Jerusalem?",
+    "a": "Lachish",
+    "d": [
+      "Libnah",
+      "Beth-shemesh",
+      "Gezer"
+    ],
+    "ref": "2 Kings 14:19",
+    "book": "2 Kings",
+    "cat": "places",
+    "diff": 4
+  },
+  {
+    "id": "2ki-012",
+    "q": "Who was the last king of Jehu's dynasty, assassinated after six months?",
+    "a": "Zechariah",
+    "d": [
+      "Jeroboam",
+      "Jehoash",
+      "Pekahiah"
+    ],
+    "ref": "2 Kings 15:8-12",
+    "book": "2 Kings",
+    "cat": "people",
+    "diff": 4
+  },
+  {
+    "id": "2ki-013",
+    "q": "Which king of Israel paid King Pul of Assyria a thousand talents of silver?",
+    "a": "Menahem",
+    "d": [
+      "Pekah",
+      "Pekahiah",
+      "Shallum"
+    ],
+    "ref": "2 Kings 15:19-20",
+    "book": "2 Kings",
+    "cat": "events",
+    "diff": 4
+  },
+  {
+    "id": "2ki-014",
+    "q": "Which Assyrian king came up against Samaria and besieged it for three years?",
+    "a": "Shalmaneser",
+    "d": [
+      "Sennacherib",
+      "Tiglath-pileser",
+      "Esar-haddon"
+    ],
+    "ref": "2 Kings 18:9-10",
+    "book": "2 Kings",
+    "cat": "events",
+    "diff": 3
+  },
+  {
+    "id": "2ki-015",
+    "q": "Who was the last king of the northern kingdom of Israel?",
+    "a": "Hoshea",
+    "d": [
+      "Pekah",
+      "Jehoahaz",
+      "Jeroboam"
+    ],
+    "ref": "2 Kings 17:1-6",
+    "book": "2 Kings",
+    "cat": "people",
+    "diff": 2
+  },
+  {
+    "id": "2ki-016",
+    "q": "Which chapter of 2 Kings explains at length why Israel was exiled to Assyria?",
+    "a": "2 Kings 17",
+    "d": [
+      "2 Kings 14",
+      "2 Kings 21",
+      "2 Kings 24"
+    ],
+    "ref": "2 Kings 17:7-23",
+    "book": "2 Kings",
+    "cat": "structure",
+    "diff": 3
+  },
+  {
+    "id": "2ki-017",
+    "q": "What was the bronze serpent called that Hezekiah broke in pieces?",
+    "a": "Nehushtan",
+    "d": [
+      "Leviathan",
+      "Teraphim",
+      "Topheth"
+    ],
+    "ref": "2 Kings 18:4",
+    "book": "2 Kings",
+    "cat": "objects",
+    "diff": 3
+  },
+  {
+    "id": "2ki-018",
+    "q": "In which year of Hezekiah's reign did Sennacherib attack the fortified cities of Judah?",
+    "a": "The fourteenth",
+    "d": [
+      "The fourth",
+      "The sixth",
+      "The twenty-fifth"
+    ],
+    "ref": "2 Kings 18:13",
+    "book": "2 Kings",
+    "cat": "numbers",
+    "diff": 4
+  },
+  {
+    "id": "2ki-019",
+    "q": "How many in the Assyrian camp did the angel of the LORD strike down in one night?",
+    "a": "One hundred eighty-five thousand",
+    "d": [
+      "One hundred twenty thousand",
+      "Eighty-five thousand",
+      "Two hundred thousand"
+    ],
+    "ref": "2 Kings 19:35",
+    "book": "2 Kings",
+    "cat": "numbers",
+    "diff": 2
+  },
+  {
+    "id": "2ki-020",
+    "q": "How many years were added to Hezekiah's life?",
+    "a": "Fifteen",
+    "d": [
+      "Ten",
+      "Twelve",
+      "Twenty"
+    ],
+    "ref": "2 Kings 20:6",
+    "book": "2 Kings",
+    "cat": "numbers",
+    "diff": 2
+  },
+  {
+    "id": "2ki-021",
+    "q": "Which king of Babylon sent envoys to Hezekiah after his illness?",
+    "a": "Merodach-baladan",
+    "d": [
+      "Evil-merodach",
+      "Nebuchadnezzar",
+      "Belshazzar"
+    ],
+    "ref": "2 Kings 20:12",
+    "book": "2 Kings",
+    "cat": "people",
+    "diff": 4
+  },
+  {
+    "id": "2ki-022",
+    "q": "How old was Josiah when he began to reign?",
+    "a": "Eight",
+    "d": [
+      "Seven",
+      "Twelve",
+      "Sixteen"
+    ],
+    "ref": "2 Kings 22:1",
+    "book": "2 Kings",
+    "cat": "numbers",
+    "diff": 2
+  },
+  {
+    "id": "2ki-023",
+    "q": "Which high priest found the book of the law in the temple in Josiah's reign?",
+    "a": "Hilkiah",
+    "d": [
+      "Shaphan",
+      "Jehoiada",
+      "Azariah"
+    ],
+    "ref": "2 Kings 22:8",
+    "book": "2 Kings",
+    "cat": "law-worship",
+    "diff": 2
+  },
+  {
+    "id": "2ki-024",
+    "q": "Which prophetess was consulted about the book found in the temple?",
+    "a": "Huldah",
+    "d": [
+      "Deborah",
+      "Noadiah",
+      "Miriam"
+    ],
+    "ref": "2 Kings 22:14",
+    "book": "2 Kings",
+    "cat": "people",
+    "diff": 3
+  },
+  {
+    "id": "2ki-025",
+    "q": "At which place was Josiah killed by Pharaoh Neco?",
+    "a": "Megiddo",
+    "d": [
+      "Carchemish",
+      "Jezreel",
+      "Aphek"
+    ],
+    "ref": "2 Kings 23:29",
+    "book": "2 Kings",
+    "cat": "places",
+    "diff": 3
+  },
+  {
+    "id": "2ki-026",
+    "q": "What was Jehoiakim's name before Pharaoh Neco changed it?",
+    "a": "Eliakim",
+    "d": [
+      "Mattaniah",
+      "Shallum",
+      "Coniah"
+    ],
+    "ref": "2 Kings 23:34",
+    "book": "2 Kings",
+    "cat": "people",
+    "diff": 4
+  },
+  {
+    "id": "2ki-027",
+    "q": "Which king of Judah surrendered to Nebuchadnezzar and was carried to Babylon with ten thousand captives?",
+    "a": "Jehoiachin",
+    "d": [
+      "Jehoiakim",
+      "Jehoahaz",
+      "Manasseh"
+    ],
+    "ref": "2 Kings 24:12-15",
+    "book": "2 Kings",
+    "cat": "events",
+    "diff": 3
+  },
+  {
+    "id": "2ki-028",
+    "q": "Who was the last king to reign in Jerusalem before it fell to Babylon?",
+    "a": "Zedekiah",
+    "d": [
+      "Jehoiakim",
+      "Josiah",
+      "Gedaliah"
+    ],
+    "ref": "2 Kings 24:18-25:7",
+    "book": "2 Kings",
+    "cat": "people",
+    "diff": 2
+  },
+  {
+    "id": "2ki-029",
+    "q": "At which town was the captured king of Judah brought before Nebuchadnezzar and blinded?",
+    "a": "Riblah",
+    "d": [
+      "Carchemish",
+      "Mizpah",
+      "Damascus"
+    ],
+    "ref": "2 Kings 25:6-7",
+    "book": "2 Kings",
+    "cat": "places",
+    "diff": 4
+  },
+  {
+    "id": "2ki-030",
+    "q": "Which captain of the guard burned the temple and broke down Jerusalem's walls?",
+    "a": "Nebuzaradan",
+    "d": [
+      "Nergal-sharezer",
+      "Nebushazban",
+      "Arioch"
+    ],
+    "ref": "2 Kings 25:8-10",
+    "book": "2 Kings",
+    "cat": "events",
+    "diff": 3
+  },
+  {
+    "id": "1ch-001",
+    "q": "With whose name does 1 Chronicles begin?",
+    "a": "Adam",
+    "d": [
+      "Abraham",
+      "Noah",
+      "David"
+    ],
+    "ref": "1 Chronicles 1:1",
+    "book": "1 Chronicles",
+    "cat": "structure",
+    "diff": 3
+  },
+  {
+    "id": "1ch-002",
+    "q": "How many chapters of genealogies and lists open 1 Chronicles before the account of Saul's death?",
+    "a": "Nine",
+    "d": [
+      "Three",
+      "Six",
+      "Twelve"
+    ],
+    "ref": "1 Chronicles 1:1-9:44",
+    "book": "1 Chronicles",
+    "cat": "structure",
+    "diff": 4
+  },
+  {
+    "id": "1ch-003",
+    "q": "Who prayed, 'Oh that you would bless me and enlarge my border'?",
+    "a": "Jabez",
+    "d": [
+      "Caleb",
+      "Othniel",
+      "Asa"
+    ],
+    "ref": "1 Chronicles 4:10",
+    "book": "1 Chronicles",
+    "cat": "sayings",
+    "diff": 2
+  },
+  {
+    "id": "1ch-004",
+    "q": "According to 1 Chronicles, to whom was Reuben's birthright given?",
+    "a": "The sons of Joseph",
+    "d": [
+      "The sons of Judah",
+      "The sons of Levi",
+      "The sons of Simeon"
+    ],
+    "ref": "1 Chronicles 5:1",
+    "book": "1 Chronicles",
+    "cat": "people",
+    "diff": 4
+  },
+  {
+    "id": "1ch-005",
+    "q": "By what name does 1 Chronicles list the son of Jonathan who became the father of Micah?",
+    "a": "Merib-baal",
+    "d": [
+      "Esh-baal",
+      "Jerubbaal",
+      "Beeliada"
+    ],
+    "ref": "1 Chronicles 8:34",
+    "book": "1 Chronicles",
+    "cat": "people",
+    "diff": 4
+  },
+  {
+    "id": "1ch-006",
+    "q": "According to 1 Chronicles, who became chief by being first to attack when David took Jerusalem?",
+    "a": "Joab",
+    "d": [
+      "Abishai",
+      "Benaiah",
+      "Jashobeam"
+    ],
+    "ref": "1 Chronicles 11:6",
+    "book": "1 Chronicles",
+    "cat": "events",
+    "diff": 3
+  },
+  {
+    "id": "1ch-007",
+    "q": "According to 1 Chronicles, from which town did David bring the ark up out of the house of Abinadab?",
+    "a": "Kiriath-jearim",
+    "d": [
+      "Beth-shemesh",
+      "Shiloh",
+      "Gibeon"
+    ],
+    "ref": "1 Chronicles 13:5-7",
+    "book": "1 Chronicles",
+    "cat": "places",
+    "diff": 3
+  },
+  {
+    "id": "1ch-008",
+    "q": "According to 1 Chronicles, who incited David to count the people of Israel?",
+    "a": "Satan",
+    "d": [
+      "The LORD",
+      "Joab",
+      "Gad"
+    ],
+    "ref": "1 Chronicles 21:1",
+    "book": "1 Chronicles",
+    "cat": "events",
+    "diff": 3
+  },
+  {
+    "id": "1ch-009",
+    "q": "According to 1 Chronicles, how much did David pay Ornan for the site of the threshing floor?",
+    "a": "Six hundred shekels of gold",
+    "d": [
+      "Fifty shekels of silver",
+      "One hundred shekels of gold",
+      "Four hundred shekels of silver"
+    ],
+    "ref": "1 Chronicles 21:25",
+    "book": "1 Chronicles",
+    "cat": "numbers",
+    "diff": 4
+  },
+  {
+    "id": "1ch-010",
+    "q": "What reason did David give Solomon for the LORD not letting him build the temple?",
+    "a": "He had shed much blood",
+    "d": [
+      "He had counted the people",
+      "He had married foreign wives",
+      "He had grown too old"
+    ],
+    "ref": "1 Chronicles 22:8",
+    "book": "1 Chronicles",
+    "cat": "sayings",
+    "diff": 3
+  },
+  {
+    "id": "1ch-011",
+    "q": "Into how many divisions did David organize the priests, the sons of Aaron?",
+    "a": "Twenty-four",
+    "d": [
+      "Twelve",
+      "Sixteen",
+      "Forty-eight"
+    ],
+    "ref": "1 Chronicles 24:4-18",
+    "book": "1 Chronicles",
+    "cat": "law-worship",
+    "diff": 3
+  },
+  {
+    "id": "1ch-012",
+    "q": "How long in total did David reign over Israel?",
+    "a": "Forty years",
+    "d": [
+      "Thirty-three years",
+      "Fifty years",
+      "Thirty years"
+    ],
+    "ref": "1 Chronicles 29:27",
+    "book": "1 Chronicles",
+    "cat": "numbers",
+    "diff": 2
+  },
+  {
+    "id": "2ch-001",
+    "q": "According to 2 Chronicles, on which mountain did Solomon build the temple?",
+    "a": "Mount Moriah",
+    "d": [
+      "Mount Carmel",
+      "Mount Gerizim",
+      "Mount Nebo"
+    ],
+    "ref": "2 Chronicles 3:1",
+    "book": "2 Chronicles",
+    "cat": "places",
+    "diff": 3
+  },
+  {
+    "id": "2ch-002",
+    "q": "What does 2 Chronicles call the skilled craftsman sent from Tyre to work on the temple?",
+    "a": "Huram-abi",
+    "d": [
+      "Bezalel",
+      "Oholiab",
+      "Adoniram"
+    ],
+    "ref": "2 Chronicles 2:13",
+    "book": "2 Chronicles",
+    "cat": "people",
+    "diff": 4
+  },
+  {
+    "id": "2ch-003",
+    "q": "To which king did the LORD say, 'If my people who are called by my name humble themselves'?",
+    "a": "Solomon",
+    "d": [
+      "David",
+      "Hezekiah",
+      "Josiah"
+    ],
+    "ref": "2 Chronicles 7:12-14",
+    "book": "2 Chronicles",
+    "cat": "sayings",
+    "diff": 2
+  },
+  {
+    "id": "2ch-004",
+    "q": "Which man of God told Rehoboam not to fight to regain the northern tribes?",
+    "a": "Shemaiah",
+    "d": [
+      "Ahijah",
+      "Iddo",
+      "Azariah"
+    ],
+    "ref": "2 Chronicles 11:2-4",
+    "book": "2 Chronicles",
+    "cat": "people",
+    "diff": 4
+  },
+  {
+    "id": "2ch-005",
+    "q": "From which mountain did King Abijah of Judah address Jeroboam's army before battle?",
+    "a": "Mount Zemaraim",
+    "d": [
+      "Mount Gerizim",
+      "Mount Gilboa",
+      "Mount Tabor"
+    ],
+    "ref": "2 Chronicles 13:4",
+    "book": "2 Chronicles",
+    "cat": "places",
+    "diff": 4
+  },
+  {
+    "id": "2ch-006",
+    "q": "Which Ethiopian came out against King Asa with an army of a million men?",
+    "a": "Zerah",
+    "d": [
+      "Tirhakah",
+      "Shishak",
+      "So"
+    ],
+    "ref": "2 Chronicles 14:9",
+    "book": "2 Chronicles",
+    "cat": "events",
+    "diff": 4
+  },
+  {
+    "id": "2ch-007",
+    "q": "Which seer rebuked Asa for relying on the king of Aram and was put in the stocks?",
+    "a": "Hanani",
+    "d": [
+      "Azariah",
+      "Oded",
+      "Iddo"
+    ],
+    "ref": "2 Chronicles 16:7-10",
+    "book": "2 Chronicles",
+    "cat": "people",
+    "diff": 4
+  },
+  {
+    "id": "2ch-008",
+    "q": "When Asa's feet became diseased, whose help did he seek instead of the LORD's?",
+    "a": "Physicians",
+    "d": [
+      "Mediums",
+      "Diviners",
+      "Priests of Baal"
+    ],
+    "ref": "2 Chronicles 16:12",
+    "book": "2 Chronicles",
+    "cat": "events",
+    "diff": 3
+  },
+  {
+    "id": "2ch-009",
+    "q": "Who told Jehoshaphat and Judah, 'The battle is not yours but God's'?",
+    "a": "Jahaziel",
+    "d": [
+      "Micaiah",
+      "Eliezer",
+      "Jehu"
+    ],
+    "ref": "2 Chronicles 20:14-15",
+    "book": "2 Chronicles",
+    "cat": "sayings",
+    "diff": 4
+  },
+  {
+    "id": "2ch-010",
+    "q": "According to 2 Chronicles, of what did King Jehoram of Judah die?",
+    "a": "A disease of the bowels",
+    "d": [
+      "A disease of the feet",
+      "Leprosy on the forehead",
+      "A wound in battle"
+    ],
+    "ref": "2 Chronicles 21:18-19",
+    "book": "2 Chronicles",
+    "cat": "events",
+    "diff": 3
+  },
+  {
+    "id": "2ch-011",
+    "q": "Who was stoned in the court of the temple at King Joash's command after rebuking the people?",
+    "a": "Zechariah",
+    "d": [
+      "Uriah",
+      "Azariah",
+      "Eliezer"
+    ],
+    "ref": "2 Chronicles 24:20-21",
+    "book": "2 Chronicles",
+    "cat": "events",
+    "diff": 3,
+    "note": "He was the son of the priest Jehoiada."
+  },
+  {
+    "id": "2ch-012",
+    "q": "What act, reserved for the priests, did King Uzziah attempt in the temple before he became leprous?",
+    "a": "Burning incense",
+    "d": [
+      "Offering a burnt offering",
+      "Entering the most holy place",
+      "Eating the bread of the Presence"
+    ],
+    "ref": "2 Chronicles 26:16-19",
+    "book": "2 Chronicles",
+    "cat": "law-worship",
+    "diff": 3
+  },
+  {
+    "id": "2ch-013",
+    "q": "Which prophet in Samaria persuaded the Israelites to release captives taken from Judah in Ahaz's reign?",
+    "a": "Oded",
+    "d": [
+      "Hosea",
+      "Amos",
+      "Micaiah"
+    ],
+    "ref": "2 Chronicles 28:9-15",
+    "book": "2 Chronicles",
+    "cat": "people",
+    "diff": 4
+  },
+  {
+    "id": "2ch-014",
+    "q": "In which month did Hezekiah hold his Passover in Jerusalem?",
+    "a": "The second month",
+    "d": [
+      "The first month",
+      "The third month",
+      "The seventh month"
+    ],
+    "ref": "2 Chronicles 30:2-15",
+    "book": "2 Chronicles",
+    "cat": "law-worship",
+    "diff": 4
+  },
+  {
+    "id": "2ch-015",
+    "q": "According to 2 Chronicles, to which city was Manasseh taken in fetters before he humbled himself?",
+    "a": "Babylon",
+    "d": [
+      "Nineveh",
+      "Damascus",
+      "Carchemish"
+    ],
+    "ref": "2 Chronicles 33:11-12",
+    "book": "2 Chronicles",
+    "cat": "places",
+    "diff": 3
+  },
+  {
+    "id": "2ch-016",
+    "q": "According to 2 Chronicles, which prophet uttered a lament for Josiah?",
+    "a": "Jeremiah",
+    "d": [
+      "Zephaniah",
+      "Isaiah",
+      "Habakkuk"
+    ],
+    "ref": "2 Chronicles 35:25",
+    "book": "2 Chronicles",
+    "cat": "people",
+    "diff": 3
+  },
+  {
+    "id": "2ch-017",
+    "q": "For how many years does 2 Chronicles say the land kept sabbath while it lay desolate?",
+    "a": "Seventy",
+    "d": [
+      "Forty",
+      "Fifty",
+      "Four hundred"
+    ],
+    "ref": "2 Chronicles 36:21",
+    "book": "2 Chronicles",
+    "cat": "numbers",
+    "diff": 3
+  },
+  {
+    "id": "2ch-018",
+    "q": "With which king's proclamation does 2 Chronicles end?",
+    "a": "Cyrus",
+    "d": [
+      "Darius",
+      "Artaxerxes",
+      "Nebuchadnezzar"
+    ],
+    "ref": "2 Chronicles 36:22-23",
+    "book": "2 Chronicles",
+    "cat": "structure",
+    "diff": 2
+  }
+]
