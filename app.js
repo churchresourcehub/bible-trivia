@@ -211,10 +211,11 @@ function go(name, arg) {
   VIEWS[name](arg);
   window.scrollTo(0, 0);
 }
-function openSettings() {
-  const close = () => { scrim.remove(); go(curView); };
+function openSettings(first) {
+  first = first === true;
+  const close = () => { S.setup = true; save(); scrim.remove(); go(curView); };
   const draw = () => panel.replaceChildren(
-    h('h2', {}, 'Settings'),
+    first ? h('div', { class: 'welcome' }, mascot('happy', 84), h('div', {}, h('h2', {}, 'Welcome to Canon'), h('p', {}, 'Two quick choices before you play. You can change them any time from the button at the top right.'))) : h('h2', {}, 'Settings'),
     h('h3', {}, 'Difficulty'),
     LEVELS.map((l, i) => h('button', { class: 'choice' + (S.level === i ? ' on' : ''), onclick: () => { S.level = i; save(); draw(); } }, h('span', { class: 'dot' }), h('div', {}, h('b', {}, l.name), h('span', {}, l.hint)))),
     h('h3', {}, 'Answering questions'),
@@ -225,10 +226,10 @@ function openSettings() {
     h('div', { class: 'two' },
       h('button', { class: 'choice' + (S.sound === false ? '' : ' on'), onclick: () => { S.sound = true; save(); draw(); sfx.ok(); } }, h('span', { class: 'dot' }), h('div', {}, h('b', {}, 'On'))),
       h('button', { class: 'choice' + (S.sound === false ? ' on' : ''), onclick: () => { S.sound = false; save(); draw(); } }, h('span', { class: 'dot' }), h('div', {}, h('b', {}, 'Off')))),
-    h('button', { class: 'btn primary', onclick: close }, 'Done'));
+    h('button', { class: 'btn primary', onclick: close }, first ? 'Start playing' : 'Done'));
   const panel = h('div', { class: 'panel', onclick: (e) => e.stopPropagation() });
   panel.replaceChildren = (...k) => Element.prototype.replaceChildren.apply(panel, k.flat(Infinity));
-  const scrim = h('div', { class: 'scrim', onclick: close }, panel);
+  const scrim = h('div', { class: 'scrim', onclick: () => { if (!first) close(); } }, panel);
   draw();
   document.body.append(scrim);
 }
@@ -886,5 +887,6 @@ VIEWS.progress = () => {
 };
 
 go('home');
+if (!S.setup) { if (S.n > 0) { S.setup = true; save(); } else openSettings(true); }
 if ('serviceWorker' in navigator && !/^(localhost|127\.)/.test(location.hostname)) navigator.serviceWorker.register('sw.js').catch(() => {});
 })();
