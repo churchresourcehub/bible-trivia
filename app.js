@@ -193,7 +193,7 @@ function hud() {
   return h('div', { class: 'hud' },
     h('div', { class: 'pill flame' + (st ? '' : ' off'), title: 'Day streak' }, icon('flame', 22), st),
     h('div', { class: 'pill xp', title: 'Points' }, icon('star', 22), S.xp),
-    h('div', { class: 'sp' }),
+    h('div', { class: 'sp' }, 'Canon'),
     h('button', { class: 'gear', 'aria-label': 'Settings', onclick: openSettings }, icon('gear', 22)));
 }
 let curView = 'home';
@@ -388,7 +388,7 @@ const MODES = [
   ['inorder', 'In Order', 'Sort the sequence', 'order', 4],
   ['review', 'Review', 'Misses come back', 'review', 2],
 ];
-const RANKS = ['Seeker', 'Hearer', 'Reader', 'Student', 'Disciple', 'Scribe', 'Teacher', 'Elder', 'Sage', 'Berean'];
+const RANKS = ['Seeker', 'Hearer', 'Reader', 'Student', 'Disciple', 'Scribe', 'Teacher', 'Elder', 'Sage', 'Master'];
 function rank() {
   const l = Math.floor(Math.sqrt(S.xp / 60)) + 1;
   const a = 60 * (l - 1) ** 2, b = 60 * l * l;
@@ -549,7 +549,7 @@ VIEWS.daily = () => {
     const q = c[Math.floor(r() * c.length)];
     qs.push(q); usedSec.add(q.sec); if (usedSec.size === 8) usedSec.clear();
   }
-  const share = (marks) => `Berean Daily Seven ${t}\n${LEVELS[S.level].name}: ${marks.filter(Boolean).length}/7\n${marks.map((m) => (m ? '\u{1F7E9}' : '\u{1F7E5}')).join('')}`;
+  const share = (marks) => `Canon Daily Seven ${t}\n${LEVELS[S.level].name}: ${marks.filter(Boolean).length}/7\n${marks.map((m) => (m ? '\u{1F7E9}' : '\u{1F7E5}')).join('')}`;
   const copy = (marks, btn) => navigator.clipboard && navigator.clipboard.writeText(share(marks)).then(() => (btn.textContent = 'Copied'));
   const actions = (marks) => [['Home', () => go('home')], ['Copy result', (e) => copy(marks, e.target)], ['Free play', () => go('free')]];
   const d = S.daily[t];

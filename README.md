@@ -1,6 +1,6 @@
-# Berean
+# Canon
 
-Bible recall trivia. Static site, no dependencies, progress kept in the browser (`localStorage` key `berean-v1`).
+Bible recall trivia. Static site, no dependencies, progress kept in the browser (`localStorage` key `berean-v1`, kept from the app's first name so progress carries over).
 
 - `index.html`: shell and all CSS
 - `books.js`: the 66 books, chapter counts, the eight sections, the stops on the Road
