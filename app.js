@@ -35,10 +35,10 @@ function hash(s) { let x = 2166136261; for (let i = 0; i < s.length; i++) { x ^=
 /* ---------- state ---------- */
 const KEY = 'berean-v1';
 const LEVELS = [
-  { name: 'Open table', d: [1, 2], hint: 'The well-known stories. Good for sharing with anyone.' },
-  { name: 'Reader', d: [2, 3], hint: 'What a steady Bible reader knows, with some reach.' },
-  { name: 'Pastor', d: [2, 3, 4], hint: 'No giveaways. Seminary-level recall and the details behind it.' },
-  { name: 'Scholar', d: [3, 4], hint: 'Only the hard half: minor figures, exact numbers, which chapter.' },
+  { name: 'Beginner', d: [1, 2], hint: 'The well-known stories. Good for sharing with anyone.' },
+  { name: 'Easy', d: [2, 3], hint: 'What a steady Bible reader knows, with some reach.' },
+  { name: 'Medium', d: [2, 3, 4], hint: 'No giveaways. Seminary-level recall and the details behind it.' },
+  { name: 'Hard', d: [3, 4], hint: 'Only the hard half: minor figures, exact numbers, which chapter.' },
 ];
 const blank = () => ({ v: 1, level: 2, recall: false, xp: 0, n: 0, c: 0, streak: 0, lastDay: null, q: {}, days: {}, best: {}, daily: {}, flags: {} });
 let S = blank();
@@ -107,7 +107,7 @@ function record(q, correct) {
 const dueList = () => { const t = dayNum(); return Object.keys(S.q).filter((id) => byId[id] && S.q[id].box >= 1 && S.q[id].due <= t); };
 
 /* ---------- navigation ---------- */
-let navTok = 0, keyFn = null, timers = [];
+let navTok = 0, keyFn = null, timers = [], xp0 = 0;
 const setKeys = (fn) => (keyFn = fn);
 const later = (fn, ms) => { const t = setTimeout(fn, ms); timers.push(t); return t; };
 document.addEventListener('keydown', (e) => {
@@ -115,34 +115,144 @@ document.addEventListener('keydown', (e) => {
   if (keyFn && keyFn(e) !== false) e.preventDefault();
 });
 const add = (...k) => M.append(...k.flat(Infinity).filter((x) => x != null && x !== false));
-const TABS = { home: 'Play', road: 'The Road', review: 'Review', progress: 'Progress' };
+
+const sq = (xs, size, rx) => xs.flatMap((y) => xs.map((x) => `<rect x="${x}" y="${y}" width="${size}" height="${size}" rx="${rx}"/>`)).join('');
+const ICON = {
+  home: '<path d="M3 11l9-8 9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/>',
+  road: '<path fill-rule="evenodd" d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/>',
+  review: '<path d="M12 5V2l5 4-5 4V7a5 5 0 0 0-4.6 7l-1.8.9A7 7 0 0 1 12 5zm0 14v3l-5-4 5-4v3a5 5 0 0 0 4.6-7l1.8-.9A7 7 0 0 1 12 19z"/>',
+  progress: '<path d="M4 20V11h4v9zm6 0V4h4v16zm6 0v-6h4v6z"/>',
+  flame: '<path d="M12 2c1 3.5 5 5.5 5 10.5a5 5 0 0 1-10 0c0-1.8.7-3.2 1.7-4.3.3 1.500 1.200 2.300 2.100 2.300C10.500 8 10.500 5 12 2z"/>'.replace(/(\.\d)00/g, '$1'),
+  star: '<path d="M12 2l3 6.3 6.9.9-5 4.8 1.3 6.8-6.2-3.3-6.2 3.3 1.3-6.8-5-4.8 6.9-.9z"/>',
+  gear: '<rect x="3" y="6" width="18" height="2.400" rx="1.200"/><rect x="3" y="11" width="18" height="2.400" rx="1.200"/><rect x="3" y="16" width="18" height="2.400" rx="1.200"/><circle cx="15.500" cy="7.200" r="3"/><circle cx="8.500" cy="12.200" r="3"/><circle cx="16.500" cy="17.200" r="3"/>'.replace(/(\.\d)00/g, '$1'),
+  inf: '<path d="M7 8a4 4 0 1 0 0 8c2.500 0 3.500-2 5-4s2.500-4 5-4a4 4 0 1 1 0 8c-2.500 0-3.500-2-5-4S9.500 8 7 8z" fill="none" stroke="currentColor" stroke-width="2.800"/>'.replace(/(\.\d)00/g, '$1'),
+  board: sq([3, 10, 17], 5, 1.2),
+  bolt: '<path d="M13 2L4 14h6l-1 8 9-12h-6z"/>',
+  wheel: '<circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2.600"/><path d="M12 3v18M3 12h18M5.600 5.600l12.800 12.800M18.400 5.600L5.600 18.400" stroke="currentColor" stroke-width="1.800"/><circle cx="12" cy="12" r="2.500"/>'.replace(/(\.\d)00/g, '$1'),
+  four: sq([3, 13], 8, 2),
+  letters: '<rect x="2" y="5" width="9" height="14" rx="2"/><rect x="13" y="5" width="9" height="14" rx="2" opacity=".55"/>',
+  order: '<rect x="4" y="4" width="8" height="4" rx="1.500"/><rect x="4" y="10" width="12" height="4" rx="1.500"/><rect x="4" y="16" width="16" height="4" rx="1.500"/>'.replace(/(\.\d)00/g, '$1'),
+  sun: '<circle cx="12" cy="12" r="5"/><path d="M12 1.500v3M12 19.500v3M1.500 12h3M19.500 12h3M4.600 4.600l2.100 2.100M17.300 17.300l2.100 2.100M19.400 4.600l-2.100 2.100M6.700 17.300l-2.100 2.100" stroke="currentColor" stroke-width="2.400" stroke-linecap="round"/>'.replace(/(\.\d)00/g, '$1'),
+  flag: '<path d="M5 3v18h2v-7h11l-2.500-4L18 6H7V3z"/>'.replace(/(\.\d)00/g, '$1'),
+  crown: '<path d="M3 8l4.500 4L12 5l4.500 7L21 8l-2 11H5z"/>'.replace(/(\.\d)00/g, '$1'),
+  check: '<path d="M5 12.500l4.500 4.500L19 7.500" fill="none" stroke="currentColor" stroke-width="3.400" stroke-linecap="round" stroke-linejoin="round"/>'.replace(/(\.\d)00/g, '$1'),
+  cross: '<path d="M6.500 6.500l11 11M17.500 6.500l-11 11" fill="none" stroke="currentColor" stroke-width="3.400" stroke-linecap="round"/>'.replace(/(\.\d)00/g, '$1'),
+};
+function icon(name, size = 24) {
+  const s = h('svg', { viewBox: '0 0 24 24', width: size, height: size, fill: 'currentColor', 'aria-hidden': 'true' });
+  s.innerHTML = ICON[name];
+  return s;
+}
+// The lamp: "Your word is a lamp to my feet."
+function mascot(mood, size = 96) {
+  const s = h('svg', { class: 'mascot', viewBox: '0 0 120 120', width: size, height: size, 'aria-hidden': 'true' });
+  const mouth = mood === 'sad' ? 'M50 96q10-8 20 0' : mood === 'happy' ? 'M47 88q13 14 26 0z' : 'M50 90q10 8 20 0';
+  s.innerHTML =
+    '<path d="M60 4c9 13 17 19 17 31a17 17 0 0 1-34 0c0-12 8-18 17-31z" fill="#ffc21a"/>' +
+    '<path d="M60 22c4 6 8 9 8 15a8 8 0 0 1-16 0c0-6 4-9 8-15z" fill="#fff4bf"/>' +
+    '<path d="M12 74c0-6 6-8 12-5l8 4h56c10 0 18 8 18 18s-8 21-46 21S16 100 16 88c0-2 .5-4 1.500-6C14 80 12 77 12 74z" fill="#ff8a1f"/>' +
+    '<path d="M88 73c14-2 24 4 24 14s-10 14-18 10" fill="none" stroke="#e06c00" stroke-width="7" stroke-linecap="round"/>' +
+    '<ellipse cx="60" cy="72" rx="20" ry="6" fill="#e06c00"/>' +
+    '<circle cx="46" cy="82" r="7" fill="#fff"/><circle cx="74" cy="82" r="7" fill="#fff"/>' +
+    `<circle cx="47" cy="${mood === 'sad' ? 84 : 82}" r="3.400" fill="#1b2a41"/><circle cx="75" cy="${mood === 'sad' ? 84 : 82}" r="3.400" fill="#1b2a41"/>` +
+    `<path d="${mouth}" fill="${mood === 'happy' ? '#7a2e00' : 'none'}" stroke="#7a2e00" stroke-width="3.500" stroke-linecap="round" stroke-linejoin="round"/>`;
+  return s;
+}
+
+/* sound, haptics, celebration */
+let actx = null;
+function tone(freqs, dur = 0.11, type = 'sine') {
+  if (S.sound === false) return;
+  try {
+    actx = actx || new (window.AudioContext || window.webkitAudioContext)();
+    if (actx.state === 'suspended') actx.resume();
+    const t0 = actx.currentTime;
+    freqs.forEach((f, i) => {
+      const o = actx.createOscillator(), g = actx.createGain(), t = t0 + i * dur;
+      o.type = type; o.frequency.value = f;
+      g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(0.13, t + 0.012); g.gain.exponentialRampToValueAtTime(0.0001, t + dur * 1.5);
+      o.connect(g); g.connect(actx.destination); o.start(t); o.stop(t + dur * 1.6);
+    });
+  } catch (e) { /* no audio */ }
+}
+const sfx = { ok: () => tone([660, 990]), no: () => tone([233, 175], 0.15, 'triangle'), win: () => tone([523, 659, 784, 1047], 0.1), tap: () => tone([520], 0.04) };
+const buzz = (ok) => { try { if (navigator.vibrate) navigator.vibrate(ok ? 12 : [25, 40, 25]); } catch (e) { /* unsupported */ } };
+function confetti() {
+  if (matchMedia('(prefers-reduced-motion:reduce)').matches) return;
+  const colors = SEC.map((s) => s.color).concat('#ffc21a');
+  const c = h('div', { class: 'confetti' }, Array.from({ length: 44 }, () => h('i', { style: `left:${Math.random() * 100}%;background:${rand(colors)};--dx:${Math.round(Math.random() * 160 - 80)}px;--rot:${Math.round(Math.random() * 900 - 450)}deg;animation-duration:${(1.4 + Math.random() * 1.4).toFixed(2)}s;animation-delay:${(Math.random() * 0.35).toFixed(2)}s` })));
+  document.body.append(c);
+  setTimeout(() => c.remove(), 3400);
+}
+
+const TABS = { home: ['Play', 'home'], road: ['Road', 'road'], review: ['Review', 'review'], progress: ['Progress', 'progress'] };
 const VIEWS = {};
+const streakNow = () => (S.streak && (S.lastDay === dateKey() || dayNum() - 1 === dayNum(new Date(S.lastDay + 'T12:00'))) ? S.streak : 0);
+function hud() {
+  const st = streakNow();
+  return h('div', { class: 'hud' },
+    h('div', { class: 'pill flame' + (st ? '' : ' off'), title: 'Day streak' }, icon('flame', 22), st),
+    h('div', { class: 'pill xp', title: 'Points' }, icon('star', 22), S.xp),
+    h('div', { class: 'sp' }),
+    h('button', { class: 'gear', 'aria-label': 'Settings', onclick: openSettings }, icon('gear', 22)));
+}
+let curView = 'home';
 function go(name, arg) {
   navTok++; setKeys(null); timers.forEach(clearTimeout); timers = [];
-  document.body.classList.toggle('playing', !(name in TABS));
+  const tab = name in TABS;
+  if (tab) curView = name;
+  document.body.classList.toggle('playing', !tab);
   TABS_EL.replaceChildren(...Object.keys(TABS).map((k) => {
     const due = k === 'review' ? dueList().length : 0;
-    return h('button', { class: k === name ? 'on' : '', onclick: () => go(k) }, TABS[k], due ? h('span', { class: 'badge' }, due > 99 ? '99+' : due) : null);
+    return h('button', { class: k === name ? 'on' : '', onclick: () => go(k) }, icon(TABS[k][1], 26), TABS[k][0], due ? h('span', { class: 'badge' }, due > 99 ? '99+' : due) : null);
   }));
   M.replaceChildren();
+  if (tab) M.append(hud());
   VIEWS[name](arg);
   window.scrollTo(0, 0);
 }
+function openSettings() {
+  const close = () => { scrim.remove(); go(curView); };
+  const draw = () => panel.replaceChildren(
+    h('h2', {}, 'Settings'),
+    h('h3', {}, 'Difficulty'),
+    LEVELS.map((l, i) => h('button', { class: 'choice' + (S.level === i ? ' on' : ''), onclick: () => { S.level = i; save(); draw(); } }, h('span', { class: 'dot' }), h('div', {}, h('b', {}, l.name), h('span', {}, l.hint)))),
+    h('h3', {}, 'Answering questions'),
+    h('div', {},
+      h('button', { class: 'choice' + (S.recall ? '' : ' on'), onclick: () => { S.recall = false; save(); draw(); } }, h('span', { class: 'dot' }), h('div', {}, h('b', {}, 'Multiple Choice'), h('span', {}, 'Pick from four'))),
+      h('button', { class: 'choice' + (S.recall ? ' on' : ''), onclick: () => { S.recall = true; save(); draw(); } }, h('span', { class: 'dot' }), h('div', {}, h('b', {}, 'Fill in the Blank'), h('span', {}, 'Type the answer')))),
+    h('h3', {}, 'Sound'),
+    h('div', { class: 'two' },
+      h('button', { class: 'choice' + (S.sound === false ? '' : ' on'), onclick: () => { S.sound = true; save(); draw(); sfx.ok(); } }, h('span', { class: 'dot' }), h('div', {}, h('b', {}, 'On'))),
+      h('button', { class: 'choice' + (S.sound === false ? ' on' : ''), onclick: () => { S.sound = false; save(); draw(); } }, h('span', { class: 'dot' }), h('div', {}, h('b', {}, 'Off')))),
+    h('button', { class: 'btn primary', onclick: close }, 'Done'));
+  const panel = h('div', { class: 'panel', onclick: (e) => e.stopPropagation() });
+  panel.replaceChildren = (...k) => Element.prototype.replaceChildren.apply(panel, k.flat(Infinity));
+  const scrim = h('div', { class: 'scrim', onclick: close }, panel);
+  draw();
+  document.body.append(scrim);
+}
 function stage(title, onClose) {
+  xp0 = S.xp;
   const status = h('div', { class: 'status' });
   const host = h('div');
   host.replaceChildren = (...k) => Element.prototype.replaceChildren.apply(host, k.flat(Infinity).filter((x) => x != null && x !== false));
-  const prog = h('div', { class: 'prog', style: 'display:none' }, h('i'));
+  const prog = h('div', { class: 'prog', style: 'display:none' }, h('i', { style: 'width:0%' }));
   M.replaceChildren(h('div', { class: 'top' }, h('button', { class: 'x', 'aria-label': 'Close', onclick: () => (onClose ? onClose() : go('home')) }, '✕'), h('h2', {}, title), status), prog, host);
-  return { host, status, setProg(f) { prog.style.display = ''; prog.firstChild.style.width = Math.round(f * 100) + '%'; } };
+  return { host, status, setProg(f) { prog.style.display = ''; prog.firstChild.style.width = Math.max(4, Math.round(f * 100)) + '%'; } };
 }
 function summary(host, o) {
   setKeys(null);
-  host.replaceChildren(h('div', { class: 'card sum' },
+  const m = /^(\d+) \/ (\d+)$/.exec(String(o.big));
+  const good = m ? +m[1] / +m[2] >= 0.7 : o.good !== false;
+  const gained = S.xp - xp0;
+  if (good) { sfx.win(); confetti(); }
+  host.replaceChildren(h('div', { class: 'sum' }, mascot(good ? 'happy' : 'sad', 120),
     h('h2', {}, o.title), h('div', { class: 'big' }, o.big),
+    gained > 0 ? h('div', { class: 'xpchip' }, icon('star', 18), `+${gained} points`) : null,
+    o.marks ? h('div', { class: 'marks' }, o.marks.map((x) => h('i', { class: x == null ? 'na' : x ? 'ok' : '' }))) : null,
     (o.lines || []).map((l) => h('p', {}, l)),
-    o.marks ? h('div', { class: 'marks' }, o.marks.map((m) => h('i', { class: m == null ? 'na' : m ? 'ok' : '' }))) : null,
-    h('div', { class: 'row' }, o.actions.map(([label, fn], i) => h('button', { class: 'btn' + (i === 0 ? ' primary' : ''), onclick: fn }, label)))));
+    h('div', { class: 'sumbtns' }, o.actions.map(([label, fn], i) => h('button', { class: 'btn' + (i === 0 ? ' primary' : ''), onclick: fn }, label)))));
 }
 function best(key, val, lower) {
   const old = S.best[key];
@@ -153,44 +263,102 @@ function best(key, val, lower) {
 const bump = (key) => { S.best[key] = (S.best[key] || 0) + 1; save(); };
 const chip = (sec) => h('span', { class: 'chip', style: '--c:' + SEC[sec].color }, SEC[sec].name);
 
+/* ---------- checking a typed answer ---------- */
+const NUMW = { zero: 0, one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10, eleven: 11, twelve: 12, thirteen: 13, fourteen: 14, fifteen: 15, sixteen: 16, seventeen: 17, eighteen: 18, nineteen: 19, twenty: 20, thirty: 30, forty: 40, fifty: 50, sixty: 60, seventy: 70, eighty: 80, ninety: 90,
+  first: 1, second: 2, third: 3, fourth: 4, fifth: 5, sixth: 6, seventh: 7, eighth: 8, ninth: 9, tenth: 10, eleventh: 11, twelfth: 12 };
+const STOP = new Set(['the', 'a', 'an', 'of', 'and', 'to', 'in', 'on', 'at', 'his', 'her', 'their', 'chapter', 'verse', 'psalm', 'day', 'years', 'year', 'days', 'times', 'men', 'people', 'called', 'son', 'daughter', 'king']);
+function tokens(s) {
+  const raw = String(s).toLowerCase().replace(/(\d),(\d)/g, '$1$2').replace(/(\d)(st|nd|rd|th)\b/g, '$1').replace(/[^a-z0-9]+/g, ' ').trim().split(' ').filter(Boolean);
+  const out = [];
+  for (const w of raw) {
+    const last = out[out.length - 1];
+    if (w in NUMW) {
+      const v = NUMW[w];
+      if (typeof last === 'number' && last >= 20 && last % 10 === 0 && v < 10 && last < 100) out[out.length - 1] = last + v;
+      else if (typeof last === 'number' && last >= 100 && v < 100) out[out.length - 1] = last + v;
+      else out.push(v);
+    } else if (w === 'hundred' || w === 'thousand') {
+      const mul = w === 'hundred' ? 100 : 1000;
+      if (typeof last === 'number') out[out.length - 1] = last * mul; else out.push(mul);
+    } else if (/^\d+$/.test(w)) out.push(+w);
+    else if (!STOP.has(w)) out.push(w);
+  }
+  return out;
+}
+function lev(a, b) {
+  if (Math.abs(a.length - b.length) > 3) return 9;
+  let prev = Array.from({ length: b.length + 1 }, (_, i) => i), pp = prev;
+  for (let i = 1; i <= a.length; i++) {
+    const cur = [i];
+    for (let j = 1; j <= b.length; j++) { cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) cur[j] = Math.min(cur[j], pp[j - 2] + 1); }
+    pp = prev; prev = cur;
+  }
+  return prev[b.length];
+}
+const close = (a, b) => (typeof a === 'number' || typeof b === 'number' ? a === b : a === b || (Math.min(a.length, b.length) >= 4 && lev(a, b) <= (Math.max(a.length, b.length) >= 10 ? 2 : 1)));
+function matches(input, answer) {
+  const u = tokens(input), a = tokens(answer);
+  if (!u.length || !a.length) return false;
+  const nums = a.filter((x) => typeof x === 'number');
+  if (nums.length) { const un = u.filter((x) => typeof x === 'number'); if (un.length !== nums.length || !nums.every((n, i) => n === un[i])) return false; if (a.length === nums.length) return true; }
+  const js = (t) => t.join('');
+  if (close(js(u.map(String)), js(a.map(String)))) return true;
+  if (!u.every((x) => a.some((y) => close(x, y)))) return false;
+  const hit = a.filter((y) => u.some((x) => close(x, y))).length;
+  return hit * 2 >= a.length;
+}
+
 /* ---------- the question card ---------- */
 function askQ(host, q, o = {}) {
   return new Promise((resolve) => {
-    const recall = S.recall && !o.forceMC;
+    const typed = S.recall && !o.forceMC;
     const tok = navTok;
-    let done = false, tId = null;
-    const fb = h('div', { class: 'fb' });
-    const flag = () => h('button', { class: 'link', onclick: (e) => { if (S.flags[q.id]) delete S.flags[q.id]; else S.flags[q.id] = 1; save(); e.target.textContent = S.flags[q.id] ? 'Flagged for review' : 'Flag this question'; } }, S.flags[q.id] ? 'Flagged for review' : 'Flag this question');
-    const detail = () => [h('div', { class: 'ref' }, q.ref), q.note ? h('p', { class: 'note' }, q.note) : null].filter(Boolean);
-    const end = (correct, timeout) => { if (!o.noRecord) record(q, correct); return { correct, timeout: !!timeout }; };
-    let body, bar = null;
+    let done = false, tId = null, bar = null, body;
+    const flagBtn = () => h('button', { class: 'flagbtn' + (S.flags[q.id] ? ' on' : ''), 'aria-label': 'Flag this question', title: 'Flag this question', onclick: (e) => { if (S.flags[q.id]) delete S.flags[q.id]; else S.flags[q.id] = 1; save(); e.currentTarget.classList.toggle('on', !!S.flags[q.id]); } }, icon('flag', 20));
+    const wrap = h('div', { class: 'qwrap' });
+    const sheet = (correct, title, showAns, buttons) => {
+      wrap.classList.add('answered');
+      wrap.append(h('div', { class: 'sheet ' + (correct ? 'ok' : 'no') }, h('div', { class: 'sheetin' },
+        h('div', { class: 'sheethead' }, h('span', { class: 'mark' }, icon(correct ? 'check' : 'cross', 22)), h('b', {}, title), flagBtn()),
+        showAns ? h('div', { class: 'sans' }, q.a) : null, h('div', { class: 'sref' }, q.ref), q.note ? h('p', { class: 'snote' }, q.note) : null,
+        h('div', { class: 'sbtns' }, buttons))));
+    };
+    const cheer = () => rand(['Correct!', 'Yes!', 'That’s it!', 'Well remembered!', 'Right!']);
+    const settle = (correct, timeout) => { setKeys(null); if (!o.noRecord) record(q, correct); resolve({ correct, timeout: !!timeout }); };
+    const react = (correct) => { (correct ? sfx.ok : sfx.no)(); buzz(correct); };
+    const nextLabel = o.nextLabel || 'Continue';
 
-    if (recall) {
-      const show = () => {
+    if (typed) {
+      const input = h('input', { class: 'fill', type: 'text', placeholder: 'Type your answer', autocomplete: 'off', autocapitalize: 'off', autocorrect: 'off', spellcheck: 'false', enterkeyhint: 'done', 'aria-label': 'Your answer' });
+      const check = (skip) => {
         if (done) return; done = true; clearTimeout(tId);
-        const grade = (ok) => { setKeys(null); resolve(end(ok)); };
-        body.replaceWith(h('div', {}, h('div', { class: 'bigans' }, q.a), detail(),
-          h('div', { class: 'grade' },
-            h('button', { class: 'btn yes', onclick: () => grade(true) }, 'Had it'),
-            h('button', { class: 'btn nope', onclick: () => grade(false) }, 'Missed it')),
-          h('div', { class: 'fbrow' }, flag(), h('span', { class: 'hint' }, 'Keys: 1 had it, 2 missed'))));
-        setKeys((e) => { if (e.key === '1' || e.key === 'y' || e.key === 'Enter') grade(true); else if (e.key === '2' || e.key === 'n') grade(false); else return false; });
+        const val = input.value.trim();
+        const correct = !skip && matches(val, q.a);
+        input.disabled = true; input.blur(); input.classList.add(correct ? 'right' : 'wrong');
+        body.querySelectorAll('button').forEach((b) => (b.disabled = true));
+        react(correct);
+        sheet(correct, correct ? cheer() : val && !skip ? 'Not quite' : 'Here it is', true, [
+          !correct && val && !skip ? h('button', { class: 'btn', onclick: () => settle(true) }, 'I was right') : null,
+          h('button', { class: 'btn ' + (correct ? 'good' : 'bad'), onclick: () => settle(correct) }, nextLabel)]);
+        setKeys((e) => { if (e.key === 'Enter' || e.key === ' ') settle(correct); else return false; });
       };
-      body = h('button', { class: 'reveal', onclick: show }, 'Say it to yourself, then show the answer');
-      setKeys((e) => { if (e.key === ' ' || e.key === 'Enter') show(); else return false; });
-      if (o.timer) tId = later(() => { if (tok === navTok) show(); }, o.timer * 1000);
+      body = h('form', { class: 'fillform', onsubmit: (e) => { e.preventDefault(); if (input.value.trim()) check(false); } }, input,
+        h('div', { class: 'sbtns' }, h('button', { class: 'btn', type: 'button', onclick: () => check(true) }, 'Don’t know'), h('button', { class: 'btn primary', type: 'submit' }, 'Check')));
+      later(() => { if (tok === navTok && !done) input.focus({ preventScroll: true }); }, 60);
+      if (o.timer) tId = later(() => { if (tok === navTok) check(true); }, o.timer * 1000);
     } else {
       const opts = shuffle([q.a, ...shuffle(q.d).slice(0, (o.choices || 4) - 1)]);
       const btns = opts.map((t, i) => h('button', { class: 'opt', onclick: () => choose(i) }, h('kbd', {}, i + 1), h('span', {}, t)));
       const choose = (i, timeout) => {
         if (done) return; done = true; clearTimeout(tId);
-        if (bar) bar.firstChild.style.transitionDuration = '0s';
+        if (bar) { bar.firstChild.style.transitionDuration = '0s'; bar.firstChild.style.width = getComputedStyle(bar.firstChild).width; }
         const correct = i != null && opts[i] === q.a;
         btns.forEach((b, j) => { b.disabled = true; if (opts[j] === q.a) b.classList.add('right'); else if (j === i) b.classList.add('wrong'); else b.classList.add('dim'); });
-        const res = end(correct, timeout);
+        react(correct);
+        if (!o.noRecord) record(q, correct);
+        const res = { correct, timeout: !!timeout };
         const next = () => { setKeys(null); resolve(res); };
-        fb.append(h('div', { class: 'verdict ' + (correct ? 'ok' : 'no') }, correct ? 'Correct' : timeout ? 'Out of time' : 'Not quite'), ...detail(),
-          h('div', { class: 'fbrow' }, flag(), h('button', { class: 'btn primary', onclick: next }, o.nextLabel || 'Continue')));
+        sheet(correct, correct ? cheer() : timeout ? 'Out of time' : 'Not quite', !correct, h('button', { class: 'btn ' + (correct ? 'good' : 'bad'), onclick: next }, nextLabel));
         setKeys((e) => { if (e.key === 'Enter' || e.key === ' ') next(); else return false; });
       };
       body = h('div', { class: 'opts' }, btns);
@@ -202,39 +370,48 @@ function askQ(host, q, o = {}) {
         tId = later(() => { if (tok === navTok) choose(null, true); }, o.timer * 1000);
       }
     }
-    host.replaceChildren(h('div', { class: 'qcard' },
+    wrap.append(h('div', { class: 'qcard' },
       h('div', { class: 'qmeta' }, chip(q.sec), h('span', { class: 'pips', title: 'Difficulty ' + q.diff + ' of 4' }, [1, 2, 3, 4].map((i) => h('i', { class: i <= q.diff ? 'on' : '' }))), o.tag ? h('span', { class: 'tag' }, o.tag) : null),
-      bar, h('h2', { class: 'qtext' }, q.q), body, fb));
+      bar, h('h2', { class: 'qtext' }, q.q), body));
+    host.replaceChildren(wrap);
   });
 }
 
 /* ---------- home ---------- */
 const MODES = [
-  ['free', 'Free play', 'Endless mixed questions. Pick the sections, stop when you like.', 5],
-  ['board', 'The Board', 'Five columns, rising stakes, a hidden double and a final wager.', 1],
-  ['gauntlet', 'Gauntlet', 'Twelve questions on a clock, each harder. One miss ends the run.', 7],
-  ['circuit', 'Circuit', 'Spin through the eight sections of the canon and earn each seal.', 3],
-  ['fourfold', 'Fourfold', 'Sixteen names, four hidden groups. Four mistakes allowed.', 6],
-  ['namesake', 'Namesake', 'Work out the person, place or thing from letters and clues.', 2],
-  ['inorder', 'In Order', 'Put events, people and books back in sequence.', 4],
+  ['free', 'Free play', 'Endless mix', 'inf', 5],
+  ['board', 'The Board', 'Stakes and wagers', 'board', 1],
+  ['gauntlet', 'Gauntlet', 'One miss and out', 'bolt', 0],
+  ['circuit', 'Circuit', 'Spin the canon', 'wheel', 3],
+  ['fourfold', 'Fourfold', 'Four hidden groups', 'four', 6],
+  ['namesake', 'Namesake', 'Guess the word', 'letters', 7],
+  ['inorder', 'In Order', 'Sort the sequence', 'order', 4],
+  ['review', 'Review', 'Misses come back', 'review', 2],
 ];
+const RANKS = ['Seeker', 'Hearer', 'Reader', 'Student', 'Disciple', 'Scribe', 'Teacher', 'Elder', 'Sage', 'Berean'];
+function rank() {
+  const l = Math.floor(Math.sqrt(S.xp / 60)) + 1;
+  const a = 60 * (l - 1) ** 2, b = 60 * l * l;
+  return { l, title: RANKS[Math.min(RANKS.length - 1, Math.floor((l - 1) / 2))], f: (S.xp - a) / (b - a), left: b - S.xp };
+}
+const GOAL = 20;
 VIEWS.home = () => {
-  const t = dateKey(); const d = S.daily[t];
-  const seg = (items, cur, set) => h('div', { class: 'seg' }, items.map((label, i) => h('button', { class: i === cur ? 'on' : '', onclick: () => { set(i); save(); go('home'); } }, label)));
+  const t = dateKey(); const d = S.daily[t]; const lv = rank(); const n = S.days[t] || 0;
+  let nextU = B.units.findIndex((u) => { const qs = unitQs(u); return qs.length && mastery(qs) / qs.length < 0.8; });
+  if (nextU < 0) nextU = 0;
   add(
-    h('div', { class: 'brand' }, h('h1', {}, 'Berean'),
-      h('div', { class: 'tally' }, h('b', {}, S.streak && (S.lastDay === t || dayNum() - 1 === dayNum(new Date(S.lastDay + 'T12:00'))) ? S.streak : 0), ' day streak', h('br'), h('b', {}, S.days[t] || 0), ' answered today')),
-    h('p', { class: 'sub' }, 'They examined the scriptures every day. Play as long as you like.'),
-    h('div', { class: 'card daily' },
-      h('div', {}, h('h2', {}, 'Daily Seven'), h('p', {}, d ? `Today: ${d.r.filter(Boolean).length} of 7. A new set tomorrow.` : 'Seven questions, easier to harder. The same set all day.')),
-      h('button', { class: 'btn primary', onclick: () => go('daily') }, d ? 'View' : 'Play')),
-    h('div', { style: 'margin-top:16px' },
-      h('div', { class: 'setline' }, h('label', {}, 'Difficulty'), seg(LEVELS.map((l) => l.name), S.level, (i) => (S.level = i))),
-      h('div', { class: 'setline' }, h('label', {}, 'Answers'), seg(['Choices', 'From memory'], S.recall ? 1 : 0, (i) => (S.recall = !!i))),
-      h('p', { class: 'hint' }, LEVELS[S.level].hint + (S.recall ? ' From memory: no options shown; you recall the answer, reveal it, and mark yourself.' : ''))),
+    h('div', { class: 'hero' }, mascot(n >= GOAL ? 'happy' : 'idle', 96),
+      h('div', { class: 'herotext' }, h('div', { class: 'lvl' }, 'Level ' + lv.l), h('h1', {}, lv.title),
+        h('div', { class: 'meter' }, h('i', { style: `width:${Math.max(3, lv.f * 100)}%` })), h('small', {}, `${lv.left} points to level ${lv.l + 1}`))),
+    h('div', { class: 'goal' }, h('b', {}, n >= GOAL ? 'Daily goal met' : 'Daily goal'), h('div', { class: 'meter gold' }, h('i', { style: `width:${Math.min(100, (n / GOAL) * 100)}%` })), h('span', {}, `${n}/${GOAL}`)),
+    h('button', { class: 'banner daily', onclick: () => go('daily') }, h('span', { class: 'bi' }, icon('sun', 30)),
+      h('div', {}, h('b', {}, 'Daily Seven'), h('span', {}, d ? `You got ${d.r.filter(Boolean).length} of 7 today` : 'Today’s seven are waiting')), h('span', { class: 'go' }, d ? 'VIEW' : 'PLAY')),
+    h('button', { class: 'banner road', onclick: () => go('lesson', nextU) }, h('span', { class: 'bi' }, icon('road', 30)),
+      h('div', {}, h('b', {}, 'The Road'), h('span', {}, 'Next stop: ' + B.units[nextU].name)), h('span', { class: 'go' }, 'GO')),
     h('h3', { class: 'sect' }, 'Games'),
-    h('div', { class: 'modes' }, MODES.map(([id, name, desc, sec]) => h('button', { class: 'mode', style: '--c:' + SEC[sec].color, onclick: () => go(id) }, h('b', {}, name), h('span', {}, desc), modeNote(id) ? h('em', {}, modeNote(id)) : null))),
-    h('p', { class: 'hint', style: 'margin-top:22px' }, `${D.questions.length} written questions across all 66 books, plus canon-order drills, ${D.groups.length} group sets, ${D.words.length} words and ${D.sequences.length} sequences.`));
+    h('div', { class: 'modes' }, MODES.map(([id, name, desc, ic, sec]) => h('button', { class: 'mode', style: '--c:' + SEC[sec].color, onclick: () => go(id) }, h('span', { class: 'mi' }, icon(ic, 30)), h('b', {}, name), h('em', {}, modeNote(id) || desc)))),
+    h('button', { class: 'setpill', onclick: openSettings }, icon('gear', 18), `${LEVELS[S.level].name} · ${S.recall ? 'Fill in the Blank' : 'Multiple Choice'}`),
+    h('p', { class: 'foot' }, `${D.questions.length} questions · ${D.groups.length} group sets · ${D.words.length} words · ${D.sequences.length} sequences`));
 };
 function modeNote(id) {
   const b = S.best;
@@ -244,6 +421,7 @@ function modeNote(id) {
   if (id === 'fourfold' && b.ffPlayed) return `Solved ${b.ffWon || 0} of ${b.ffPlayed}`;
   if (id === 'namesake' && b.nsPlayed) return `Solved ${b.nsWon || 0} of ${b.nsPlayed}`;
   if (id === 'inorder' && b.ioPlayed) return `Perfect ${b.ioWon || 0} of ${b.ioPlayed}`;
+  if (id === 'review') { const n = dueList().length; if (n) return n + ' due now'; }
   return '';
 }
 
@@ -300,23 +478,33 @@ async function runSet(title, qs, o = {}) {
 /* ---------- the road ---------- */
 const unitQs = (u) => ALL.filter((q) => !q.gen && u.books.includes(q.book));
 const mastery = (qs) => qs.filter((q) => S.q[q.id] && S.q[q.id].l).length;
-function ring(f, color) {
-  const r = 18, c = 2 * Math.PI * r;
-  return h('svg', { class: 'ring', viewBox: '0 0 44 44' },
-    h('circle', { cx: 22, cy: 22, r, fill: 'none', stroke: 'var(--soft)', 'stroke-width': 5 }),
-    h('circle', { cx: 22, cy: 22, r, fill: 'none', stroke: color, 'stroke-width': 5, 'stroke-linecap': 'round', 'stroke-dasharray': `${c * f} ${c}`, transform: 'rotate(-90 22 22)' }),
-    h('text', { x: 22, y: 26, 'text-anchor': 'middle' }, Math.round(f * 100)));
+function ring(f) {
+  const r = 46, c = 2 * Math.PI * r;
+  return h('svg', { class: 'ring', viewBox: '0 0 100 100' },
+    h('circle', { cx: 50, cy: 50, r, fill: 'none', stroke: 'var(--soft)', 'stroke-width': 7 }),
+    f > 0 ? h('circle', { cx: 50, cy: 50, r, fill: 'none', stroke: 'var(--gold)', 'stroke-width': 7, 'stroke-linecap': 'round', 'stroke-dasharray': `${c * f} ${c}`, transform: 'rotate(-90 50 50)' }) : null);
 }
 VIEWS.road = () => {
-  add(h('div', { class: 'brand' }, h('h1', {}, 'The Road')), h('p', { class: 'sub' }, 'Genesis to Revelation, a stop at a time. Every stop is open; the ring shows how much of it you currently hold.'));
+  const stats = B.units.map((u) => { const qs = unitQs(u); const m = mastery(qs); return { m, n: qs.length, f: qs.length ? m / qs.length : 0 }; });
+  let cur = stats.findIndex((s) => s.n && s.f < 0.8);
+  if (cur < 0) cur = 0;
+  const map = h('div', { class: 'map' });
   let last = -1;
   B.units.forEach((u, i) => {
-    if (u.sec !== last) { last = u.sec; add(h('div', { class: 'sechead' }, chip(u.sec))); }
-    const qs = unitQs(u); const m = mastery(qs);
-    const seen = qs.filter((q) => S.q[q.id]).length;
-    add(h('button', { class: 'unit', onclick: () => go('lesson', i) }, ring(qs.length ? m / qs.length : 0, SEC[u.sec].color),
-      h('div', {}, h('b', {}, u.name), h('span', {}, qs.length ? `${m} of ${qs.length} held · ${qs.length - seen} not yet seen` : 'No questions yet'))));
+    const s = stats[i]; const color = SEC[u.sec].color;
+    if (u.sec !== last) {
+      last = u.sec;
+      const inSec = B.units.map((x, j) => (x.sec === u.sec ? stats[j] : null)).filter(Boolean);
+      map.append(h('div', { class: 'mapsec', style: '--c:' + color }, SEC[u.sec].name, h('small', {}, `${inSec.reduce((a, x) => a + x.m, 0)} of ${inSec.reduce((a, x) => a + x.n, 0)} held`)));
+    }
+    const done = s.f >= 0.8;
+    map.append(h('div', { class: 'stop', style: `--c:${color};--x:${Math.round(Math.sin(i * 1.05) * 72)}px` },
+      i === cur ? h('div', { class: 'bubble' }, s.m ? 'KEEP GOING' : 'START') : null,
+      h('button', { class: 'node' + (done ? ' done' : '') + (i === cur ? ' cur' : ''), 'aria-label': u.name, onclick: () => go('lesson', i) }, ring(s.f), done ? icon('crown', 32) : s.m ? Math.round(s.f * 100) + '%' : icon('star', 30)),
+      h('b', {}, u.name), h('small', {}, `${s.m} of ${s.n}`)));
   });
+  add(h('div', { class: 'brand' }, h('h1', {}, 'The Road')), h('p', { class: 'sub' }, 'Genesis to Revelation. Every stop is open; the ring fills as you hold more of it.'), map);
+  later(() => { const el = map.querySelector('.cur'); if (el && cur > 1) el.scrollIntoView({ block: 'center', behavior: 'smooth' }); }, 120);
 };
 VIEWS.lesson = (i) => {
   const u = B.units[i]; const f = { books: new Set(u.books), noGen: true };
@@ -472,7 +660,7 @@ VIEWS.circuit = () => {
   }), h('circle', { cx: 100, cy: 100, r: 14, fill: 'var(--bg)' }));
   const seals = h('div', { class: 'seals' });
   const msg = h('div', { class: 'msg' });
-  const spinBtn = h('button', { class: 'btn primary', onclick: () => spin() }, 'Spin');
+  const spinBtn = h('button', { class: 'btn primary spin', onclick: () => spin() }, 'Spin');
   const table = h('div', {}, h('div', { class: 'wheelwrap' }, h('div', { class: 'pin' }), wheel), msg, h('div', { class: 'row', style: 'justify-content:center' }, spinBtn));
   const qhost = h('div');
   st.host.append(seals, table, qhost);
@@ -698,4 +886,5 @@ VIEWS.progress = () => {
 };
 
 go('home');
+if ('serviceWorker' in navigator && !/^(localhost|127\.)/.test(location.hostname)) navigator.serviceWorker.register('sw.js').catch(() => {});
 })();

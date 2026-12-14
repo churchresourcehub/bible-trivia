@@ -1,14 +1,14 @@
 // The 66 books: canon order, chapter counts, section. Shared by the app (browser) and build.js (node).
 (function (root) {
   const sections = [
-    { name: 'Pentateuch', short: 'Law', color: '#8a5a2b' },
-    { name: 'History', short: 'History', color: '#a33b2a' },
-    { name: 'Poetry & Wisdom', short: 'Wisdom', color: '#94700a' },
-    { name: 'Major Prophets', short: 'Major', color: '#2f6f5e' },
-    { name: 'Minor Prophets', short: 'Minor', color: '#3f7482' },
-    { name: 'Gospels', short: 'Gospels', color: '#2d4f8a' },
-    { name: 'Acts & Paul', short: 'Paul', color: '#6b3f7a' },
-    { name: 'Letters & Revelation', short: 'Letters', color: '#7a2f4f' },
+    { name: 'Pentateuch', short: 'Law', color: '#ff8a1f' },
+    { name: 'History', short: 'History', color: '#f2545b' },
+    { name: 'Poetry & Wisdom', short: 'Wisdom', color: '#e3a008' },
+    { name: 'Major Prophets', short: 'Major', color: '#1fb57a' },
+    { name: 'Minor Prophets', short: 'Minor', color: '#12a8b8' },
+    { name: 'Gospels', short: 'Gospels', color: '#2f80ff' },
+    { name: 'Acts & Paul', short: 'Paul', color: '#9b5de5' },
+    { name: 'Letters & Revelation', short: 'Letters', color: '#ec4899' },
   ];
   const raw = [
     ['Genesis', 50, 0], ['Exodus', 40, 0], ['Leviticus', 27, 0], ['Numbers', 36, 0], ['Deuteronomy', 34, 0],
