@@ -1,7 +1,7 @@
 [
 {"id": "gen-161", "q": "What is the first book of the Bible?", "a": "Genesis", "d": ["Exodus", "Psalms", "Matthew"], "ref": "Genesis 1:1", "book": "Genesis", "cat": "structure", "diff": 1},
 {"id": "gen-162", "q": "The Bible opens with God creating what?", "a": "The heavens and the earth", "d": ["The sun and the moon", "The land and the sea", "The man and the woman"], "ref": "Genesis 1:1", "book": "Genesis", "cat": "events", "diff": 1},
-{"id": "gen-163", "q": "What did God call the light he had made?", "a": "Day", "d": ["Sky", "Sun", "Morning"], "ref": "Genesis 1:5", "book": "Genesis", "cat": "sayings", "diff": 1},
+{"id": "gen-163", "q": "What did God call the light he had made?", "a": "Day", "d": ["Sky", "Sun", "Morning"], "ref": "Genesis 1:5", "book": "Genesis", "cat": "sayings", "diff": 2},
 {"id": "gen-164", "q": "On which day did God rest from all the work of creation?", "a": "Seventh", "d": ["Sixth", "Third", "Tenth"], "ref": "Genesis 2:2-3", "book": "Genesis", "cat": "numbers", "diff": 1},
 {"id": "gen-165", "q": "Who was the first man?", "a": "Adam", "d": ["Noah", "Abraham", "Seth"], "ref": "Genesis 2:7", "book": "Genesis", "cat": "people", "diff": 1, "note": "The NRSV first uses Adam as a name at Genesis 4:25."},
 {"id": "gen-166", "q": "From what did the LORD God form the first man?", "a": "Dust of the ground", "d": ["Clay of the river", "Sand of the sea", "Ashes of a fire"], "ref": "Genesis 2:7", "book": "Genesis", "cat": "objects", "diff": 1},

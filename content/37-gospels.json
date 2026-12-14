@@ -1,0 +1,1129 @@
+[
+  {
+    "id": "mat-115",
+    "q": "Who baptized Jesus?",
+    "a": "John the Baptist",
+    "d": [
+      "Simon Peter",
+      "The prophet Elijah",
+      "Zechariah the priest"
+    ],
+    "ref": "Matthew 3:13-15",
+    "book": "Matthew",
+    "cat": "people",
+    "diff": 1
+  },
+  {
+    "id": "mat-116",
+    "q": "In the Lord's Prayer we ask that God's will be done 'on earth as it is in' where?",
+    "a": "Heaven",
+    "d": [
+      "Jerusalem",
+      "The temple",
+      "Eden"
+    ],
+    "ref": "Matthew 6:10",
+    "book": "Matthew",
+    "cat": "sayings",
+    "diff": 1
+  },
+  {
+    "id": "mat-117",
+    "q": "Finish the saying of Jesus: 'Do not judge, so that you may not be' what?",
+    "a": "Judged",
+    "d": [
+      "Punished",
+      "Hated",
+      "Forgotten"
+    ],
+    "ref": "Matthew 7:1",
+    "book": "Matthew",
+    "cat": "sayings",
+    "diff": 1
+  },
+  {
+    "id": "mat-118",
+    "q": "In the story Jesus told, a foolish man built his house on sand. What happened to the house when the rain, floods and winds came?",
+    "a": "It fell",
+    "d": [
+      "It burned",
+      "It stood firm",
+      "It floated away"
+    ],
+    "ref": "Matthew 7:26-27",
+    "book": "Matthew",
+    "cat": "events",
+    "diff": 1
+  },
+  {
+    "id": "mat-119",
+    "q": "Which disciple got out of the boat and walked on the water toward Jesus?",
+    "a": "Peter",
+    "d": [
+      "John",
+      "Andrew",
+      "Thomas"
+    ],
+    "ref": "Matthew 14:28-29",
+    "book": "Matthew",
+    "cat": "people",
+    "diff": 1
+  },
+  {
+    "id": "mat-120",
+    "q": "Jesus said the greatest commandment is to love whom with all your heart, soul and mind?",
+    "a": "The Lord your God",
+    "d": [
+      "Your father and mother",
+      "Your brothers and sisters",
+      "The poor and needy"
+    ],
+    "ref": "Matthew 22:37-38",
+    "book": "Matthew",
+    "cat": "sayings",
+    "diff": 1
+  },
+  {
+    "id": "mat-121",
+    "q": "The risen Jesus told his disciples to baptize in the name of the Father and of the Son and of whom?",
+    "a": "The Holy Spirit",
+    "d": [
+      "The holy angels",
+      "The prophets",
+      "The apostles"
+    ],
+    "ref": "Matthew 28:19",
+    "book": "Matthew",
+    "cat": "sayings",
+    "diff": 1
+  },
+  {
+    "id": "mrk-081",
+    "q": "Some people could not get a paralyzed man through the crowd to Jesus. Through what part of the house did they lower him?",
+    "a": "The roof",
+    "d": [
+      "A window",
+      "The back door",
+      "The courtyard gate"
+    ],
+    "ref": "Mark 2:4",
+    "book": "Mark",
+    "cat": "objects",
+    "diff": 1
+  },
+  {
+    "id": "mrk-082",
+    "q": "What was Jesus doing in the boat when a great storm arose and frightened his disciples?",
+    "a": "Sleeping",
+    "d": [
+      "Praying",
+      "Teaching",
+      "Fishing"
+    ],
+    "ref": "Mark 4:37-38",
+    "book": "Mark",
+    "cat": "events",
+    "diff": 1
+  },
+  {
+    "id": "mrk-083",
+    "q": "Finish the saying of Jesus: 'For God all things are' what?",
+    "a": "Possible",
+    "d": [
+      "Simple",
+      "Known",
+      "Good"
+    ],
+    "ref": "Mark 10:27",
+    "book": "Mark",
+    "cat": "sayings",
+    "diff": 1
+  },
+  {
+    "id": "mrk-084",
+    "q": "When the women came to the tomb of Jesus early in the morning, what had been rolled away from its entrance?",
+    "a": "The stone",
+    "d": [
+      "A wooden door",
+      "A heap of earth",
+      "A bundle of branches"
+    ],
+    "ref": "Mark 16:3-4",
+    "book": "Mark",
+    "cat": "objects",
+    "diff": 1
+  },
+  {
+    "id": "luk-102",
+    "q": "What were the shepherds doing at night when the angel came to tell them Jesus was born?",
+    "a": "Watching their flock",
+    "d": [
+      "Sleeping in the inn",
+      "Travelling to Jerusalem",
+      "Praying in the temple"
+    ],
+    "ref": "Luke 2:8",
+    "book": "Luke",
+    "cat": "events",
+    "diff": 1
+  },
+  {
+    "id": "luk-103",
+    "q": "The angel said to the shepherds, 'I am bringing you good news of great' what?",
+    "a": "Joy",
+    "d": [
+      "Power",
+      "Wonder",
+      "Glory"
+    ],
+    "ref": "Luke 2:10",
+    "book": "Luke",
+    "cat": "sayings",
+    "diff": 1
+  },
+  {
+    "id": "luk-104",
+    "q": "Jesus told of a man beaten by robbers and left by the road. A priest and a Levite passed by. Who stopped and took care of him?",
+    "a": "A Samaritan",
+    "d": [
+      "A Pharisee",
+      "A tax collector",
+      "A Roman soldier"
+    ],
+    "ref": "Luke 10:33-34",
+    "book": "Luke",
+    "cat": "people",
+    "diff": 1
+  },
+  {
+    "id": "luk-105",
+    "q": "Jesus healed ten men who had leprosy. How many of them came back to thank him?",
+    "a": "One",
+    "d": [
+      "Two",
+      "Three",
+      "Nine"
+    ],
+    "ref": "Luke 17:15-17",
+    "book": "Luke",
+    "cat": "numbers",
+    "diff": 1
+  },
+  {
+    "id": "jhn-095",
+    "q": "At what kind of celebration did Jesus turn water into wine?",
+    "a": "A wedding",
+    "d": [
+      "A funeral",
+      "A harvest feast",
+      "A birthday feast"
+    ],
+    "ref": "John 2:1-11",
+    "book": "John",
+    "cat": "events",
+    "diff": 1
+  },
+  {
+    "id": "jhn-096",
+    "q": "Jesus said, 'I am the bread of' what?",
+    "a": "Life",
+    "d": [
+      "Truth",
+      "Peace",
+      "Hope"
+    ],
+    "ref": "John 6:35",
+    "book": "John",
+    "cat": "sayings",
+    "diff": 1
+  },
+  {
+    "id": "jhn-097",
+    "q": "Which friend of Jesus had been dead four days when Jesus called him out of the tomb alive?",
+    "a": "Lazarus",
+    "d": [
+      "Jairus",
+      "Nicodemus",
+      "Bartimaeus"
+    ],
+    "ref": "John 11:43-44",
+    "book": "John",
+    "cat": "people",
+    "diff": 1
+  },
+  {
+    "id": "jhn-098",
+    "q": "According to John, the crowd that welcomed Jesus into Jerusalem took branches of what kind of tree?",
+    "a": "Palm",
+    "d": [
+      "Olive",
+      "Fig",
+      "Cedar"
+    ],
+    "ref": "John 12:12-13",
+    "book": "John",
+    "cat": "objects",
+    "diff": 1
+  },
+  {
+    "id": "jhn-099",
+    "q": "At supper on the night before he died, Jesus poured water into a basin. What part of his disciples did he wash?",
+    "a": "Their feet",
+    "d": [
+      "Their hands",
+      "Their faces",
+      "Their heads"
+    ],
+    "ref": "John 13:5",
+    "book": "John",
+    "cat": "events",
+    "diff": 1
+  },
+  {
+    "id": "mat-122",
+    "q": "In Matthew, who told Joseph not to be afraid to take Mary as his wife?",
+    "a": "An angel of the Lord",
+    "d": [
+      "A priest of the temple",
+      "A prophet from Judea",
+      "A wise man from the East"
+    ],
+    "ref": "Matthew 1:20",
+    "book": "Matthew",
+    "cat": "people",
+    "diff": 2
+  },
+  {
+    "id": "mat-123",
+    "q": "How many times did the devil tempt Jesus in the wilderness in Matthew's account?",
+    "a": "Three",
+    "d": [
+      "Two",
+      "Four",
+      "Seven"
+    ],
+    "ref": "Matthew 4:1-11",
+    "book": "Matthew",
+    "cat": "numbers",
+    "diff": 2,
+    "note": "Luke also records three temptations, in a different order."
+  },
+  {
+    "id": "mat-124",
+    "q": "Finish the Beatitude: 'Blessed are those who mourn, for they will be' what?",
+    "a": "Comforted",
+    "d": [
+      "Forgiven",
+      "Rewarded",
+      "Lifted up"
+    ],
+    "ref": "Matthew 5:4",
+    "book": "Matthew",
+    "cat": "sayings",
+    "diff": 2
+  },
+  {
+    "id": "mat-125",
+    "q": "In the Beatitudes, what are the pure in heart promised?",
+    "a": "They will see God",
+    "d": [
+      "They will inherit the earth",
+      "They will receive mercy",
+      "They will be filled"
+    ],
+    "ref": "Matthew 5:8",
+    "book": "Matthew",
+    "cat": "sayings",
+    "diff": 2
+  },
+  {
+    "id": "mat-126",
+    "q": "If anyone strikes you on the right cheek, what did Jesus say to do?",
+    "a": "Turn the other also",
+    "d": [
+      "Walk away in peace",
+      "Call for the elders",
+      "Forgive seven times"
+    ],
+    "ref": "Matthew 5:39",
+    "book": "Matthew",
+    "cat": "sayings",
+    "diff": 2
+  },
+  {
+    "id": "mat-127",
+    "q": "Jesus said to look at which creatures, which neither sow nor reap nor gather into barns, yet the heavenly Father feeds them?",
+    "a": "The birds of the air",
+    "d": [
+      "The fish of the sea",
+      "The foxes of the hills",
+      "The sheep of the field"
+    ],
+    "ref": "Matthew 6:26",
+    "book": "Matthew",
+    "cat": "objects",
+    "diff": 2
+  },
+  {
+    "id": "mat-128",
+    "q": "Jesus said that even Solomon in all his glory was not clothed like which flowers?",
+    "a": "Lilies",
+    "d": [
+      "Roses",
+      "Poppies",
+      "Irises"
+    ],
+    "ref": "Matthew 6:28-29",
+    "book": "Matthew",
+    "cat": "objects",
+    "diff": 2
+  },
+  {
+    "id": "mat-129",
+    "q": "Jesus said the gate is wide and the road easy that leads to destruction. What kind of gate did he say leads to life?",
+    "a": "A narrow gate",
+    "d": [
+      "A hidden gate",
+      "A golden gate",
+      "A low gate"
+    ],
+    "ref": "Matthew 7:13-14",
+    "book": "Matthew",
+    "cat": "objects",
+    "diff": 2
+  },
+  {
+    "id": "mat-130",
+    "q": "In the parable of the sower, what grew up and choked some of the seed?",
+    "a": "Thorns",
+    "d": [
+      "Vines",
+      "Reeds",
+      "Nettles"
+    ],
+    "ref": "Matthew 13:7",
+    "book": "Matthew",
+    "cat": "objects",
+    "diff": 2
+  },
+  {
+    "id": "mat-131",
+    "q": "In a short parable of Jesus, a merchant sells all that he has to buy one what?",
+    "a": "Pearl",
+    "d": [
+      "Ruby",
+      "Gold ring",
+      "Silver cup"
+    ],
+    "ref": "Matthew 13:45-46",
+    "book": "Matthew",
+    "cat": "objects",
+    "diff": 2
+  },
+  {
+    "id": "mat-132",
+    "q": "How did John the Baptist die?",
+    "a": "He was beheaded",
+    "d": [
+      "He was stoned",
+      "He was crucified",
+      "He was drowned"
+    ],
+    "ref": "Matthew 14:10",
+    "book": "Matthew",
+    "cat": "events",
+    "diff": 2,
+    "note": "Herod gave the order after the daughter of Herodias asked for John's head."
+  },
+  {
+    "id": "mat-133",
+    "q": "In Matthew, a disciple walked on the water toward Jesus. What happened when he noticed the strong wind and became frightened?",
+    "a": "He began to sink",
+    "d": [
+      "He ran back to the boat",
+      "He fell on his knees",
+      "He cried out in anger"
+    ],
+    "ref": "Matthew 14:30",
+    "book": "Matthew",
+    "cat": "events",
+    "diff": 2
+  },
+  {
+    "id": "mat-134",
+    "q": "Jesus said to Peter, 'On this rock I will build my' what?",
+    "a": "Church",
+    "d": [
+      "Temple",
+      "Kingdom",
+      "House"
+    ],
+    "ref": "Matthew 16:18",
+    "book": "Matthew",
+    "cat": "sayings",
+    "diff": 2
+  },
+  {
+    "id": "mat-135",
+    "q": "Jesus said, 'Where' how many 'are gathered in my name, I am there among them'?",
+    "a": "Two or three",
+    "d": [
+      "Three or four",
+      "Seven or eight",
+      "Ten or twelve"
+    ],
+    "ref": "Matthew 18:20",
+    "book": "Matthew",
+    "cat": "numbers",
+    "diff": 2
+  },
+  {
+    "id": "mat-136",
+    "q": "As Jesus rode into Jerusalem, what did many in the crowd spread on the road along with branches?",
+    "a": "Their cloaks",
+    "d": [
+      "Their blankets",
+      "Fresh flowers",
+      "Sheaves of grain"
+    ],
+    "ref": "Matthew 21:8",
+    "book": "Matthew",
+    "cat": "objects",
+    "diff": 2
+  },
+  {
+    "id": "mat-137",
+    "q": "In the parable of the talents, what did the servant who received one talent do with it?",
+    "a": "Hid it in the ground",
+    "d": [
+      "Gave it to the poor",
+      "Lost it at sea",
+      "Spent it on a feast"
+    ],
+    "ref": "Matthew 25:18",
+    "book": "Matthew",
+    "cat": "events",
+    "diff": 2
+  },
+  {
+    "id": "mat-138",
+    "q": "Finish the saying of Jesus: 'Just as you did it to one of the least of these, you did it to' whom?",
+    "a": "Me",
+    "d": [
+      "My Father",
+      "The angels",
+      "Yourselves"
+    ],
+    "ref": "Matthew 25:40",
+    "book": "Matthew",
+    "cat": "sayings",
+    "diff": 2
+  },
+  {
+    "id": "mat-139",
+    "q": "At the Last Supper Jesus gave the cup and said, 'This is my' what 'of the covenant'?",
+    "a": "Blood",
+    "d": [
+      "Promise",
+      "Life",
+      "Seal"
+    ],
+    "ref": "Matthew 26:28",
+    "book": "Matthew",
+    "cat": "sayings",
+    "diff": 2
+  },
+  {
+    "id": "mat-140",
+    "q": "According to Matthew, what is the name of the place where Jesus prayed just before his arrest?",
+    "a": "Gethsemane",
+    "d": [
+      "Bethany",
+      "Golgotha",
+      "Bethphage"
+    ],
+    "ref": "Matthew 26:36",
+    "book": "Matthew",
+    "cat": "places",
+    "diff": 2
+  },
+  {
+    "id": "mat-141",
+    "q": "The risen Jesus said, 'Go therefore and make disciples of all' what?",
+    "a": "Nations",
+    "d": [
+      "Cities",
+      "Tribes",
+      "Households"
+    ],
+    "ref": "Matthew 28:19",
+    "book": "Matthew",
+    "cat": "sayings",
+    "diff": 2
+  },
+  {
+    "id": "mrk-085",
+    "q": "Who was the brother of the disciple James, the son of Zebedee?",
+    "a": "John",
+    "d": [
+      "Andrew",
+      "Philip",
+      "Thomas"
+    ],
+    "ref": "Mark 1:19-20",
+    "book": "Mark",
+    "cat": "people",
+    "diff": 2
+  },
+  {
+    "id": "mrk-086",
+    "q": "Into what animals did the unclean spirits go when Jesus sent them out of the man who lived among the tombs?",
+    "a": "Swine",
+    "d": [
+      "Goats",
+      "Sheep",
+      "Dogs"
+    ],
+    "ref": "Mark 5:11-13",
+    "book": "Mark",
+    "cat": "objects",
+    "diff": 2,
+    "note": "The herd rushed down the steep bank into the sea."
+  },
+  {
+    "id": "mrk-087",
+    "q": "After Jesus fed the five thousand, how many baskets of broken pieces were gathered up?",
+    "a": "Twelve",
+    "d": [
+      "Seven",
+      "Five",
+      "Ten"
+    ],
+    "ref": "Mark 6:43",
+    "book": "Mark",
+    "cat": "numbers",
+    "diff": 2,
+    "note": "Seven baskets were collected after the separate feeding of the four thousand."
+  },
+  {
+    "id": "mrk-088",
+    "q": "When the disciples saw Jesus walking on the sea, what did they think he was?",
+    "a": "A ghost",
+    "d": [
+      "An angel",
+      "A prophet",
+      "A demon"
+    ],
+    "ref": "Mark 6:49",
+    "book": "Mark",
+    "cat": "events",
+    "diff": 2
+  },
+  {
+    "id": "mrk-089",
+    "q": "To which disciple did Jesus say, 'Get behind me, Satan'?",
+    "a": "Peter",
+    "d": [
+      "Judas",
+      "Thomas",
+      "James"
+    ],
+    "ref": "Mark 8:33",
+    "book": "Mark",
+    "cat": "people",
+    "diff": 2
+  },
+  {
+    "id": "mrk-090",
+    "q": "Finish the saying of Jesus: 'The Son of Man came not to be served but to' do what?",
+    "a": "Serve",
+    "d": [
+      "Teach",
+      "Rule",
+      "Judge"
+    ],
+    "ref": "Mark 10:45",
+    "book": "Mark",
+    "cat": "sayings",
+    "diff": 2
+  },
+  {
+    "id": "mrk-091",
+    "q": "When Jesus cleared the temple he quoted, 'My house shall be called a house of' what?",
+    "a": "Prayer",
+    "d": [
+      "Praise",
+      "Sacrifice",
+      "Peace"
+    ],
+    "ref": "Mark 11:17",
+    "book": "Mark",
+    "cat": "sayings",
+    "diff": 2
+  },
+  {
+    "id": "mrk-092",
+    "q": "Jesus said, 'Give to the emperor the things that are the emperor's, and to' whom 'the things that are' his?",
+    "a": "God",
+    "d": [
+      "The priests",
+      "The poor",
+      "The temple"
+    ],
+    "ref": "Mark 12:17",
+    "book": "Mark",
+    "cat": "sayings",
+    "diff": 2
+  },
+  {
+    "id": "mrk-093",
+    "q": "Praying just before his arrest, Jesus asked his Father to remove what from him?",
+    "a": "This cup",
+    "d": [
+      "This cross",
+      "This burden",
+      "This yoke"
+    ],
+    "ref": "Mark 14:36",
+    "book": "Mark",
+    "cat": "objects",
+    "diff": 2
+  },
+  {
+    "id": "mrk-094",
+    "q": "When Jesus was arrested, someone drew a sword and struck the slave of the high priest. What did the blow cut off?",
+    "a": "His ear",
+    "d": [
+      "His hand",
+      "His thumb",
+      "His beard"
+    ],
+    "ref": "Mark 14:47",
+    "book": "Mark",
+    "cat": "events",
+    "diff": 2
+  },
+  {
+    "id": "mrk-095",
+    "q": "What did the disciples do when Jesus was arrested?",
+    "a": "Deserted him and fled",
+    "d": [
+      "Knelt down and prayed",
+      "Were arrested with him",
+      "Went to plead with Pilate"
+    ],
+    "ref": "Mark 14:50",
+    "book": "Mark",
+    "cat": "events",
+    "diff": 2
+  },
+  {
+    "id": "mrk-096",
+    "q": "What did the disciple who had denied Jesus do when the cock crowed and he remembered Jesus' words?",
+    "a": "He wept",
+    "d": [
+      "He fell asleep",
+      "He drew his sword",
+      "He tore his clothes"
+    ],
+    "ref": "Mark 14:72",
+    "book": "Mark",
+    "cat": "events",
+    "diff": 2
+  },
+  {
+    "id": "mrk-097",
+    "q": "How did the soldiers at the cross decide who would take the clothes of Jesus?",
+    "a": "By casting lots",
+    "d": [
+      "By running a race",
+      "By order of rank",
+      "By bidding money"
+    ],
+    "ref": "Mark 15:24",
+    "book": "Mark",
+    "cat": "events",
+    "diff": 2
+  },
+  {
+    "id": "mrk-098",
+    "q": "What came over the whole land from noon until three in the afternoon while Jesus hung on the cross?",
+    "a": "Darkness",
+    "d": [
+      "Heavy rain",
+      "A great wind",
+      "Thick smoke"
+    ],
+    "ref": "Mark 15:33",
+    "book": "Mark",
+    "cat": "events",
+    "diff": 2
+  },
+  {
+    "id": "mrk-099",
+    "q": "Out of what had the tomb in which Jesus was laid been cut?",
+    "a": "Rock",
+    "d": [
+      "Clay",
+      "Chalk",
+      "Packed earth"
+    ],
+    "ref": "Mark 15:46",
+    "book": "Mark",
+    "cat": "objects",
+    "diff": 2
+  },
+  {
+    "id": "mrk-100",
+    "q": "What did the women bring with them to the tomb early on the first day of the week?",
+    "a": "Spices",
+    "d": [
+      "Flowers",
+      "Fresh linen",
+      "Bread and wine"
+    ],
+    "ref": "Mark 16:1",
+    "book": "Mark",
+    "cat": "objects",
+    "diff": 2
+  },
+  {
+    "id": "luk-106",
+    "q": "What was the name of the mother of John the Baptist?",
+    "a": "Elizabeth",
+    "d": [
+      "Anna",
+      "Martha",
+      "Salome"
+    ],
+    "ref": "Luke 1:57-60",
+    "book": "Luke",
+    "cat": "people",
+    "diff": 2
+  },
+  {
+    "id": "luk-107",
+    "q": "A synagogue leader named Jairus begged Jesus to come to his dying daughter. What did Jesus do for her after she had died?",
+    "a": "Raised her to life",
+    "d": [
+      "Anointed her body",
+      "Wept at her tomb",
+      "Buried her himself"
+    ],
+    "ref": "Luke 8:49-55",
+    "book": "Luke",
+    "cat": "events",
+    "diff": 2
+  },
+  {
+    "id": "luk-108",
+    "q": "When Jesus was transfigured on the mountain, what color did his clothes become?",
+    "a": "White",
+    "d": [
+      "Gold",
+      "Purple",
+      "Scarlet"
+    ],
+    "ref": "Luke 9:29",
+    "book": "Luke",
+    "cat": "events",
+    "diff": 2
+  },
+  {
+    "id": "luk-109",
+    "q": "In the parable of the man beaten by robbers, where did his rescuer take him to be cared for?",
+    "a": "An inn",
+    "d": [
+      "A synagogue",
+      "His own home",
+      "The temple"
+    ],
+    "ref": "Luke 10:34",
+    "book": "Luke",
+    "cat": "places",
+    "diff": 2
+  },
+  {
+    "id": "luk-110",
+    "q": "In the parable of the prodigal son, what did the father do when he saw his son coming while still far off?",
+    "a": "Ran to meet him",
+    "d": [
+      "Turned his back",
+      "Sent out a servant",
+      "Waited at the door"
+    ],
+    "ref": "Luke 15:20",
+    "book": "Luke",
+    "cat": "events",
+    "diff": 2
+  },
+  {
+    "id": "luk-111",
+    "q": "In the parable of the prodigal son, what did the father have put on the returning son's finger?",
+    "a": "A ring",
+    "d": [
+      "A thimble",
+      "A cord",
+      "A seal of wax"
+    ],
+    "ref": "Luke 15:22",
+    "book": "Luke",
+    "cat": "objects",
+    "diff": 2
+  },
+  {
+    "id": "luk-112",
+    "q": "What animal did the father of the prodigal son order to be killed for the feast?",
+    "a": "The fatted calf",
+    "d": [
+      "A young goat",
+      "A spotless lamb",
+      "A fattened ox"
+    ],
+    "ref": "Luke 15:23",
+    "book": "Luke",
+    "cat": "objects",
+    "diff": 2,
+    "note": "The older brother complained that he had never been given even a young goat."
+  },
+  {
+    "id": "luk-113",
+    "q": "In the parable of two men who went up to the temple to pray, one was a Pharisee. What was the other?",
+    "a": "A tax collector",
+    "d": [
+      "A scribe",
+      "A Sadducee",
+      "A Samaritan"
+    ],
+    "ref": "Luke 18:10",
+    "book": "Luke",
+    "cat": "people",
+    "diff": 2
+  },
+  {
+    "id": "luk-114",
+    "q": "One of the criminals crucified beside Jesus said, 'Jesus,' do what 'when you come into your kingdom'?",
+    "a": "Remember me",
+    "d": [
+      "Forgive me",
+      "Rescue me",
+      "Heal me"
+    ],
+    "ref": "Luke 23:42",
+    "book": "Luke",
+    "cat": "sayings",
+    "diff": 2
+  },
+  {
+    "id": "luk-115",
+    "q": "In what was the body of Jesus wrapped when it was taken down from the cross?",
+    "a": "A linen cloth",
+    "d": [
+      "A purple robe",
+      "A woolen cloak",
+      "A fishing net"
+    ],
+    "ref": "Luke 23:53",
+    "book": "Luke",
+    "cat": "objects",
+    "diff": 2
+  },
+  {
+    "id": "luk-116",
+    "q": "In Luke, the men at the empty tomb asked the women, 'Why do you look for the living among the' what?",
+    "a": "Dead",
+    "d": [
+      "Stones",
+      "Lost",
+      "Sleeping"
+    ],
+    "ref": "Luke 24:5",
+    "book": "Luke",
+    "cat": "sayings",
+    "diff": 2
+  },
+  {
+    "id": "luk-117",
+    "q": "To which village were two disciples walking when the risen Jesus joined them on the road?",
+    "a": "Emmaus",
+    "d": [
+      "Bethany",
+      "Bethphage",
+      "Cana"
+    ],
+    "ref": "Luke 24:13-15",
+    "book": "Luke",
+    "cat": "places",
+    "diff": 2
+  },
+  {
+    "id": "jhn-100",
+    "q": "Finish the line from the opening of John: 'And the Word became' what 'and lived among us'?",
+    "a": "Flesh",
+    "d": [
+      "Light",
+      "Truth",
+      "Spirit"
+    ],
+    "ref": "John 1:14",
+    "book": "John",
+    "cat": "sayings",
+    "diff": 2
+  },
+  {
+    "id": "jhn-101",
+    "q": "In which town of Galilee did Jesus turn water into wine?",
+    "a": "Cana",
+    "d": [
+      "Capernaum",
+      "Nazareth",
+      "Bethsaida"
+    ],
+    "ref": "John 2:1-11",
+    "book": "John",
+    "cat": "places",
+    "diff": 2
+  },
+  {
+    "id": "jhn-102",
+    "q": "Jesus said, 'Destroy this temple, and in' how many days 'I will raise it up'?",
+    "a": "Three",
+    "d": [
+      "Two",
+      "Seven",
+      "Forty"
+    ],
+    "ref": "John 2:19",
+    "book": "John",
+    "cat": "numbers",
+    "diff": 2,
+    "note": "John explains that he was speaking of the temple of his body."
+  },
+  {
+    "id": "jhn-103",
+    "q": "What kind of water did Jesus tell the Samaritan woman he could have given her?",
+    "a": "Living water",
+    "d": [
+      "Holy water",
+      "Sweet water",
+      "Healing water"
+    ],
+    "ref": "John 4:10",
+    "book": "John",
+    "cat": "objects",
+    "diff": 2
+  },
+  {
+    "id": "jhn-104",
+    "q": "Jesus said, 'You will know the truth, and the truth will make you' what?",
+    "a": "Free",
+    "d": [
+      "Wise",
+      "Clean",
+      "Strong"
+    ],
+    "ref": "John 8:32",
+    "book": "John",
+    "cat": "sayings",
+    "diff": 2
+  },
+  {
+    "id": "jhn-105",
+    "q": "At the supper in John, which disciple at first refused to let Jesus wash him?",
+    "a": "Peter",
+    "d": [
+      "Thomas",
+      "Judas",
+      "Philip"
+    ],
+    "ref": "John 13:6-8",
+    "book": "John",
+    "cat": "people",
+    "diff": 2
+  },
+  {
+    "id": "jhn-106",
+    "q": "Jesus said, 'No one has greater love than this, to lay down one's life for one's' what?",
+    "a": "Friends",
+    "d": [
+      "Children",
+      "Country",
+      "Teacher"
+    ],
+    "ref": "John 15:13",
+    "book": "John",
+    "cat": "sayings",
+    "diff": 2
+  },
+  {
+    "id": "jhn-107",
+    "q": "In John, with what did a soldier pierce the side of Jesus after he had died?",
+    "a": "A spear",
+    "d": [
+      "A sword",
+      "An arrow",
+      "A dagger"
+    ],
+    "ref": "John 19:34",
+    "book": "John",
+    "cat": "objects",
+    "diff": 2
+  },
+  {
+    "id": "jhn-108",
+    "q": "According to John, who came to the tomb first, early in the morning while it was still dark?",
+    "a": "Mary Magdalene",
+    "d": [
+      "Mary of Bethany",
+      "Salome",
+      "Joanna"
+    ],
+    "ref": "John 20:1",
+    "book": "John",
+    "cat": "people",
+    "diff": 2
+  },
+  {
+    "id": "jhn-109",
+    "q": "The risen Jesus said, 'Blessed are those who have not' done what 'and yet have come to believe'?",
+    "a": "Seen",
+    "d": [
+      "Asked",
+      "Doubted",
+      "Heard"
+    ],
+    "ref": "John 20:29",
+    "book": "John",
+    "cat": "sayings",
+    "diff": 2
+  },
+  {
+    "id": "jhn-110",
+    "q": "In John, what had the disciples spent the night doing when the risen Jesus appeared on the shore at daybreak?",
+    "a": "Fishing",
+    "d": [
+      "Praying",
+      "Keeping watch",
+      "Mending sails"
+    ],
+    "ref": "John 21:3-4",
+    "book": "John",
+    "cat": "events",
+    "diff": 2,
+    "note": "They had caught nothing until he told them where to cast the net."
+  },
+  {
+    "id": "jhn-111",
+    "q": "After asking Simon Peter whether he loved him, what did Jesus tell him to feed and tend?",
+    "a": "His sheep",
+    "d": [
+      "His oxen",
+      "His vineyard",
+      "His household"
+    ],
+    "ref": "John 21:15-17",
+    "book": "John",
+    "cat": "objects",
+    "diff": 2
+  }
+]

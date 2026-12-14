@@ -210,7 +210,7 @@
     "ref": "Daniel 1:15",
     "book": "Daniel",
     "cat": "events",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "dan-058",
@@ -243,6 +243,16 @@
     "cat": "events",
     "diff": 1,
     "note": "Not even the smell of fire came from them."
+  },
+  {
+    "id": "dan-063",
+    "q": "The law that trapped Daniel forbade praying to anyone, divine or human, except whom?",
+    "a": "The king",
+    "d": ["The queen", "The high priest", "The god Bel"],
+    "ref": "Daniel 6:7",
+    "book": "Daniel",
+    "cat": "law-worship",
+    "diff": 2
   },
   {
     "id": "dan-061",

@@ -5,7 +5,7 @@
 {"id":"est-032","q":"Who raised Esther as his own daughter after her father and mother died?","a":"Mordecai","d":["Haman","Ezra","Nehemiah"],"ref":"Esther 2:7","book":"Esther","cat":"people","diff":1,"note":"He was her cousin."},
 {"id":"est-033","q":"Who plotted to destroy all the Jews in the kingdom in the days of Queen Esther?","a":"Haman","d":["Mordecai","Sanballat","Nebuchadnezzar"],"ref":"Esther 3:5-6","book":"Esther","cat":"people","diff":1},
 {"id":"est-034","q":"What had Esther not told the king about herself when she became queen?","a":"That she was a Jew","d":["That she was a widow","That she was a slave","That she was a prophet"],"ref":"Esther 2:10","book":"Esther","cat":"events","diff":1,"note":"Mordecai had charged her not to make it known."},
-{"id":"est-035","q":"In the book of Esther, what was the penalty for approaching the king in his inner court without being called?","a":"Death","d":["Exile","Flogging","Prison"],"ref":"Esther 4:11","book":"Esther","cat":"law-worship","diff":1},
+{"id":"est-035","q":"In the book of Esther, what was the penalty for approaching the king in his inner court without being called?","a":"Death","d":["Exile","Flogging","Prison"],"ref":"Esther 4:11","book":"Esther","cat":"law-worship","diff":2},
 
 {"id":"job-041","q":"Which righteous man lost his wealth, his children and his health when God allowed Satan to test him?","a":"Job","d":["Jonah","Jeremiah","Joseph"],"ref":"Job 1:8-12","book":"Job","cat":"people","diff":1},
 {"id":"job-042","q":"Why did Job's friends come to see him when they heard of his troubles?","a":"To comfort him","d":["To rebuke him","To buy his land","To bury his children"],"ref":"Job 2:11","book":"Job","cat":"events","diff":1},

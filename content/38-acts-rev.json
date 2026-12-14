@@ -1,0 +1,474 @@
+[
+  {
+    "id": "act-118",
+    "q": "Which apostle was with Peter when he healed a man lame from birth at the temple gate?",
+    "a": "John",
+    "d": ["Andrew", "James", "Philip"],
+    "ref": "Acts 3:1-7",
+    "book": "Acts",
+    "cat": "people",
+    "diff": 2
+  },
+  {
+    "id": "act-119",
+    "q": "In the first days of the church in Jerusalem, what did the believers do with their possessions?",
+    "a": "Held them in common",
+    "d": ["Gave them to the temple", "Left them to their heirs", "Hid them from the council"],
+    "ref": "Acts 2:44-45",
+    "book": "Acts",
+    "cat": "events",
+    "diff": 2,
+    "note": "They sold possessions and goods and distributed the proceeds to all, as any had need."
+  },
+  {
+    "id": "act-120",
+    "q": "When Philip and the Ethiopian eunuch came to some water along the road, what did the eunuch ask to have done?",
+    "a": "To be baptized",
+    "d": ["To be healed", "To be anointed", "To be blessed"],
+    "ref": "Acts 8:36-38",
+    "book": "Acts",
+    "cat": "events",
+    "diff": 2
+  },
+  {
+    "id": "act-121",
+    "q": "Why was Saul traveling to Damascus when the light from heaven stopped him?",
+    "a": "To arrest believers",
+    "d": ["To study the law", "To sell his tents", "To see the governor"],
+    "ref": "Acts 9:1-2",
+    "book": "Acts",
+    "cat": "events",
+    "diff": 2,
+    "note": "He carried letters from the high priest to the synagogues there."
+  },
+  {
+    "id": "act-122",
+    "q": "In Peter's vision on the roof at Joppa, what came down from heaven holding all kinds of animals?",
+    "a": "A large sheet",
+    "d": ["A golden bowl", "A wooden ark", "A fishing net"],
+    "ref": "Acts 10:11-12",
+    "book": "Acts",
+    "cat": "objects",
+    "diff": 2
+  },
+  {
+    "id": "act-123",
+    "q": "Which centurion in Caesarea was told by an angel to send to Joppa for Peter?",
+    "a": "Cornelius",
+    "d": ["Julius", "Claudius", "Felix"],
+    "ref": "Acts 10:1-5",
+    "book": "Acts",
+    "cat": "people",
+    "diff": 2
+  },
+  {
+    "id": "act-124",
+    "q": "Who woke Peter in prison, made his chains fall off, and led him out past the guards?",
+    "a": "An angel",
+    "d": ["A jailer", "A centurion", "A servant girl"],
+    "ref": "Acts 12:7-10",
+    "book": "Acts",
+    "cat": "people",
+    "diff": 1
+  },
+  {
+    "id": "act-125",
+    "q": "While Peter was kept in prison by King Herod, what did the church do fervently for him?",
+    "a": "Prayed",
+    "d": ["Fasted", "Kept watch", "Sang hymns"],
+    "ref": "Acts 12:5",
+    "book": "Acts",
+    "cat": "events",
+    "diff": 2
+  },
+  {
+    "id": "act-126",
+    "q": "What did Paul tell the centurion he was, which stopped the soldiers in Jerusalem from flogging him?",
+    "a": "A Roman citizen",
+    "d": ["A temple priest", "A Greek teacher", "A royal envoy"],
+    "ref": "Acts 22:25-29",
+    "book": "Acts",
+    "cat": "people",
+    "diff": 2
+  },
+  {
+    "id": "act-127",
+    "q": "After the shipwreck, what creature fastened on Paul's hand as he put brushwood on the fire?",
+    "a": "A viper",
+    "d": ["A scorpion", "A spider", "A bat"],
+    "ref": "Acts 28:3",
+    "book": "Acts",
+    "cat": "objects",
+    "diff": 2
+  },
+  {
+    "id": "act-128",
+    "q": "Complete the words of Jesus that Paul quotes: \"It is more blessed to give than to ___.\"",
+    "a": "Receive",
+    "d": ["Keep", "Lend", "Ask"],
+    "ref": "Acts 20:35",
+    "book": "Acts",
+    "cat": "sayings",
+    "diff": 2
+  },
+  {
+    "id": "rom-037",
+    "q": "Which of Paul's letters comes first in the New Testament, right after Acts?",
+    "a": "Romans",
+    "d": ["Galatians", "Ephesians", "1 Corinthians"],
+    "ref": "Romans 1:1",
+    "book": "Romans",
+    "cat": "structure",
+    "diff": 2
+  },
+  {
+    "id": "rom-038",
+    "q": "In Romans, whom does Paul hold up as the one who believed God and had it reckoned to him as righteousness?",
+    "a": "Abraham",
+    "d": ["Moses", "Noah", "Isaac"],
+    "ref": "Romans 4:3",
+    "book": "Romans",
+    "cat": "people",
+    "diff": 2
+  },
+  {
+    "id": "rom-039",
+    "q": "Complete the line from Romans: \"There is therefore now no ___ for those who are in Christ Jesus.\"",
+    "a": "Condemnation",
+    "d": ["Fear", "Shame", "Darkness"],
+    "ref": "Romans 8:1",
+    "book": "Romans",
+    "cat": "sayings",
+    "diff": 2
+  },
+  {
+    "id": "rom-040",
+    "q": "Complete the line from Romans: \"In all these things we are more than ___ through him who loved us.\"",
+    "a": "Conquerors",
+    "d": ["Servants", "Survivors", "Witnesses"],
+    "ref": "Romans 8:37",
+    "book": "Romans",
+    "cat": "sayings",
+    "diff": 2
+  },
+  {
+    "id": "rom-041",
+    "q": "Paul appeals to the Romans to present their bodies as a living what?",
+    "a": "Sacrifice",
+    "d": ["Temple", "Stone", "Witness"],
+    "ref": "Romans 12:1",
+    "book": "Romans",
+    "cat": "objects",
+    "diff": 2
+  },
+  {
+    "id": "1co-040",
+    "q": "How many letters to the Corinthians are in the New Testament?",
+    "a": "Two",
+    "d": ["One", "Three", "Four"],
+    "ref": "2 Corinthians 1:1",
+    "book": "1 Corinthians",
+    "cat": "numbers",
+    "diff": 2
+  },
+  {
+    "id": "1co-041",
+    "q": "Complete Paul's line about the resurrection: \"We will all be changed, in a moment, in the twinkling of an ___.\"",
+    "a": "Eye",
+    "d": ["Star", "Age", "Hour"],
+    "ref": "1 Corinthians 15:51-52",
+    "book": "1 Corinthians",
+    "cat": "sayings",
+    "diff": 2
+  },
+  {
+    "id": "2co-022",
+    "q": "Complete Paul's line about giving: \"God loves a cheerful ___.\"",
+    "a": "Giver",
+    "d": ["Servant", "Worker", "Heart"],
+    "ref": "2 Corinthians 9:7",
+    "book": "2 Corinthians",
+    "cat": "sayings",
+    "diff": 2
+  },
+  {
+    "id": "gal-022",
+    "q": "Complete Paul's line in Galatians: \"It is no longer I who live, but it is ___ who lives in me.\"",
+    "a": "Christ",
+    "d": ["God", "Grace", "Faith"],
+    "ref": "Galatians 2:20",
+    "book": "Galatians",
+    "cat": "sayings",
+    "diff": 2
+  },
+  {
+    "id": "gal-023",
+    "q": "According to Galatians, what are believers to bear for one another?",
+    "a": "Burdens",
+    "d": ["Wounds", "Debts", "Crosses"],
+    "ref": "Galatians 6:2",
+    "book": "Galatians",
+    "cat": "objects",
+    "diff": 2
+  },
+  {
+    "id": "eph-024",
+    "q": "Ephesians says salvation by grace is \"not the result of works, so that no one may ___.\" What is the missing word?",
+    "a": "Boast",
+    "d": ["Judge", "Fall", "Doubt"],
+    "ref": "Ephesians 2:8-9",
+    "book": "Ephesians",
+    "cat": "sayings",
+    "diff": 2
+  },
+  {
+    "id": "php-021",
+    "q": "Philippians says Christ humbled himself and became obedient to the point of death, even death on a what?",
+    "a": "Cross",
+    "d": ["Altar", "Hill", "Throne"],
+    "ref": "Philippians 2:8",
+    "book": "Philippians",
+    "cat": "objects",
+    "diff": 1
+  },
+  {
+    "id": "php-022",
+    "q": "According to Philippians, where is our citizenship?",
+    "a": "In heaven",
+    "d": ["In Jerusalem", "In Rome", "In Zion"],
+    "ref": "Philippians 3:20",
+    "book": "Philippians",
+    "cat": "places",
+    "diff": 2
+  },
+  {
+    "id": "1th-015",
+    "q": "According to 1 Thessalonians, who will rise first when the Lord descends from heaven?",
+    "a": "The dead in Christ",
+    "d": ["The twelve apostles", "The prophets of old", "Those still alive"],
+    "ref": "1 Thessalonians 4:16",
+    "book": "1 Thessalonians",
+    "cat": "people",
+    "diff": 2
+  },
+  {
+    "id": "heb-055",
+    "q": "According to Hebrews, who by faith offered God a more acceptable sacrifice than Cain's?",
+    "a": "Abel",
+    "d": ["Seth", "Enoch", "Noah"],
+    "ref": "Hebrews 11:4",
+    "book": "Hebrews",
+    "cat": "people",
+    "diff": 2
+  },
+  {
+    "id": "heb-056",
+    "q": "According to Hebrews, which woman of Jericho by faith did not perish, because she had received the spies in peace?",
+    "a": "Rahab",
+    "d": ["Ruth", "Deborah", "Hannah"],
+    "ref": "Hebrews 11:31",
+    "book": "Hebrews",
+    "cat": "people",
+    "diff": 2
+  },
+  {
+    "id": "heb-057",
+    "q": "According to Hebrews, without what is it impossible to please God?",
+    "a": "Faith",
+    "d": ["Love", "Obedience", "Sacrifice"],
+    "ref": "Hebrews 11:6",
+    "book": "Hebrews",
+    "cat": "sayings",
+    "diff": 2
+  },
+  {
+    "id": "heb-058",
+    "q": "Hebrews urges us to approach with boldness the throne of what?",
+    "a": "Grace",
+    "d": ["Glory", "Judgment", "David"],
+    "ref": "Hebrews 4:16",
+    "book": "Hebrews",
+    "cat": "sayings",
+    "diff": 2
+  },
+  {
+    "id": "heb-059",
+    "q": "According to Hebrews, where did Jesus take his seat after enduring the cross?",
+    "a": "At God's right hand",
+    "d": ["On Mount Zion", "In the holy city", "Among the angels"],
+    "ref": "Hebrews 12:2",
+    "book": "Hebrews",
+    "cat": "places",
+    "diff": 2
+  },
+  {
+    "id": "jas-030",
+    "q": "According to James, faith without works is what?",
+    "a": "Dead",
+    "d": ["Blind", "Weak", "Hidden"],
+    "ref": "James 2:26",
+    "book": "James",
+    "cat": "sayings",
+    "diff": 2
+  },
+  {
+    "id": "jas-031",
+    "q": "Complete the proverb quoted in James: \"God opposes the proud, but gives grace to the ___.\"",
+    "a": "Humble",
+    "d": ["Poor", "Faithful", "Patient"],
+    "ref": "James 4:6",
+    "book": "James",
+    "cat": "sayings",
+    "diff": 2
+  },
+  {
+    "id": "jas-032",
+    "q": "Complete the line from James: \"Draw near to God, and he will ___ to you.\"",
+    "a": "Draw near",
+    "d": ["Give ear", "Bring peace", "Show mercy"],
+    "ref": "James 4:8",
+    "book": "James",
+    "cat": "sayings",
+    "diff": 2
+  },
+  {
+    "id": "jas-033",
+    "q": "Which prophet does James hold up as one who prayed fervently that it might not rain?",
+    "a": "Elijah",
+    "d": ["Elisha", "Samuel", "Jeremiah"],
+    "ref": "James 5:17",
+    "book": "James",
+    "cat": "people",
+    "diff": 2
+  },
+  {
+    "id": "1pe-025",
+    "q": "How many letters of Peter are in the New Testament?",
+    "a": "Two",
+    "d": ["One", "Three", "Four"],
+    "ref": "2 Peter 1:1",
+    "book": "1 Peter",
+    "cat": "numbers",
+    "diff": 2
+  },
+  {
+    "id": "2pe-017",
+    "q": "According to 2 Peter, with the Lord one day is like how many years?",
+    "a": "A thousand",
+    "d": ["A hundred", "Seven", "Ten thousand"],
+    "ref": "2 Peter 3:8",
+    "book": "2 Peter",
+    "cat": "numbers",
+    "diff": 2
+  },
+  {
+    "id": "1jn-022",
+    "q": "According to 1 John, what will God, who is faithful and just, do if we confess our sins?",
+    "a": "Forgive our sins",
+    "d": ["Test our hearts", "Send a helper", "Lighten our burdens"],
+    "ref": "1 John 1:9",
+    "book": "1 John",
+    "cat": "sayings",
+    "diff": 2
+  },
+  {
+    "id": "1jn-023",
+    "q": "How many letters of John come just before Jude in the New Testament?",
+    "a": "Three",
+    "d": ["One", "Two", "Four"],
+    "ref": "3 John 1",
+    "book": "1 John",
+    "cat": "numbers",
+    "diff": 2
+  },
+  {
+    "id": "rev-065",
+    "q": "In Revelation, an elder tells John that the Lion of which tribe has conquered and can open the scroll?",
+    "a": "Judah",
+    "d": ["Benjamin", "Levi", "Ephraim"],
+    "ref": "Revelation 5:5",
+    "book": "Revelation",
+    "cat": "people",
+    "diff": 2
+  },
+  {
+    "id": "rev-066",
+    "q": "In Revelation, how many are sealed out of the tribes of Israel?",
+    "a": "144,000",
+    "d": ["12,000", "24,000", "100,000"],
+    "ref": "Revelation 7:4",
+    "book": "Revelation",
+    "cat": "numbers",
+    "diff": 2
+  },
+  {
+    "id": "rev-067",
+    "q": "In Revelation, what instruments are given to the seven angels who stand before God?",
+    "a": "Trumpets",
+    "d": ["Harps", "Cymbals", "Flutes"],
+    "ref": "Revelation 8:2",
+    "book": "Revelation",
+    "cat": "objects",
+    "diff": 2
+  },
+  {
+    "id": "rev-068",
+    "q": "Complete the title written on the rider of the white horse: \"King of kings and Lord of ___.\"",
+    "a": "Lords",
+    "d": ["Hosts", "Glory", "All"],
+    "ref": "Revelation 19:16",
+    "book": "Revelation",
+    "cat": "sayings",
+    "diff": 1
+  },
+  {
+    "id": "rev-069",
+    "q": "In Revelation, for how many years is Satan bound and thrown into the pit?",
+    "a": "A thousand",
+    "d": ["A hundred", "Seven", "Forty"],
+    "ref": "Revelation 20:2-3",
+    "book": "Revelation",
+    "cat": "numbers",
+    "diff": 2
+  },
+  {
+    "id": "rev-070",
+    "q": "In Revelation, into what is the devil finally thrown?",
+    "a": "The lake of fire",
+    "d": ["The great river", "The outer darkness", "The depths of the sea"],
+    "ref": "Revelation 20:10",
+    "book": "Revelation",
+    "cat": "places",
+    "diff": 2
+  },
+  {
+    "id": "rev-071",
+    "q": "In the new creation of Revelation, what will be no more, along with mourning and crying and pain?",
+    "a": "Death",
+    "d": ["Labor", "Sleep", "Anger"],
+    "ref": "Revelation 21:4",
+    "book": "Revelation",
+    "cat": "objects",
+    "diff": 2
+  },
+  {
+    "id": "rev-072",
+    "q": "In the holy city of Revelation, what will there be no more of, since the Lord God will be its light?",
+    "a": "Night",
+    "d": ["Winter", "Shadow", "Storms"],
+    "ref": "Revelation 22:5",
+    "book": "Revelation",
+    "cat": "objects",
+    "diff": 2
+  },
+  {
+    "id": "rev-073",
+    "q": "In Revelation, the river that flows from the throne of God, bright as crystal, is the river of the water of what?",
+    "a": "Life",
+    "d": ["Healing", "Peace", "Grace"],
+    "ref": "Revelation 22:1",
+    "book": "Revelation",
+    "cat": "objects",
+    "diff": 2
+  }
+]
