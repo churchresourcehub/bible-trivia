@@ -1,0 +1,1992 @@
+[
+  {
+    "id": "gen-081",
+    "q": "What did God create on the first day?",
+    "a": "Light",
+    "d": [
+      "The sky",
+      "Dry land",
+      "The seas"
+    ],
+    "ref": "Genesis 1:3-5",
+    "book": "Genesis",
+    "cat": "events",
+    "diff": 1
+  },
+  {
+    "id": "gen-082",
+    "q": "From what part of the man did the LORD God make the woman?",
+    "a": "A rib",
+    "d": [
+      "A finger",
+      "A tooth",
+      "A lock of hair"
+    ],
+    "ref": "Genesis 2:21-22",
+    "book": "Genesis",
+    "cat": "objects",
+    "diff": 1
+  },
+  {
+    "id": "gen-083",
+    "q": "Which river of Eden flows around the land of Havilah, where there is gold?",
+    "a": "Pishon",
+    "d": [
+      "Gihon",
+      "Tigris",
+      "Euphrates"
+    ],
+    "ref": "Genesis 2:11",
+    "book": "Genesis",
+    "cat": "places",
+    "diff": 3
+  },
+  {
+    "id": "gen-084",
+    "q": "What creature persuaded the woman to eat the forbidden fruit?",
+    "a": "The serpent",
+    "d": [
+      "The raven",
+      "The lion",
+      "The fox"
+    ],
+    "ref": "Genesis 3:1-6",
+    "book": "Genesis",
+    "cat": "objects",
+    "diff": 1
+  },
+  {
+    "id": "gen-085",
+    "q": "In which chapter of Genesis do the man and the woman eat the forbidden fruit?",
+    "a": "Genesis 3",
+    "d": [
+      "Genesis 2",
+      "Genesis 4",
+      "Genesis 6"
+    ],
+    "ref": "Genesis 3:6",
+    "book": "Genesis",
+    "cat": "structure",
+    "diff": 2
+  },
+  {
+    "id": "gen-086",
+    "q": "What did the man and the woman sew together to make loincloths for themselves?",
+    "a": "Fig leaves",
+    "d": [
+      "Palm leaves",
+      "Vine leaves",
+      "Olive leaves"
+    ],
+    "ref": "Genesis 3:7",
+    "book": "Genesis",
+    "cat": "objects",
+    "diff": 2
+  },
+  {
+    "id": "gen-087",
+    "q": "What name did the man give his wife, because she was the mother of all living?",
+    "a": "Eve",
+    "d": [
+      "Adah",
+      "Zillah",
+      "Naamah"
+    ],
+    "ref": "Genesis 3:20",
+    "book": "Genesis",
+    "cat": "people",
+    "diff": 1
+  },
+  {
+    "id": "gen-088",
+    "q": "What was the name of the brother whom Cain killed?",
+    "a": "Abel",
+    "d": [
+      "Seth",
+      "Enoch",
+      "Jabal"
+    ],
+    "ref": "Genesis 4:8",
+    "book": "Genesis",
+    "cat": "people",
+    "diff": 1
+  },
+  {
+    "id": "gen-089",
+    "q": "In what land, east of Eden, did Cain settle?",
+    "a": "Nod",
+    "d": [
+      "Havilah",
+      "Shinar",
+      "Cush"
+    ],
+    "ref": "Genesis 4:16",
+    "book": "Genesis",
+    "cat": "places",
+    "diff": 3
+  },
+  {
+    "id": "gen-090",
+    "q": "Who were the two wives of Lamech, the descendant of Cain?",
+    "a": "Adah and Zillah",
+    "d": [
+      "Adah and Naamah",
+      "Zillah and Naamah",
+      "Milcah and Iscah"
+    ],
+    "ref": "Genesis 4:19",
+    "book": "Genesis",
+    "cat": "people",
+    "diff": 4,
+    "note": "Naamah was the daughter of Zillah."
+  },
+  {
+    "id": "gen-091",
+    "q": "Which descendant of Cain made all kinds of bronze and iron tools?",
+    "a": "Tubal-cain",
+    "d": [
+      "Jabal",
+      "Jubal",
+      "Irad"
+    ],
+    "ref": "Genesis 4:22",
+    "book": "Genesis",
+    "cat": "people",
+    "diff": 3
+  },
+  {
+    "id": "gen-092",
+    "q": "Which son of Adam did his mother say God had appointed in place of the one Cain killed?",
+    "a": "Seth",
+    "d": [
+      "Enosh",
+      "Kenan",
+      "Jared"
+    ],
+    "ref": "Genesis 4:25",
+    "book": "Genesis",
+    "cat": "people",
+    "diff": 2
+  },
+  {
+    "id": "gen-093",
+    "q": "Who was the father of Methuselah, of whom it is said that he walked with God and God took him?",
+    "a": "Enoch",
+    "d": [
+      "Jared",
+      "Lamech",
+      "Mahalalel"
+    ],
+    "ref": "Genesis 5:21-24",
+    "book": "Genesis",
+    "cat": "people",
+    "diff": 2
+  },
+  {
+    "id": "gen-094",
+    "q": "For how many days and nights did rain fall on the earth in the flood?",
+    "a": "Forty",
+    "d": [
+      "Seven",
+      "Thirty",
+      "150"
+    ],
+    "ref": "Genesis 7:12",
+    "book": "Genesis",
+    "cat": "numbers",
+    "diff": 1,
+    "note": "The waters swelled on the earth for 150 days."
+  },
+  {
+    "id": "gen-095",
+    "q": "On what mountains did the ark come to rest?",
+    "a": "Ararat",
+    "d": [
+      "Seir",
+      "Hermon",
+      "Lebanon"
+    ],
+    "ref": "Genesis 8:4",
+    "book": "Genesis",
+    "cat": "places",
+    "diff": 2
+  },
+  {
+    "id": "gen-096",
+    "q": "What did the dove carry in its beak when it came back to Noah in the evening?",
+    "a": "An olive leaf",
+    "d": [
+      "A fig leaf",
+      "A palm frond",
+      "A vine shoot"
+    ],
+    "ref": "Genesis 8:11",
+    "book": "Genesis",
+    "cat": "objects",
+    "diff": 2
+  },
+  {
+    "id": "gen-097",
+    "q": "Who was the father of Nimrod?",
+    "a": "Cush",
+    "d": [
+      "Mizraim",
+      "Put",
+      "Canaan"
+    ],
+    "ref": "Genesis 10:8",
+    "book": "Genesis",
+    "cat": "people",
+    "diff": 4
+  },
+  {
+    "id": "gen-098",
+    "q": "In whose days, according to Genesis 10, was the earth divided?",
+    "a": "Peleg",
+    "d": [
+      "Eber",
+      "Joktan",
+      "Reu"
+    ],
+    "ref": "Genesis 10:25",
+    "book": "Genesis",
+    "cat": "people",
+    "diff": 4,
+    "note": "Peleg was a son of Eber and brother of Joktan."
+  },
+  {
+    "id": "gen-099",
+    "q": "What did the builders of the tower of Babel use for stone and for mortar?",
+    "a": "Brick and bitumen",
+    "d": [
+      "Clay and straw",
+      "Timber and pitch",
+      "Marble and lime"
+    ],
+    "ref": "Genesis 11:3",
+    "book": "Genesis",
+    "cat": "objects",
+    "diff": 3
+  },
+  {
+    "id": "gen-100",
+    "q": "What did the LORD confuse so that the builders of the tower could not understand one another?",
+    "a": "Their language",
+    "d": [
+      "Their eyesight",
+      "Their memory",
+      "Their measurements"
+    ],
+    "ref": "Genesis 11:7-9",
+    "book": "Genesis",
+    "cat": "events",
+    "diff": 1
+  },
+  {
+    "id": "gen-101",
+    "q": "Who was the father of Abram?",
+    "a": "Terah",
+    "d": [
+      "Nahor",
+      "Haran",
+      "Serug"
+    ],
+    "ref": "Genesis 11:26",
+    "book": "Genesis",
+    "cat": "people",
+    "diff": 2
+  },
+  {
+    "id": "gen-102",
+    "q": "Who was the father of Lot?",
+    "a": "Haran",
+    "d": [
+      "Nahor",
+      "Terah",
+      "Bethuel"
+    ],
+    "ref": "Genesis 11:27",
+    "book": "Genesis",
+    "cat": "people",
+    "diff": 3
+  },
+  {
+    "id": "gen-103",
+    "q": "Who was the wife of Abram's brother Nahor?",
+    "a": "Milcah",
+    "d": [
+      "Iscah",
+      "Adah",
+      "Keturah"
+    ],
+    "ref": "Genesis 11:29",
+    "book": "Genesis",
+    "cat": "people",
+    "diff": 4,
+    "note": "Milcah was the daughter of Haran."
+  },
+  {
+    "id": "gen-104",
+    "q": "From what city of the Chaldeans did Abram's family set out for Canaan?",
+    "a": "Ur",
+    "d": [
+      "Babel",
+      "Erech",
+      "Nineveh"
+    ],
+    "ref": "Genesis 11:31",
+    "book": "Genesis",
+    "cat": "places",
+    "diff": 2
+  },
+  {
+    "id": "gen-105",
+    "q": "To what country did Abram go down when there was a famine in Canaan?",
+    "a": "Egypt",
+    "d": [
+      "Gerar",
+      "Moab",
+      "Paddan-aram"
+    ],
+    "ref": "Genesis 12:10",
+    "book": "Genesis",
+    "cat": "places",
+    "diff": 2
+  },
+  {
+    "id": "gen-106",
+    "q": "Who was king of Sodom when the four kings made war on the five?",
+    "a": "Bera",
+    "d": [
+      "Birsha",
+      "Shinab",
+      "Shemeber"
+    ],
+    "ref": "Genesis 14:2",
+    "book": "Genesis",
+    "cat": "people",
+    "diff": 4,
+    "note": "Birsha was king of Gomorrah."
+  },
+  {
+    "id": "gen-107",
+    "q": "In what valley did the four kings join battle with the five kings?",
+    "a": "Valley of Siddim",
+    "d": [
+      "Valley of Shaveh",
+      "Valley of Eshcol",
+      "Valley of Hinnom"
+    ],
+    "ref": "Genesis 14:3",
+    "book": "Genesis",
+    "cat": "places",
+    "diff": 4
+  },
+  {
+    "id": "gen-108",
+    "q": "What portion of everything did Abram give to the priest-king of Salem?",
+    "a": "One tenth",
+    "d": [
+      "One fifth",
+      "One third",
+      "One half"
+    ],
+    "ref": "Genesis 14:20",
+    "book": "Genesis",
+    "cat": "numbers",
+    "diff": 2
+  },
+  {
+    "id": "gen-109",
+    "q": "Which chapter of Genesis says that Abram believed the LORD, and it was reckoned to him as righteousness?",
+    "a": "Genesis 15",
+    "d": [
+      "Genesis 12",
+      "Genesis 17",
+      "Genesis 22"
+    ],
+    "ref": "Genesis 15:6",
+    "book": "Genesis",
+    "cat": "structure",
+    "diff": 3
+  },
+  {
+    "id": "gen-110",
+    "q": "According to Genesis 15, for how many years would Abram's offspring be oppressed in a land not theirs?",
+    "a": "400",
+    "d": [
+      "430",
+      "70",
+      "215"
+    ],
+    "ref": "Genesis 15:13",
+    "book": "Genesis",
+    "cat": "numbers",
+    "diff": 3
+  },
+  {
+    "id": "gen-111",
+    "q": "Who was the mother of Ishmael?",
+    "a": "Hagar",
+    "d": [
+      "Keturah",
+      "Zilpah",
+      "Bilhah"
+    ],
+    "ref": "Genesis 16:15",
+    "book": "Genesis",
+    "cat": "people",
+    "diff": 2
+  },
+  {
+    "id": "gen-112",
+    "q": "How old was Abram when Ishmael was born?",
+    "a": "86",
+    "d": [
+      "75",
+      "90",
+      "99"
+    ],
+    "ref": "Genesis 16:16",
+    "book": "Genesis",
+    "cat": "numbers",
+    "diff": 4
+  },
+  {
+    "id": "gen-113",
+    "q": "Which chapter of Genesis establishes circumcision as the sign of the covenant with Abraham?",
+    "a": "Genesis 17",
+    "d": [
+      "Genesis 12",
+      "Genesis 15",
+      "Genesis 21"
+    ],
+    "ref": "Genesis 17:10-11",
+    "book": "Genesis",
+    "cat": "structure",
+    "diff": 3
+  },
+  {
+    "id": "gen-114",
+    "q": "Who laughed to herself at the tent entrance on hearing that she would bear a son in old age?",
+    "a": "Sarah",
+    "d": [
+      "Hagar",
+      "Rebekah",
+      "Rachel"
+    ],
+    "ref": "Genesis 18:10-12",
+    "book": "Genesis",
+    "cat": "people",
+    "diff": 2
+  },
+  {
+    "id": "gen-115",
+    "q": "Which chapter of Genesis tells of the destruction of Sodom and Gomorrah?",
+    "a": "Genesis 19",
+    "d": [
+      "Genesis 14",
+      "Genesis 18",
+      "Genesis 20"
+    ],
+    "ref": "Genesis 19:24-25",
+    "book": "Genesis",
+    "cat": "structure",
+    "diff": 3
+  },
+  {
+    "id": "gen-116",
+    "q": "What did Lot's wife become when she looked back?",
+    "a": "A pillar of salt",
+    "d": [
+      "A pillar of stone",
+      "A heap of ashes",
+      "A mound of sand"
+    ],
+    "ref": "Genesis 19:26",
+    "book": "Genesis",
+    "cat": "objects",
+    "diff": 1
+  },
+  {
+    "id": "gen-117",
+    "q": "Of what people was Ben-ammi, the son of Lot's younger daughter, the ancestor?",
+    "a": "Ammonites",
+    "d": [
+      "Moabites",
+      "Edomites",
+      "Amalekites"
+    ],
+    "ref": "Genesis 19:38",
+    "book": "Genesis",
+    "cat": "people",
+    "diff": 3
+  },
+  {
+    "id": "gen-118",
+    "q": "How old was Abraham when Isaac was born?",
+    "a": "100",
+    "d": [
+      "90",
+      "99",
+      "110"
+    ],
+    "ref": "Genesis 21:5",
+    "book": "Genesis",
+    "cat": "numbers",
+    "diff": 2
+  },
+  {
+    "id": "gen-119",
+    "q": "In what wilderness did Ishmael live as he grew up and became an expert with the bow?",
+    "a": "Paran",
+    "d": [
+      "Shur",
+      "Zin",
+      "Sin"
+    ],
+    "ref": "Genesis 21:21",
+    "book": "Genesis",
+    "cat": "places",
+    "diff": 4
+  },
+  {
+    "id": "gen-120",
+    "q": "What name did Abraham give to the place where he had bound Isaac on the altar?",
+    "a": "The LORD will provide",
+    "d": [
+      "The LORD is peace",
+      "The LORD is there",
+      "The LORD has heard"
+    ],
+    "ref": "Genesis 22:14",
+    "book": "Genesis",
+    "cat": "sayings",
+    "diff": 3
+  },
+  {
+    "id": "gen-121",
+    "q": "How many years did Sarah live?",
+    "a": "127",
+    "d": [
+      "110",
+      "120",
+      "137"
+    ],
+    "ref": "Genesis 23:1",
+    "book": "Genesis",
+    "cat": "numbers",
+    "diff": 4
+  },
+  {
+    "id": "gen-122",
+    "q": "In what city, also called Kiriath-arba, did Sarah die?",
+    "a": "Hebron",
+    "d": [
+      "Beersheba",
+      "Gerar",
+      "Shechem"
+    ],
+    "ref": "Genesis 23:2",
+    "book": "Genesis",
+    "cat": "places",
+    "diff": 3
+  },
+  {
+    "id": "gen-123",
+    "q": "Where did Abraham's servant put his hand when he swore to find a wife for Isaac?",
+    "a": "Under Abraham's thigh",
+    "d": [
+      "On Abraham's head",
+      "On the family altar",
+      "In Abraham's right hand"
+    ],
+    "ref": "Genesis 24:2-9",
+    "book": "Genesis",
+    "cat": "events",
+    "diff": 3
+  },
+  {
+    "id": "gen-124",
+    "q": "At the well, what did Rebekah offer to water after giving the servant a drink?",
+    "a": "His camels",
+    "d": [
+      "His donkeys",
+      "His sheep",
+      "His oxen"
+    ],
+    "ref": "Genesis 24:19",
+    "book": "Genesis",
+    "cat": "events",
+    "diff": 2
+  },
+  {
+    "id": "gen-125",
+    "q": "In which chapter of Genesis does Abraham's servant find Rebekah at the well?",
+    "a": "Genesis 24",
+    "d": [
+      "Genesis 23",
+      "Genesis 26",
+      "Genesis 29"
+    ],
+    "ref": "Genesis 24:15",
+    "book": "Genesis",
+    "cat": "structure",
+    "diff": 3,
+    "note": "With 67 verses it is the longest chapter in Genesis."
+  },
+  {
+    "id": "gen-126",
+    "q": "What did Isaac name the first well over which the herders of Gerar quarreled with his herders?",
+    "a": "Esek",
+    "d": [
+      "Sitnah",
+      "Shibah",
+      "Beer"
+    ],
+    "ref": "Genesis 26:20",
+    "book": "Genesis",
+    "cat": "places",
+    "diff": 4
+  },
+  {
+    "id": "gen-127",
+    "q": "In his dream on the way to Haran, what did Jacob see set up on the earth with its top reaching to heaven?",
+    "a": "A ladder",
+    "d": [
+      "A tower",
+      "A great tree",
+      "A pillar of cloud"
+    ],
+    "ref": "Genesis 28:12",
+    "book": "Genesis",
+    "cat": "objects",
+    "diff": 1
+  },
+  {
+    "id": "gen-128",
+    "q": "Which two sons did Rachel's maid Bilhah bear to Jacob?",
+    "a": "Dan and Naphtali",
+    "d": [
+      "Gad and Asher",
+      "Dan and Gad",
+      "Asher and Naphtali"
+    ],
+    "ref": "Genesis 30:5-8",
+    "book": "Genesis",
+    "cat": "people",
+    "diff": 3,
+    "note": "Gad and Asher were the sons of Zilpah."
+  },
+  {
+    "id": "gen-129",
+    "q": "In what hill country did Laban overtake Jacob after seven days' pursuit?",
+    "a": "Gilead",
+    "d": [
+      "Seir",
+      "Ephraim",
+      "Bashan"
+    ],
+    "ref": "Genesis 31:23",
+    "book": "Genesis",
+    "cat": "places",
+    "diff": 3
+  },
+  {
+    "id": "gen-130",
+    "q": "Where had Rachel hidden what she took from her father when he searched her tent?",
+    "a": "In the camel's saddle",
+    "d": [
+      "In a sack of grain",
+      "Under the tent floor",
+      "In a water jar"
+    ],
+    "ref": "Genesis 31:34",
+    "book": "Genesis",
+    "cat": "objects",
+    "diff": 3
+  },
+  {
+    "id": "gen-131",
+    "q": "What new name was Jacob given after he wrestled until daybreak?",
+    "a": "Israel",
+    "d": [
+      "Jeshurun",
+      "Ephraim",
+      "Judah"
+    ],
+    "ref": "Genesis 32:28",
+    "book": "Genesis",
+    "cat": "people",
+    "diff": 1
+  },
+  {
+    "id": "gen-132",
+    "q": "What did Jacob name the place where he wrestled until daybreak?",
+    "a": "Peniel",
+    "d": [
+      "Mahanaim",
+      "Bethel",
+      "Succoth"
+    ],
+    "ref": "Genesis 32:30",
+    "book": "Genesis",
+    "cat": "places",
+    "diff": 3
+  },
+  {
+    "id": "gen-133",
+    "q": "Who was the father of Shechem, the prince who seized Jacob's daughter?",
+    "a": "Hamor",
+    "d": [
+      "Ephron",
+      "Zohar",
+      "Mamre"
+    ],
+    "ref": "Genesis 34:2",
+    "book": "Genesis",
+    "cat": "people",
+    "diff": 3
+  },
+  {
+    "id": "gen-134",
+    "q": "What did Jacob's household hand over for him to bury under an oak before they went up to Bethel?",
+    "a": "Foreign gods and earrings",
+    "d": [
+      "Silver and gold coins",
+      "Swords and bows",
+      "Plunder from the city"
+    ],
+    "ref": "Genesis 35:4",
+    "book": "Genesis",
+    "cat": "objects",
+    "diff": 4
+  },
+  {
+    "id": "gen-135",
+    "q": "How many years did Isaac live?",
+    "a": "180",
+    "d": [
+      "175",
+      "147",
+      "137"
+    ],
+    "ref": "Genesis 35:28",
+    "book": "Genesis",
+    "cat": "numbers",
+    "diff": 4
+  },
+  {
+    "id": "gen-136",
+    "q": "Who is named first among the kings who reigned in Edom before any king reigned over Israel?",
+    "a": "Bela",
+    "d": [
+      "Jobab",
+      "Husham",
+      "Hadad"
+    ],
+    "ref": "Genesis 36:31-32",
+    "book": "Genesis",
+    "cat": "people",
+    "diff": 4,
+    "note": "Bela was the son of Beor, and his city was Dinhabah."
+  },
+  {
+    "id": "gen-137",
+    "q": "In which chapter of Genesis does the story of Joseph and his brothers begin?",
+    "a": "Genesis 37",
+    "d": [
+      "Genesis 35",
+      "Genesis 39",
+      "Genesis 41"
+    ],
+    "ref": "Genesis 37:2",
+    "book": "Genesis",
+    "cat": "structure",
+    "diff": 3
+  },
+  {
+    "id": "gen-138",
+    "q": "In Joseph's second dream, how many stars bowed down to him along with the sun and moon?",
+    "a": "Eleven",
+    "d": [
+      "Seven",
+      "Ten",
+      "Twelve"
+    ],
+    "ref": "Genesis 37:9",
+    "book": "Genesis",
+    "cat": "numbers",
+    "diff": 2
+  },
+  {
+    "id": "gen-139",
+    "q": "Which brother persuaded the others to throw Joseph into a pit, meaning to rescue him and restore him to his father?",
+    "a": "Reuben",
+    "d": [
+      "Judah",
+      "Simeon",
+      "Levi"
+    ],
+    "ref": "Genesis 37:21-22",
+    "book": "Genesis",
+    "cat": "people",
+    "diff": 2
+  },
+  {
+    "id": "gen-140",
+    "q": "What did Joseph's brothers dip in goat's blood and bring to their father?",
+    "a": "His robe",
+    "d": [
+      "His sandals",
+      "His staff",
+      "His turban"
+    ],
+    "ref": "Genesis 37:31-32",
+    "book": "Genesis",
+    "cat": "objects",
+    "diff": 2
+  },
+  {
+    "id": "gen-141",
+    "q": "What was the name of Judah's friend, the Adullamite?",
+    "a": "Hirah",
+    "d": [
+      "Shua",
+      "Shelah",
+      "Onan"
+    ],
+    "ref": "Genesis 38:1",
+    "book": "Genesis",
+    "cat": "people",
+    "diff": 4
+  },
+  {
+    "id": "gen-142",
+    "q": "What three things did Tamar take from Judah as a pledge?",
+    "a": "Signet, cord and staff",
+    "d": [
+      "Ring, robe and sandals",
+      "Signet, bracelet and cloak",
+      "Staff, belt and sandal"
+    ],
+    "ref": "Genesis 38:18",
+    "book": "Genesis",
+    "cat": "objects",
+    "diff": 3
+  },
+  {
+    "id": "gen-143",
+    "q": "On what occasion did Pharaoh restore the chief cupbearer and hang the chief baker?",
+    "a": "Pharaoh's birthday",
+    "d": [
+      "The new moon feast",
+      "His coronation day",
+      "The harvest festival"
+    ],
+    "ref": "Genesis 40:20-22",
+    "book": "Genesis",
+    "cat": "events",
+    "diff": 3
+  },
+  {
+    "id": "gen-144",
+    "q": "In Pharaoh's first dream, how many sleek, fat cows came up out of the Nile?",
+    "a": "Seven",
+    "d": [
+      "Three",
+      "Ten",
+      "Twelve"
+    ],
+    "ref": "Genesis 41:2",
+    "book": "Genesis",
+    "cat": "numbers",
+    "diff": 1
+  },
+  {
+    "id": "gen-145",
+    "q": "What portion of the produce did Joseph propose taking from Egypt during the years of plenty?",
+    "a": "One fifth",
+    "d": [
+      "One tenth",
+      "One third",
+      "One half"
+    ],
+    "ref": "Genesis 41:34",
+    "book": "Genesis",
+    "cat": "numbers",
+    "diff": 3
+  },
+  {
+    "id": "gen-146",
+    "q": "How old was Joseph when he entered the service of Pharaoh?",
+    "a": "Thirty",
+    "d": [
+      "Twenty-five",
+      "Twenty-eight",
+      "Forty"
+    ],
+    "ref": "Genesis 41:46",
+    "book": "Genesis",
+    "cat": "numbers",
+    "diff": 3
+  },
+  {
+    "id": "gen-147",
+    "q": "Which brother did Joseph have bound and kept in Egypt while the others took grain home?",
+    "a": "Simeon",
+    "d": [
+      "Reuben",
+      "Levi",
+      "Judah"
+    ],
+    "ref": "Genesis 42:24",
+    "book": "Genesis",
+    "cat": "people",
+    "diff": 3
+  },
+  {
+    "id": "gen-148",
+    "q": "What did Joseph have his steward hide in the mouth of Benjamin's sack?",
+    "a": "A silver cup",
+    "d": [
+      "A gold chain",
+      "A signet ring",
+      "A bronze mirror"
+    ],
+    "ref": "Genesis 44:2",
+    "book": "Genesis",
+    "cat": "objects",
+    "diff": 2
+  },
+  {
+    "id": "gen-149",
+    "q": "Where did God speak to Israel in visions of the night as he set out for Egypt?",
+    "a": "Beersheba",
+    "d": [
+      "Bethel",
+      "Hebron",
+      "Shechem"
+    ],
+    "ref": "Genesis 46:1-2",
+    "book": "Genesis",
+    "cat": "places",
+    "diff": 3
+  },
+  {
+    "id": "gen-150",
+    "q": "What occupation does Genesis say was abhorrent to the Egyptians?",
+    "a": "Shepherds",
+    "d": [
+      "Brickmakers",
+      "Fishermen",
+      "Merchants"
+    ],
+    "ref": "Genesis 46:34",
+    "book": "Genesis",
+    "cat": "objects",
+    "diff": 3
+  },
+  {
+    "id": "gen-151",
+    "q": "Whose land alone did Joseph not buy for Pharaoh during the famine?",
+    "a": "The priests'",
+    "d": [
+      "The soldiers'",
+      "The nobles'",
+      "The magicians'"
+    ],
+    "ref": "Genesis 47:22",
+    "book": "Genesis",
+    "cat": "events",
+    "diff": 3
+  },
+  {
+    "id": "gen-152",
+    "q": "How many years did Jacob live in the land of Egypt?",
+    "a": "Seventeen",
+    "d": [
+      "Twelve",
+      "Twenty",
+      "Thirty"
+    ],
+    "ref": "Genesis 47:28",
+    "book": "Genesis",
+    "cat": "numbers",
+    "diff": 4
+  },
+  {
+    "id": "gen-153",
+    "q": "On which grandson's head did Jacob lay his right hand, though he was the younger?",
+    "a": "Ephraim",
+    "d": [
+      "Manasseh",
+      "Benjamin",
+      "Judah"
+    ],
+    "ref": "Genesis 48:14",
+    "book": "Genesis",
+    "cat": "people",
+    "diff": 2
+  },
+  {
+    "id": "gen-154",
+    "q": "Which of his sons did Jacob call \"a lion's whelp\"?",
+    "a": "Judah",
+    "d": [
+      "Dan",
+      "Gad",
+      "Benjamin"
+    ],
+    "ref": "Genesis 49:9",
+    "book": "Genesis",
+    "cat": "sayings",
+    "diff": 2
+  },
+  {
+    "id": "gen-155",
+    "q": "Of which son did Jacob say that he would settle at the shore of the sea and be a haven for ships?",
+    "a": "Zebulun",
+    "d": [
+      "Asher",
+      "Dan",
+      "Issachar"
+    ],
+    "ref": "Genesis 49:13",
+    "book": "Genesis",
+    "cat": "sayings",
+    "diff": 4
+  },
+  {
+    "id": "gen-156",
+    "q": "Which of his sons did Jacob call \"a ravenous wolf\"?",
+    "a": "Benjamin",
+    "d": [
+      "Dan",
+      "Gad",
+      "Judah"
+    ],
+    "ref": "Genesis 49:27",
+    "book": "Genesis",
+    "cat": "sayings",
+    "diff": 3
+  },
+  {
+    "id": "gen-157",
+    "q": "For how many days did the Egyptians weep for Jacob?",
+    "a": "Seventy",
+    "d": [
+      "Seven",
+      "Thirty",
+      "Forty"
+    ],
+    "ref": "Genesis 50:3",
+    "book": "Genesis",
+    "cat": "numbers",
+    "diff": 4,
+    "note": "Forty days were required for the embalming."
+  },
+  {
+    "id": "gen-158",
+    "q": "Who said, \"Even though you intended to do harm to me, God intended it for good\"?",
+    "a": "Joseph",
+    "d": [
+      "Jacob",
+      "Judah",
+      "Reuben"
+    ],
+    "ref": "Genesis 50:20",
+    "book": "Genesis",
+    "cat": "sayings",
+    "diff": 2
+  },
+  {
+    "id": "gen-159",
+    "q": "The children of which son of Manasseh were born on Joseph's knees?",
+    "a": "Machir",
+    "d": [
+      "Gilead",
+      "Jair",
+      "Shuthelah"
+    ],
+    "ref": "Genesis 50:23",
+    "book": "Genesis",
+    "cat": "people",
+    "diff": 4
+  },
+  {
+    "id": "gen-160",
+    "q": "What did Joseph make the Israelites swear to carry up from Egypt when God came to them?",
+    "a": "His bones",
+    "d": [
+      "His silver cup",
+      "His signet ring",
+      "His father's staff"
+    ],
+    "ref": "Genesis 50:25",
+    "book": "Genesis",
+    "cat": "objects",
+    "diff": 2
+  },
+  {
+    "id": "exo-061",
+    "q": "Which man did the new king who arose over Egypt not know?",
+    "a": "Joseph",
+    "d": [
+      "Jacob",
+      "Abraham",
+      "Moses"
+    ],
+    "ref": "Exodus 1:8",
+    "book": "Exodus",
+    "cat": "people",
+    "diff": 2
+  },
+  {
+    "id": "exo-062",
+    "q": "From which tribe were both of Moses' parents?",
+    "a": "Levi",
+    "d": [
+      "Judah",
+      "Reuben",
+      "Benjamin"
+    ],
+    "ref": "Exodus 2:1",
+    "book": "Exodus",
+    "cat": "people",
+    "diff": 2
+  },
+  {
+    "id": "exo-063",
+    "q": "How many daughters of the priest came to draw water at the well where Moses had sat down?",
+    "a": "Seven",
+    "d": [
+      "Three",
+      "Five",
+      "Twelve"
+    ],
+    "ref": "Exodus 2:16",
+    "book": "Exodus",
+    "cat": "numbers",
+    "diff": 3
+  },
+  {
+    "id": "exo-064",
+    "q": "What was Moses told to take off because he was standing on holy ground?",
+    "a": "His sandals",
+    "d": [
+      "His cloak",
+      "His turban",
+      "His belt"
+    ],
+    "ref": "Exodus 3:5",
+    "book": "Exodus",
+    "cat": "objects",
+    "diff": 2
+  },
+  {
+    "id": "exo-065",
+    "q": "God promised to bring Israel up to a good and broad land flowing with what?",
+    "a": "Milk and honey",
+    "d": [
+      "Wine and oil",
+      "Grain and wine",
+      "Streams of water"
+    ],
+    "ref": "Exodus 3:8",
+    "book": "Exodus",
+    "cat": "sayings",
+    "diff": 1
+  },
+  {
+    "id": "exo-066",
+    "q": "When Moses asked God's name, what was he told to say to the Israelites: who \"has sent me to you\"?",
+    "a": "I AM",
+    "d": [
+      "The Almighty",
+      "The Holy One",
+      "The Most High"
+    ],
+    "ref": "Exodus 3:14",
+    "book": "Exodus",
+    "cat": "sayings",
+    "diff": 2
+  },
+  {
+    "id": "exo-067",
+    "q": "By what name did God say he had appeared to Abraham, Isaac and Jacob?",
+    "a": "God Almighty",
+    "d": [
+      "God Most High",
+      "The Everlasting God",
+      "The Holy One"
+    ],
+    "ref": "Exodus 6:3",
+    "book": "Exodus",
+    "cat": "sayings",
+    "diff": 3
+  },
+  {
+    "id": "exo-068",
+    "q": "How many years did Levi live?",
+    "a": "137",
+    "d": [
+      "120",
+      "133",
+      "147"
+    ],
+    "ref": "Exodus 6:16",
+    "book": "Exodus",
+    "cat": "numbers",
+    "diff": 4,
+    "note": "His son Kohath lived 133 years."
+  },
+  {
+    "id": "exo-069",
+    "q": "Who was the father of Moses?",
+    "a": "Amram",
+    "d": [
+      "Izhar",
+      "Uzziel",
+      "Gershon"
+    ],
+    "ref": "Exodus 6:20",
+    "book": "Exodus",
+    "cat": "people",
+    "diff": 3
+  },
+  {
+    "id": "exo-070",
+    "q": "Who was the father of Korah?",
+    "a": "Izhar",
+    "d": [
+      "Amram",
+      "Uzziel",
+      "Hebron"
+    ],
+    "ref": "Exodus 6:21",
+    "book": "Exodus",
+    "cat": "people",
+    "diff": 4
+  },
+  {
+    "id": "exo-071",
+    "q": "Who was the wife of Aaron?",
+    "a": "Elisheba",
+    "d": [
+      "Shelomith",
+      "Mahlah",
+      "Abihail"
+    ],
+    "ref": "Exodus 6:23",
+    "book": "Exodus",
+    "cat": "people",
+    "diff": 4,
+    "note": "She was the daughter of Amminadab and sister of Nahshon."
+  },
+  {
+    "id": "exo-072",
+    "q": "Which son of Aaron was the father of Phinehas?",
+    "a": "Eleazar",
+    "d": [
+      "Ithamar",
+      "Nadab",
+      "Abihu"
+    ],
+    "ref": "Exodus 6:25",
+    "book": "Exodus",
+    "cat": "people",
+    "diff": 3
+  },
+  {
+    "id": "exo-073",
+    "q": "How old was Aaron when he and Moses spoke to Pharaoh?",
+    "a": "83",
+    "d": [
+      "77",
+      "80",
+      "85"
+    ],
+    "ref": "Exodus 7:7",
+    "book": "Exodus",
+    "cat": "numbers",
+    "diff": 3
+  },
+  {
+    "id": "exo-074",
+    "q": "In the first plague, what did the water of the Nile become?",
+    "a": "Blood",
+    "d": [
+      "Mud",
+      "Oil",
+      "Wine"
+    ],
+    "ref": "Exodus 7:20",
+    "book": "Exodus",
+    "cat": "events",
+    "diff": 1
+  },
+  {
+    "id": "exo-075",
+    "q": "Which plague came next after the gnats?",
+    "a": "Flies",
+    "d": [
+      "Frogs",
+      "Boils",
+      "Locusts"
+    ],
+    "ref": "Exodus 8:20-24",
+    "book": "Exodus",
+    "cat": "events",
+    "diff": 3
+  },
+  {
+    "id": "exo-076",
+    "q": "What did Moses throw into the air before Pharaoh to bring the plague of boils?",
+    "a": "Soot from the kiln",
+    "d": [
+      "Dust of the ground",
+      "Water from the Nile",
+      "Ashes of a heifer"
+    ],
+    "ref": "Exodus 9:8-10",
+    "book": "Exodus",
+    "cat": "objects",
+    "diff": 4
+  },
+  {
+    "id": "exo-077",
+    "q": "What kind of wind lifted the locusts and carried them away from Egypt?",
+    "a": "A west wind",
+    "d": [
+      "An east wind",
+      "A north wind",
+      "A south wind"
+    ],
+    "ref": "Exodus 10:19",
+    "book": "Exodus",
+    "cat": "objects",
+    "diff": 4,
+    "note": "An east wind had brought the locusts."
+  },
+  {
+    "id": "exo-078",
+    "q": "For how many days did the plague of darkness last?",
+    "a": "Three",
+    "d": [
+      "One",
+      "Seven",
+      "Ten"
+    ],
+    "ref": "Exodus 10:22",
+    "book": "Exodus",
+    "cat": "numbers",
+    "diff": 2
+  },
+  {
+    "id": "exo-079",
+    "q": "On which day of the first month was the Passover lamb to be slaughtered at twilight?",
+    "a": "Fourteenth",
+    "d": [
+      "Seventh",
+      "Twelfth",
+      "Fifteenth"
+    ],
+    "ref": "Exodus 12:6",
+    "book": "Exodus",
+    "cat": "law-worship",
+    "diff": 2
+  },
+  {
+    "id": "exo-080",
+    "q": "Besides unleavened bread, with what was the roasted Passover lamb to be eaten?",
+    "a": "Bitter herbs",
+    "d": [
+      "Wild honey",
+      "Parched grain",
+      "Olive oil"
+    ],
+    "ref": "Exodus 12:8",
+    "book": "Exodus",
+    "cat": "law-worship",
+    "diff": 2
+  },
+  {
+    "id": "exo-081",
+    "q": "At what time of night did the final plague strike Egypt?",
+    "a": "Midnight",
+    "d": [
+      "Twilight",
+      "Dawn",
+      "The morning watch"
+    ],
+    "ref": "Exodus 12:29",
+    "book": "Exodus",
+    "cat": "events",
+    "diff": 2
+  },
+  {
+    "id": "exo-082",
+    "q": "What was the tenth and last plague on Egypt?",
+    "a": "Death of the firstborn",
+    "d": [
+      "Thick darkness",
+      "Swarms of locusts",
+      "Thunder and hail"
+    ],
+    "ref": "Exodus 12:29-30",
+    "book": "Exodus",
+    "cat": "events",
+    "diff": 1
+  },
+  {
+    "id": "exo-083",
+    "q": "By which nearer road did God not lead the people, in case they saw war and turned back?",
+    "a": "Way of the Philistines",
+    "d": [
+      "Way of Mount Seir",
+      "Way of the Amorites",
+      "Way of the Negeb"
+    ],
+    "ref": "Exodus 13:17",
+    "book": "Exodus",
+    "cat": "places",
+    "diff": 3
+  },
+  {
+    "id": "exo-084",
+    "q": "In what did the LORD go in front of Israel by day to lead them along the way?",
+    "a": "A pillar of cloud",
+    "d": [
+      "A pillar of fire",
+      "A bright star",
+      "A great eagle"
+    ],
+    "ref": "Exodus 13:21",
+    "book": "Exodus",
+    "cat": "objects",
+    "diff": 1,
+    "note": "By night it was a pillar of fire."
+  },
+  {
+    "id": "exo-085",
+    "q": "Through what sea did the Israelites pass on dry ground when they left Egypt?",
+    "a": "Red Sea",
+    "d": [
+      "Dead Sea",
+      "Great Sea",
+      "Sea of Chinnereth"
+    ],
+    "ref": "Exodus 15:4",
+    "book": "Exodus",
+    "cat": "places",
+    "diff": 1
+  },
+  {
+    "id": "exo-086",
+    "q": "Which chapter of Exodus contains the song Moses and the Israelites sang after the crossing of the sea?",
+    "a": "Exodus 15",
+    "d": [
+      "Exodus 12",
+      "Exodus 14",
+      "Exodus 17"
+    ],
+    "ref": "Exodus 15:1",
+    "book": "Exodus",
+    "cat": "structure",
+    "diff": 3
+  },
+  {
+    "id": "exo-087",
+    "q": "Who was the prophet, Aaron's sister, who led the women with tambourines and dancing?",
+    "a": "Miriam",
+    "d": [
+      "Deborah",
+      "Huldah",
+      "Zipporah"
+    ],
+    "ref": "Exodus 15:20",
+    "book": "Exodus",
+    "cat": "people",
+    "diff": 1
+  },
+  {
+    "id": "exo-088",
+    "q": "According to Exodus 15, into what wilderness did Israel go from the sea, traveling three days without finding water?",
+    "a": "Shur",
+    "d": [
+      "Zin",
+      "Paran",
+      "Kadesh"
+    ],
+    "ref": "Exodus 15:22",
+    "book": "Exodus",
+    "cat": "places",
+    "diff": 4
+  },
+  {
+    "id": "exo-089",
+    "q": "What did the LORD show Moses to throw into the bitter water to make it sweet?",
+    "a": "A piece of wood",
+    "d": [
+      "A handful of salt",
+      "A bunch of hyssop",
+      "A stone from the brook"
+    ],
+    "ref": "Exodus 15:25",
+    "book": "Exodus",
+    "cat": "objects",
+    "diff": 3
+  },
+  {
+    "id": "exo-090",
+    "q": "How many palm trees were at Elim, where there were twelve springs of water?",
+    "a": "Seventy",
+    "d": [
+      "Twelve",
+      "Forty",
+      "Fifty"
+    ],
+    "ref": "Exodus 15:27",
+    "book": "Exodus",
+    "cat": "numbers",
+    "diff": 3
+  },
+  {
+    "id": "exo-091",
+    "q": "What birds came up and covered the camp in the evening?",
+    "a": "Quails",
+    "d": [
+      "Doves",
+      "Ravens",
+      "Sparrows"
+    ],
+    "ref": "Exodus 16:13",
+    "book": "Exodus",
+    "cat": "objects",
+    "diff": 2
+  },
+  {
+    "id": "exo-092",
+    "q": "To what seed is manna compared in Exodus 16?",
+    "a": "Coriander",
+    "d": [
+      "Mustard",
+      "Cumin",
+      "Barley"
+    ],
+    "ref": "Exodus 16:31",
+    "book": "Exodus",
+    "cat": "objects",
+    "diff": 3
+  },
+  {
+    "id": "exo-093",
+    "q": "For how many years did the Israelites eat manna?",
+    "a": "Forty",
+    "d": [
+      "Thirty",
+      "Thirty-eight",
+      "Seventy"
+    ],
+    "ref": "Exodus 16:35",
+    "book": "Exodus",
+    "cat": "numbers",
+    "diff": 2
+  },
+  {
+    "id": "exo-094",
+    "q": "What two names did Moses give the place where he struck the rock and water came out for the people?",
+    "a": "Massah and Meribah",
+    "d": [
+      "Marah and Elim",
+      "Taberah and Hormah",
+      "Kadesh and Zin"
+    ],
+    "ref": "Exodus 17:7",
+    "book": "Exodus",
+    "cat": "places",
+    "diff": 3
+  },
+  {
+    "id": "exo-095",
+    "q": "Whom did Moses tell to choose men and go out to fight Amalek?",
+    "a": "Joshua",
+    "d": [
+      "Caleb",
+      "Hur",
+      "Nadab"
+    ],
+    "ref": "Exodus 17:9",
+    "book": "Exodus",
+    "cat": "people",
+    "diff": 2
+  },
+  {
+    "id": "exo-096",
+    "q": "What name did Moses give the altar he built after the defeat of Amalek?",
+    "a": "The LORD is my banner",
+    "d": [
+      "The LORD is my rock",
+      "The LORD is peace",
+      "The LORD is there"
+    ],
+    "ref": "Exodus 17:15",
+    "book": "Exodus",
+    "cat": "sayings",
+    "diff": 3
+  },
+  {
+    "id": "exo-097",
+    "q": "Who advised Moses to appoint capable men as judges over thousands, hundreds, fifties and tens?",
+    "a": "Jethro",
+    "d": [
+      "Aaron",
+      "Hobab",
+      "Caleb"
+    ],
+    "ref": "Exodus 18:17-21",
+    "book": "Exodus",
+    "cat": "people",
+    "diff": 2
+  },
+  {
+    "id": "exo-098",
+    "q": "In which month after leaving Egypt did the Israelites come to the wilderness where they camped in front of the mountain?",
+    "a": "Third",
+    "d": [
+      "First",
+      "Second",
+      "Seventh"
+    ],
+    "ref": "Exodus 19:1",
+    "book": "Exodus",
+    "cat": "numbers",
+    "diff": 4
+  },
+  {
+    "id": "exo-099",
+    "q": "On what did God say he had borne Israel and brought them to himself?",
+    "a": "Eagles' wings",
+    "d": [
+      "Wings of the wind",
+      "A cloud of glory",
+      "His mighty arm"
+    ],
+    "ref": "Exodus 19:4",
+    "book": "Exodus",
+    "cat": "sayings",
+    "diff": 2
+  },
+  {
+    "id": "exo-100",
+    "q": "According to Exodus 19, on what mountain did the LORD descend in fire before giving the commandments?",
+    "a": "Sinai",
+    "d": [
+      "Carmel",
+      "Nebo",
+      "Hor"
+    ],
+    "ref": "Exodus 19:18-20",
+    "book": "Exodus",
+    "cat": "places",
+    "diff": 1
+  },
+  {
+    "id": "exo-101",
+    "q": "What is the last of the Ten Commandments in Exodus 20?",
+    "a": "You shall not covet",
+    "d": [
+      "You shall not steal",
+      "You shall not murder",
+      "You shall not commit adultery"
+    ],
+    "ref": "Exodus 20:17",
+    "book": "Exodus",
+    "cat": "law-worship",
+    "diff": 2
+  },
+  {
+    "id": "exo-102",
+    "q": "For how many years was a Hebrew slave to serve before going free in the seventh?",
+    "a": "Six",
+    "d": [
+      "Three",
+      "Four",
+      "Five"
+    ],
+    "ref": "Exodus 21:2",
+    "book": "Exodus",
+    "cat": "law-worship",
+    "diff": 2
+  },
+  {
+    "id": "exo-103",
+    "q": "By what time must a neighbor's cloak taken in pawn be given back?",
+    "a": "Before sunset",
+    "d": [
+      "Within seven days",
+      "By the next sabbath",
+      "On the third day"
+    ],
+    "ref": "Exodus 22:26",
+    "book": "Exodus",
+    "cat": "law-worship",
+    "diff": 3
+  },
+  {
+    "id": "exo-104",
+    "q": "What is the third annual festival named in Exodus 23, kept at the end of the year?",
+    "a": "Ingathering",
+    "d": [
+      "Trumpets",
+      "Atonement",
+      "Dedication"
+    ],
+    "ref": "Exodus 23:16",
+    "book": "Exodus",
+    "cat": "law-worship",
+    "diff": 4,
+    "note": "The first two are unleavened bread and harvest."
+  },
+  {
+    "id": "exo-105",
+    "q": "For how many days did the cloud cover the mountain before the LORD called to Moses out of it?",
+    "a": "Six",
+    "d": [
+      "Three",
+      "Seven",
+      "Forty"
+    ],
+    "ref": "Exodus 24:16",
+    "book": "Exodus",
+    "cat": "numbers",
+    "diff": 4
+  },
+  {
+    "id": "exo-106",
+    "q": "How many branches went out from the sides of the golden lampstand?",
+    "a": "Six",
+    "d": [
+      "Three",
+      "Four",
+      "Seven"
+    ],
+    "ref": "Exodus 25:32",
+    "book": "Exodus",
+    "cat": "numbers",
+    "diff": 3,
+    "note": "Three branches came out of each side."
+  },
+  {
+    "id": "exo-107",
+    "q": "How long was each upright frame of the tabernacle?",
+    "a": "Ten cubits",
+    "d": [
+      "Five cubits",
+      "Eight cubits",
+      "Fifteen cubits"
+    ],
+    "ref": "Exodus 26:16",
+    "book": "Exodus",
+    "cat": "numbers",
+    "diff": 4
+  },
+  {
+    "id": "exo-108",
+    "q": "How wide was the court of the tabernacle on its west side?",
+    "a": "50 cubits",
+    "d": [
+      "30 cubits",
+      "75 cubits",
+      "100 cubits"
+    ],
+    "ref": "Exodus 27:12",
+    "book": "Exodus",
+    "cat": "numbers",
+    "diff": 4
+  },
+  {
+    "id": "exo-109",
+    "q": "What kind of stones, engraved with the names of the sons of Israel, were set on the shoulder-pieces of the ephod?",
+    "a": "Onyx",
+    "d": [
+      "Jasper",
+      "Emerald",
+      "Carnelian"
+    ],
+    "ref": "Exodus 28:9-12",
+    "book": "Exodus",
+    "cat": "objects",
+    "diff": 4
+  },
+  {
+    "id": "exo-110",
+    "q": "At the ordination of Aaron and his sons, the ram's blood was put on the right earlobe, the right thumb and where else?",
+    "a": "The right big toe",
+    "d": [
+      "The right knee",
+      "The right shoulder",
+      "The forehead"
+    ],
+    "ref": "Exodus 29:20",
+    "book": "Exodus",
+    "cat": "law-worship",
+    "diff": 4
+  },
+  {
+    "id": "exo-111",
+    "q": "How often was Aaron to make atonement on the horns of the altar of incense?",
+    "a": "Once a year",
+    "d": [
+      "Every sabbath",
+      "Every new moon",
+      "Three times a year"
+    ],
+    "ref": "Exodus 30:10",
+    "book": "Exodus",
+    "cat": "law-worship",
+    "diff": 3
+  },
+  {
+    "id": "exo-112",
+    "q": "Who was the father of Bezalel?",
+    "a": "Uri",
+    "d": [
+      "Hur",
+      "Nun",
+      "Ahisamach"
+    ],
+    "ref": "Exodus 31:2",
+    "book": "Exodus",
+    "cat": "people",
+    "diff": 4,
+    "note": "Hur was his grandfather."
+  },
+  {
+    "id": "exo-113",
+    "q": "Which craftsman of the tribe of Dan was appointed to work with Bezalel?",
+    "a": "Oholiab",
+    "d": [
+      "Ahisamach",
+      "Eliab",
+      "Elzaphan"
+    ],
+    "ref": "Exodus 31:6",
+    "book": "Exodus",
+    "cat": "people",
+    "diff": 3
+  },
+  {
+    "id": "exo-114",
+    "q": "On what material were the Ten Commandments written?",
+    "a": "Stone",
+    "d": [
+      "Clay",
+      "Bronze",
+      "Wood"
+    ],
+    "ref": "Exodus 31:18",
+    "book": "Exodus",
+    "cat": "objects",
+    "diff": 1
+  },
+  {
+    "id": "exo-115",
+    "q": "What did Moses throw down and break at the foot of the mountain when he saw the calf and the dancing?",
+    "a": "The tablets",
+    "d": [
+      "His staff",
+      "The altar",
+      "The lampstand"
+    ],
+    "ref": "Exodus 32:19",
+    "book": "Exodus",
+    "cat": "events",
+    "diff": 2
+  },
+  {
+    "id": "exo-116",
+    "q": "Where did Moses pitch the tent that he called the tent of meeting?",
+    "a": "Outside the camp",
+    "d": [
+      "In the middle of the camp",
+      "At the foot of the mountain",
+      "Beside his own tent"
+    ],
+    "ref": "Exodus 33:7",
+    "book": "Exodus",
+    "cat": "places",
+    "diff": 3
+  },
+  {
+    "id": "exo-117",
+    "q": "How did the LORD used to speak to Moses, \"as one speaks to a friend\"?",
+    "a": "Face to face",
+    "d": [
+      "In visions by night",
+      "Through an angel",
+      "In dark sayings"
+    ],
+    "ref": "Exodus 33:11",
+    "book": "Exodus",
+    "cat": "sayings",
+    "diff": 2
+  },
+  {
+    "id": "exo-118",
+    "q": "What did the LORD say Moses would see once his glory had passed by, since his face must not be seen?",
+    "a": "His back",
+    "d": [
+      "His hand",
+      "His feet",
+      "His robe"
+    ],
+    "ref": "Exodus 33:23",
+    "book": "Exodus",
+    "cat": "events",
+    "diff": 3
+  },
+  {
+    "id": "exo-119",
+    "q": "Which chapter of Exodus contains the proclamation \"The LORD, the LORD, a God merciful and gracious\"?",
+    "a": "Exodus 34",
+    "d": [
+      "Exodus 3",
+      "Exodus 20",
+      "Exodus 24"
+    ],
+    "ref": "Exodus 34:6",
+    "book": "Exodus",
+    "cat": "structure",
+    "diff": 3
+  },
+  {
+    "id": "exo-120",
+    "q": "What did Moses put over his face after he finished speaking with the Israelites, because his skin shone?",
+    "a": "A veil",
+    "d": [
+      "A turban",
+      "A sash",
+      "His cloak"
+    ],
+    "ref": "Exodus 34:33",
+    "book": "Exodus",
+    "cat": "objects",
+    "diff": 2
+  },
+  {
+    "id": "exo-121",
+    "q": "How many men twenty years old and upward were counted in the census recorded in Exodus 38?",
+    "a": "603,550",
+    "d": [
+      "601,730",
+      "603,000",
+      "625,850"
+    ],
+    "ref": "Exodus 38:26",
+    "book": "Exodus",
+    "cat": "numbers",
+    "diff": 4
+  }
+]

@@ -1,0 +1,2247 @@
+[
+ {
+  "id": "mat-043",
+  "q": "With which ancestor does Matthew's genealogy of Jesus begin?",
+  "a": "Abraham",
+  "d": [
+   "Adam",
+   "David",
+   "Noah"
+  ],
+  "ref": "Matthew 1:2",
+  "book": "Matthew",
+  "cat": "people",
+  "diff": 2
+ },
+ {
+  "id": "mat-044",
+  "q": "In Matthew's genealogy, who is named as the mother of Perez and Zerah?",
+  "a": "Tamar",
+  "d": [
+   "Leah",
+   "Bilhah",
+   "Dinah"
+  ],
+  "ref": "Matthew 1:3",
+  "book": "Matthew",
+  "cat": "people",
+  "diff": 3
+ },
+ {
+  "id": "mat-045",
+  "q": "In Matthew's genealogy, who is named as the father of Salathiel after the deportation to Babylon?",
+  "a": "Jechoniah",
+  "d": [
+   "Zedekiah",
+   "Zerubbabel",
+   "Hezekiah"
+  ],
+  "ref": "Matthew 1:12",
+  "book": "Matthew",
+  "cat": "people",
+  "diff": 4
+ },
+ {
+  "id": "mat-046",
+  "q": "In Matthew's genealogy, who is named as the father of Joseph the husband of Mary?",
+  "a": "Jacob",
+  "d": [
+   "Matthan",
+   "Eleazar",
+   "Eliud"
+  ],
+  "ref": "Matthew 1:16",
+  "book": "Matthew",
+  "cat": "people",
+  "diff": 4
+ },
+ {
+  "id": "mat-047",
+  "q": "In Matthew, which gift do the wise men offer along with gold and frankincense?",
+  "a": "Myrrh",
+  "d": [
+   "Aloes",
+   "Nard",
+   "Cassia"
+  ],
+  "ref": "Matthew 2:11",
+  "book": "Matthew",
+  "cat": "objects",
+  "diff": 1
+ },
+ {
+  "id": "mat-048",
+  "q": "In Matthew 2, up to what age are the children in and around Bethlehem whom Herod has killed?",
+  "a": "Two years",
+  "d": [
+   "One year",
+   "Three years",
+   "Five years"
+  ],
+  "ref": "Matthew 2:16",
+  "book": "Matthew",
+  "cat": "numbers",
+  "diff": 3,
+  "note": "The age was reckoned from the time Herod had learned from the wise men."
+ },
+ {
+  "id": "mat-049",
+  "q": "According to Matthew 3, of what was John the Baptist's clothing made?",
+  "a": "Camel's hair",
+  "d": [
+   "Goat's hair",
+   "Sheepskin",
+   "Sackcloth"
+  ],
+  "ref": "Matthew 3:4",
+  "book": "Matthew",
+  "cat": "objects",
+  "diff": 2
+ },
+ {
+  "id": "mat-050",
+  "q": "In Matthew 3, what does John the Baptist call the religious leaders who come to him for baptism?",
+  "a": "Brood of vipers",
+  "d": [
+   "Blind guides",
+   "Whitewashed tombs",
+   "Hired hands"
+  ],
+  "ref": "Matthew 3:7",
+  "book": "Matthew",
+  "cat": "sayings",
+  "diff": 2
+ },
+ {
+  "id": "mat-051",
+  "q": "In Matthew, how long does Jesus fast in the wilderness before the tempter comes?",
+  "a": "Forty days and forty nights",
+  "d": [
+   "Seven days and seven nights",
+   "Three days and three nights",
+   "Twelve days and twelve nights"
+  ],
+  "ref": "Matthew 4:2",
+  "book": "Matthew",
+  "cat": "numbers",
+  "diff": 1
+ },
+ {
+  "id": "mat-052",
+  "q": "In Matthew 4, Isaiah's words about Galilee of the Gentiles name the land of Zebulun and the land of which other tribe?",
+  "a": "Naphtali",
+  "d": [
+   "Asher",
+   "Issachar",
+   "Dan"
+  ],
+  "ref": "Matthew 4:15",
+  "book": "Matthew",
+  "cat": "places",
+  "diff": 3
+ },
+ {
+  "id": "mat-053",
+  "q": "In Matthew 4, through which whole region does the fame of Jesus spread, so that all the sick are brought to him?",
+  "a": "Syria",
+  "d": [
+   "Phoenicia",
+   "Idumea",
+   "Perea"
+  ],
+  "ref": "Matthew 4:24",
+  "book": "Matthew",
+  "cat": "places",
+  "diff": 4
+ },
+ {
+  "id": "mat-054",
+  "q": "In Matthew 5, what does Jesus call his disciples along with 'the light of the world'?",
+  "a": "The salt of the earth",
+  "d": [
+   "The seed of the kingdom",
+   "The leaven of the world",
+   "The stewards of the earth"
+  ],
+  "ref": "Matthew 5:13",
+  "book": "Matthew",
+  "cat": "sayings",
+  "diff": 1
+ },
+ {
+  "id": "mat-055",
+  "q": "In Matthew 5, which commandment does Jesus take up first with the words 'You have heard that it was said'?",
+  "a": "You shall not murder",
+  "d": [
+   "You shall not commit adultery",
+   "You shall not swear falsely",
+   "You shall not steal"
+  ],
+  "ref": "Matthew 5:21",
+  "book": "Matthew",
+  "cat": "law-worship",
+  "diff": 3
+ },
+ {
+  "id": "mat-056",
+  "q": "Which chapter of Matthew contains the Lord's Prayer?",
+  "a": "Matthew 6",
+  "d": [
+   "Matthew 5",
+   "Matthew 7",
+   "Matthew 11"
+  ],
+  "ref": "Matthew 6:9-13",
+  "book": "Matthew",
+  "cat": "structure",
+  "diff": 2
+ },
+ {
+  "id": "mat-057",
+  "q": "In Matthew's form of the Lord's Prayer, which petition comes right after 'Your kingdom come'?",
+  "a": "Your will be done",
+  "d": [
+   "Hallowed be your name",
+   "Give us our daily bread",
+   "Forgive us our debts"
+  ],
+  "ref": "Matthew 6:10",
+  "book": "Matthew",
+  "cat": "sayings",
+  "diff": 2
+ },
+ {
+  "id": "mat-058",
+  "q": "In Matthew 8, which relative of Peter does Jesus heal of a fever?",
+  "a": "His mother-in-law",
+  "d": [
+   "His mother",
+   "His daughter",
+   "His brother"
+  ],
+  "ref": "Matthew 8:14-15",
+  "book": "Matthew",
+  "cat": "people",
+  "diff": 2
+ },
+ {
+  "id": "mat-059",
+  "q": "Which Old Testament saying does Jesus quote in both Matthew 9 and Matthew 12?",
+  "a": "I desire mercy, not sacrifice",
+  "d": [
+   "To obey is better than sacrifice",
+   "The righteous live by their faith",
+   "Love your neighbor as yourself"
+  ],
+  "ref": "Matthew 9:13",
+  "book": "Matthew",
+  "cat": "sayings",
+  "diff": 4,
+  "note": "It is quoted again at Matthew 12:7 in the dispute about plucking grain on the sabbath."
+ },
+ {
+  "id": "mat-060",
+  "q": "In Matthew 9, for how many years had the woman who touched the fringe of Jesus' cloak suffered from hemorrhages?",
+  "a": "Twelve",
+  "d": [
+   "Seven",
+   "Eighteen",
+   "Thirty-eight"
+  ],
+  "ref": "Matthew 9:20",
+  "book": "Matthew",
+  "cat": "numbers",
+  "diff": 2
+ },
+ {
+  "id": "mat-061",
+  "q": "In Matthew 12, the sign of which prophet is the only sign Jesus says will be given to an evil generation?",
+  "a": "Jonah",
+  "d": [
+   "Elijah",
+   "Daniel",
+   "Isaiah"
+  ],
+  "ref": "Matthew 12:39",
+  "book": "Matthew",
+  "cat": "people",
+  "diff": 2
+ },
+ {
+  "id": "mat-062",
+  "q": "In Matthew 13, in how many measures of flour does the woman mix the yeast?",
+  "a": "Three",
+  "d": [
+   "Two",
+   "Five",
+   "Seven"
+  ],
+  "ref": "Matthew 13:33",
+  "book": "Matthew",
+  "cat": "numbers",
+  "diff": 3
+ },
+ {
+  "id": "mat-063",
+  "q": "In Matthew 14, on what occasion does the daughter of Herodias dance before Herod and his guests?",
+  "a": "His birthday",
+  "d": [
+   "His wedding",
+   "The Passover",
+   "A victory feast"
+  ],
+  "ref": "Matthew 14:6",
+  "book": "Matthew",
+  "cat": "events",
+  "diff": 3
+ },
+ {
+  "id": "mat-064",
+  "q": "In Matthew 14, where do Jesus and the disciples come to land after he walks on the sea?",
+  "a": "Gennesaret",
+  "d": [
+   "Tiberias",
+   "Chorazin",
+   "Decapolis"
+  ],
+  "ref": "Matthew 14:34",
+  "book": "Matthew",
+  "cat": "places",
+  "diff": 4
+ },
+ {
+  "id": "mat-065",
+  "q": "In Matthew 16, Jesus warns the disciples against the yeast of the Pharisees and of what other group?",
+  "a": "The Sadducees",
+  "d": [
+   "The Herodians",
+   "The scribes",
+   "The Zealots"
+  ],
+  "ref": "Matthew 16:6",
+  "book": "Matthew",
+  "cat": "people",
+  "diff": 3
+ },
+ {
+  "id": "mat-066",
+  "q": "In Matthew 16, which prophet is named along with Elijah and John the Baptist as someone people say Jesus is?",
+  "a": "Jeremiah",
+  "d": [
+   "Isaiah",
+   "Elisha",
+   "Samuel"
+  ],
+  "ref": "Matthew 16:14",
+  "book": "Matthew",
+  "cat": "people",
+  "diff": 4
+ },
+ {
+  "id": "mat-067",
+  "q": "In Matthew's account of the transfiguration, which two figures appear talking with Jesus?",
+  "a": "Moses and Elijah",
+  "d": [
+   "Abraham and Moses",
+   "Elijah and Elisha",
+   "Moses and Aaron"
+  ],
+  "ref": "Matthew 17:3",
+  "book": "Matthew",
+  "cat": "people",
+  "diff": 1
+ },
+ {
+  "id": "mat-068",
+  "q": "In Matthew 17, in which town do the collectors of the temple tax come to Peter?",
+  "a": "Capernaum",
+  "d": [
+   "Bethsaida",
+   "Jerusalem",
+   "Jericho"
+  ],
+  "ref": "Matthew 17:24",
+  "book": "Matthew",
+  "cat": "places",
+  "diff": 4
+ },
+ {
+  "id": "mat-069",
+  "q": "In Matthew's parable of the unforgiving servant, how much does the fellow slave owe the one who was forgiven?",
+  "a": "A hundred denarii",
+  "d": [
+   "Fifty denarii",
+   "Five hundred denarii",
+   "Ten talents"
+  ],
+  "ref": "Matthew 18:28",
+  "book": "Matthew",
+  "cat": "numbers",
+  "diff": 3
+ },
+ {
+  "id": "mat-070",
+  "q": "Which Gospel alone has the parable of the laborers hired for the vineyard at different hours of the day?",
+  "a": "Matthew",
+  "d": [
+   "Mark",
+   "Luke",
+   "John"
+  ],
+  "ref": "Matthew 20:1-16",
+  "book": "Matthew",
+  "cat": "structure",
+  "diff": 3
+ },
+ {
+  "id": "mat-071",
+  "q": "In Matthew 21, where does Jesus go to spend the night after driving the sellers out of the temple?",
+  "a": "Bethany",
+  "d": [
+   "Bethphage",
+   "Jericho",
+   "Emmaus"
+  ],
+  "ref": "Matthew 21:17",
+  "book": "Matthew",
+  "cat": "places",
+  "diff": 4
+ },
+ {
+  "id": "mat-072",
+  "q": "In Matthew 22, what is the guest at the wedding banquet lacking who is bound and thrown into the outer darkness?",
+  "a": "A wedding robe",
+  "d": [
+   "An invitation",
+   "A gift",
+   "A lamp"
+  ],
+  "ref": "Matthew 22:11-13",
+  "book": "Matthew",
+  "cat": "objects",
+  "diff": 3
+ },
+ {
+  "id": "mat-073",
+  "q": "In Matthew 22, in the question put to Jesus about the resurrection, how many brothers marry the same woman?",
+  "a": "Seven",
+  "d": [
+   "Three",
+   "Five",
+   "Twelve"
+  ],
+  "ref": "Matthew 22:25",
+  "book": "Matthew",
+  "cat": "numbers",
+  "diff": 2
+ },
+ {
+  "id": "mat-074",
+  "q": "In Matthew 23, on whose seat does Jesus say the scribes and the Pharisees sit?",
+  "a": "Moses",
+  "d": [
+   "Aaron",
+   "David",
+   "Ezra"
+  ],
+  "ref": "Matthew 23:2",
+  "book": "Matthew",
+  "cat": "sayings",
+  "diff": 3
+ },
+ {
+  "id": "mat-075",
+  "q": "In Matthew 23, to what bird gathering her brood does Jesus compare himself in his lament over Jerusalem?",
+  "a": "A hen",
+  "d": [
+   "An eagle",
+   "A dove",
+   "A sparrow"
+  ],
+  "ref": "Matthew 23:37",
+  "book": "Matthew",
+  "cat": "objects",
+  "diff": 2
+ },
+ {
+  "id": "mat-076",
+  "q": "In Matthew 24, which prophet is named as having spoken of the desolating sacrilege?",
+  "a": "Daniel",
+  "d": [
+   "Ezekiel",
+   "Jeremiah",
+   "Zechariah"
+  ],
+  "ref": "Matthew 24:15",
+  "book": "Matthew",
+  "cat": "people",
+  "diff": 3
+ },
+ {
+  "id": "mat-077",
+  "q": "In Matthew, how many pieces of silver do the chief priests pay Judas to betray Jesus?",
+  "a": "Thirty",
+  "d": [
+   "Twenty",
+   "Forty",
+   "Fifty"
+  ],
+  "ref": "Matthew 26:15",
+  "book": "Matthew",
+  "cat": "numbers",
+  "diff": 1
+ },
+ {
+  "id": "mat-078",
+  "q": "In Matthew 26, more than how many legions of angels does Jesus say his Father would send him at once?",
+  "a": "Twelve",
+  "d": [
+   "Seven",
+   "Ten",
+   "Forty"
+  ],
+  "ref": "Matthew 26:53",
+  "book": "Matthew",
+  "cat": "numbers",
+  "diff": 3
+ },
+ {
+  "id": "mat-079",
+  "q": "In Matthew 26, what do the bystanders say betrays Peter as one of those who were with Jesus?",
+  "a": "His accent",
+  "d": [
+   "His clothing",
+   "His face",
+   "His sword"
+  ],
+  "ref": "Matthew 26:73",
+  "book": "Matthew",
+  "cat": "events",
+  "diff": 3
+ },
+ {
+  "id": "mat-080",
+  "q": "In Matthew, which prisoner does the crowd ask Pilate to release instead of Jesus?",
+  "a": "Barabbas",
+  "d": [
+   "Bartimaeus",
+   "Barnabas",
+   "Bartholomew"
+  ],
+  "ref": "Matthew 27:20-21",
+  "book": "Matthew",
+  "cat": "people",
+  "diff": 1
+ },
+ {
+  "id": "mat-081",
+  "q": "In Matthew, what color is the robe the soldiers put on Jesus when they mock him?",
+  "a": "Scarlet",
+  "d": [
+   "White",
+   "Blue",
+   "Black"
+  ],
+  "ref": "Matthew 27:28",
+  "book": "Matthew",
+  "cat": "objects",
+  "diff": 4
+ },
+ {
+  "id": "mat-082",
+  "q": "According to Matthew, what does the name Golgotha mean?",
+  "a": "Place of a Skull",
+  "d": [
+   "Place of Stones",
+   "Place of Thorns",
+   "Place of the Tomb"
+  ],
+  "ref": "Matthew 27:33",
+  "book": "Matthew",
+  "cat": "places",
+  "diff": 2
+ },
+ {
+  "id": "mat-083",
+  "q": "In Matthew, with what is the wine mixed that is offered to Jesus at Golgotha before he is crucified?",
+  "a": "Gall",
+  "d": [
+   "Hyssop",
+   "Aloes",
+   "Honey"
+  ],
+  "ref": "Matthew 27:34",
+  "book": "Matthew",
+  "cat": "objects",
+  "diff": 4
+ },
+ {
+  "id": "mat-084",
+  "q": "In Matthew, from which town does the Joseph come who asks Pilate for the body of Jesus?",
+  "a": "Arimathea",
+  "d": [
+   "Cyrene",
+   "Magdala",
+   "Emmaus"
+  ],
+  "ref": "Matthew 27:57",
+  "book": "Matthew",
+  "cat": "places",
+  "diff": 2
+ },
+ {
+  "id": "mrk-033",
+  "q": "In Mark 1, what does John say he is not worthy to stoop down and untie?",
+  "a": "The thong of his sandals",
+  "d": [
+   "The belt of his robe",
+   "The cords of his cloak",
+   "The strap of his bag"
+  ],
+  "ref": "Mark 1:7",
+  "book": "Mark",
+  "cat": "sayings",
+  "diff": 2
+ },
+ {
+  "id": "mrk-034",
+  "q": "In Mark 1, in which river is Jesus baptized by John?",
+  "a": "The Jordan",
+  "d": [
+   "The Kidron",
+   "The Jabbok",
+   "The Euphrates"
+  ],
+  "ref": "Mark 1:9",
+  "book": "Mark",
+  "cat": "places",
+  "diff": 1
+ },
+ {
+  "id": "mrk-035",
+  "q": "In Mark's brief account of the temptation, with what creatures is Jesus said to be in the wilderness?",
+  "a": "The wild beasts",
+  "d": [
+   "The locusts",
+   "The serpents",
+   "The ravens"
+  ],
+  "ref": "Mark 1:13",
+  "book": "Mark",
+  "cat": "objects",
+  "diff": 3
+ },
+ {
+  "id": "mrk-036",
+  "q": "In Mark 1, with whom do James and John leave their father Zebedee in the boat?",
+  "a": "The hired men",
+  "d": [
+   "Their mother",
+   "Their partners",
+   "Their cousins"
+  ],
+  "ref": "Mark 1:20",
+  "book": "Mark",
+  "cat": "people",
+  "diff": 4
+ },
+ {
+  "id": "mrk-037",
+  "q": "In Mark 2, what does Jesus first say to the paralyzed man lowered through the roof?",
+  "a": "Son, your sins are forgiven",
+  "d": [
+   "Stand up and walk",
+   "Your faith has saved you",
+   "Do you want to be well?"
+  ],
+  "ref": "Mark 2:5",
+  "book": "Mark",
+  "cat": "sayings",
+  "diff": 2
+ },
+ {
+  "id": "mrk-038",
+  "q": "In Mark 3, with which group do the Pharisees conspire to destroy Jesus after he heals on the sabbath?",
+  "a": "The Herodians",
+  "d": [
+   "The Sadducees",
+   "The scribes",
+   "The Zealots"
+  ],
+  "ref": "Mark 3:6",
+  "book": "Mark",
+  "cat": "people",
+  "diff": 3
+ },
+ {
+  "id": "mrk-039",
+  "q": "In Mark 4, what is the greatest yield named for the seed that falls on good soil?",
+  "a": "A hundredfold",
+  "d": [
+   "Sixtyfold",
+   "Thirtyfold",
+   "Tenfold"
+  ],
+  "ref": "Mark 4:8",
+  "book": "Mark",
+  "cat": "numbers",
+  "diff": 2
+ },
+ {
+  "id": "mrk-040",
+  "q": "In Mark 4, which seed does Jesus call the smallest of all the seeds on earth?",
+  "a": "Mustard seed",
+  "d": [
+   "Cummin seed",
+   "Barley seed",
+   "Dill seed"
+  ],
+  "ref": "Mark 4:31",
+  "book": "Mark",
+  "cat": "objects",
+  "diff": 1
+ },
+ {
+  "id": "mrk-041",
+  "q": "In Mark 4, what words does Jesus speak to the sea to calm the storm?",
+  "a": "Peace! Be still!",
+  "d": [
+   "Be opened!",
+   "Take heart, it is I",
+   "Be silent, come out!"
+  ],
+  "ref": "Mark 4:39",
+  "book": "Mark",
+  "cat": "sayings",
+  "diff": 2
+ },
+ {
+  "id": "mrk-042",
+  "q": "In Mark 5, on whom had the woman with hemorrhages spent all that she had?",
+  "a": "Physicians",
+  "d": [
+   "Priests",
+   "Diviners",
+   "Moneylenders"
+  ],
+  "ref": "Mark 5:26",
+  "book": "Mark",
+  "cat": "people",
+  "diff": 3
+ },
+ {
+  "id": "mrk-043",
+  "q": "In Mark 6, which brother of Jesus is named first by the people of his hometown?",
+  "a": "James",
+  "d": [
+   "Joses",
+   "Judas",
+   "Simon"
+  ],
+  "ref": "Mark 6:3",
+  "book": "Mark",
+  "cat": "people",
+  "diff": 3
+ },
+ {
+  "id": "mrk-044",
+  "q": "In Mark 6, the crowd sits down on the green grass in groups of hundreds and of what other number?",
+  "a": "Fifties",
+  "d": [
+   "Tens",
+   "Twenties",
+   "Thousands"
+  ],
+  "ref": "Mark 6:40",
+  "book": "Mark",
+  "cat": "numbers",
+  "diff": 4
+ },
+ {
+  "id": "mrk-045",
+  "q": "In Mark 6, toward which town does Jesus make the disciples go ahead by boat after the five thousand are fed?",
+  "a": "Bethsaida",
+  "d": [
+   "Magdala",
+   "Tiberias",
+   "Chorazin"
+  ],
+  "ref": "Mark 6:45",
+  "book": "Mark",
+  "cat": "places",
+  "diff": 4
+ },
+ {
+  "id": "mrk-046",
+  "q": "In Mark 7, of what origin is the Gentile woman who begs Jesus to cast the demon out of her daughter?",
+  "a": "Syrophoenician",
+  "d": [
+   "Samaritan",
+   "Idumean",
+   "Galilean"
+  ],
+  "ref": "Mark 7:26",
+  "book": "Mark",
+  "cat": "people",
+  "diff": 3
+ },
+ {
+  "id": "mrk-047",
+  "q": "In Mark 8, to what district does Jesus go by boat after feeding the four thousand?",
+  "a": "Dalmanutha",
+  "d": [
+   "Gennesaret",
+   "Caesarea Philippi",
+   "Decapolis"
+  ],
+  "ref": "Mark 8:10",
+  "book": "Mark",
+  "cat": "places",
+  "diff": 4
+ },
+ {
+  "id": "mrk-048",
+  "q": "In Mark 8, Jesus warns the disciples against the yeast of the Pharisees and the yeast of whom?",
+  "a": "Herod",
+  "d": [
+   "Caiaphas",
+   "Pilate",
+   "Caesar"
+  ],
+  "ref": "Mark 8:15",
+  "book": "Mark",
+  "cat": "people",
+  "diff": 4
+ },
+ {
+  "id": "mrk-049",
+  "q": "In which chapter of Mark is the transfiguration narrated?",
+  "a": "Mark 9",
+  "d": [
+   "Mark 7",
+   "Mark 8",
+   "Mark 10"
+  ],
+  "ref": "Mark 9:2-8",
+  "book": "Mark",
+  "cat": "structure",
+  "diff": 3
+ },
+ {
+  "id": "mrk-050",
+  "q": "In Mark 9, who cries out, 'I believe; help my unbelief'?",
+  "a": "A boy's father",
+  "d": [
+   "A blind beggar",
+   "A synagogue leader",
+   "A rich man"
+  ],
+  "ref": "Mark 9:24",
+  "book": "Mark",
+  "cat": "sayings",
+  "diff": 2
+ },
+ {
+  "id": "mrk-051",
+  "q": "In Mark 10, what does Jesus tell the rich man to do with what he owns?",
+  "a": "Sell it, give to the poor",
+  "d": [
+   "Tithe it to the temple",
+   "Leave it to his brothers",
+   "Lend it without interest"
+  ],
+  "ref": "Mark 10:21",
+  "book": "Mark",
+  "cat": "sayings",
+  "diff": 2
+ },
+ {
+  "id": "mrk-052",
+  "q": "In Mark 10, what does the blind beggar at Jericho throw off as he springs up to come to Jesus?",
+  "a": "His cloak",
+  "d": [
+   "His sandals",
+   "His belt",
+   "His bag"
+  ],
+  "ref": "Mark 10:50",
+  "book": "Mark",
+  "cat": "objects",
+  "diff": 3
+ },
+ {
+  "id": "mrk-053",
+  "q": "In Mark 12, to which story in the book of Moses does Jesus point when he answers about the resurrection?",
+  "a": "The bush",
+  "d": [
+   "The flood",
+   "The manna",
+   "The golden calf"
+  ],
+  "ref": "Mark 12:26",
+  "book": "Mark",
+  "cat": "structure",
+  "diff": 4
+ },
+ {
+  "id": "mrk-054",
+  "q": "In Mark 12, with which words does Jesus begin his answer about the first commandment of all?",
+  "a": "Hear, O Israel",
+  "d": [
+   "I am the Lord your God",
+   "You shall love your neighbor",
+   "Remember the sabbath day"
+  ],
+  "ref": "Mark 12:29",
+  "book": "Mark",
+  "cat": "law-worship",
+  "diff": 3
+ },
+ {
+  "id": "mrk-055",
+  "q": "In Mark 13, on which hill opposite the temple is Jesus sitting when four disciples question him privately?",
+  "a": "Mount of Olives",
+  "d": [
+   "Mount Zion",
+   "Mount Moriah",
+   "Mount Tabor"
+  ],
+  "ref": "Mark 13:3",
+  "book": "Mark",
+  "cat": "places",
+  "diff": 2
+ },
+ {
+  "id": "mrk-056",
+  "q": "In Mark 14, how many days before the Passover are the chief priests and scribes looking for a way to arrest Jesus by stealth?",
+  "a": "Two",
+  "d": [
+   "Three",
+   "Six",
+   "Seven"
+  ],
+  "ref": "Mark 14:1",
+  "book": "Mark",
+  "cat": "numbers",
+  "diff": 3
+ },
+ {
+  "id": "mrk-057",
+  "q": "In Mark 14, what Aramaic word does Jesus use to address God as he prays in Gethsemane?",
+  "a": "Abba",
+  "d": [
+   "Rabbouni",
+   "Eloi",
+   "Maranatha"
+  ],
+  "ref": "Mark 14:36",
+  "book": "Mark",
+  "cat": "sayings",
+  "diff": 2
+ },
+ {
+  "id": "mrk-058",
+  "q": "In Mark 14, what does Jesus answer when the high priest asks if he is the Messiah, the Son of the Blessed One?",
+  "a": "I am",
+  "d": [
+   "You have said so",
+   "You say that I am",
+   "Why do you ask me?"
+  ],
+  "ref": "Mark 14:62",
+  "book": "Mark",
+  "cat": "sayings",
+  "diff": 3
+ },
+ {
+  "id": "mrk-059",
+  "q": "In Mark 15, what crime had the rebels in prison committed during the insurrection?",
+  "a": "Murder",
+  "d": [
+   "Robbery",
+   "Arson",
+   "Blasphemy"
+  ],
+  "ref": "Mark 15:7",
+  "book": "Mark",
+  "cat": "events",
+  "diff": 4
+ },
+ {
+  "id": "mrk-060",
+  "q": "In Mark 15, whom do some bystanders think Jesus is calling when he cries out 'Eloi, Eloi'?",
+  "a": "Elijah",
+  "d": [
+   "Moses",
+   "Abraham",
+   "Isaiah"
+  ],
+  "ref": "Mark 15:35",
+  "book": "Mark",
+  "cat": "people",
+  "diff": 2
+ },
+ {
+  "id": "mrk-061",
+  "q": "In Mark 15, what is torn in two from top to bottom when Jesus breathes his last?",
+  "a": "The curtain of the temple",
+  "d": [
+   "The robe of the high priest",
+   "The scroll of the law",
+   "The tunic without a seam"
+  ],
+  "ref": "Mark 15:38",
+  "book": "Mark",
+  "cat": "objects",
+  "diff": 1
+ },
+ {
+  "id": "mrk-062",
+  "q": "In Mark 15, whom does Pilate summon to learn whether Jesus has already died?",
+  "a": "The centurion",
+  "d": [
+   "The high priest",
+   "The chief jailer",
+   "The cohort commander"
+  ],
+  "ref": "Mark 15:44-45",
+  "book": "Mark",
+  "cat": "people",
+  "diff": 4
+ },
+ {
+  "id": "mrk-063",
+  "q": "In Mark 16, which disciple is singled out by name in the message the women are told to deliver?",
+  "a": "Peter",
+  "d": [
+   "John",
+   "James",
+   "Thomas"
+  ],
+  "ref": "Mark 16:7",
+  "book": "Mark",
+  "cat": "people",
+  "diff": 3
+ },
+ {
+  "id": "mrk-064",
+  "q": "Which of the four Gospels is the shortest?",
+  "a": "Mark",
+  "d": [
+   "Matthew",
+   "Luke",
+   "John"
+  ],
+  "ref": "Mark 16:8",
+  "book": "Mark",
+  "cat": "structure",
+  "diff": 1,
+  "note": "Mark has sixteen chapters; Matthew has twenty-eight, Luke twenty-four and John twenty-one."
+ },
+ {
+  "id": "luk-045",
+  "q": "In Luke 1, what happens to Zechariah because he did not believe the angel's words?",
+  "a": "He becomes mute",
+  "d": [
+   "He becomes blind",
+   "He becomes lame",
+   "He becomes leprous"
+  ],
+  "ref": "Luke 1:20",
+  "book": "Luke",
+  "cat": "events",
+  "diff": 2
+ },
+ {
+  "id": "luk-046",
+  "q": "In Luke 1, who speaks the song that begins 'My soul magnifies the Lord'?",
+  "a": "Mary",
+  "d": [
+   "Elizabeth",
+   "Anna",
+   "Hannah"
+  ],
+  "ref": "Luke 1:46",
+  "book": "Luke",
+  "cat": "sayings",
+  "diff": 1
+ },
+ {
+  "id": "luk-047",
+  "q": "In Luke 1, what name do the neighbors and relatives mean to give the child of Elizabeth?",
+  "a": "Zechariah",
+  "d": [
+   "Abijah",
+   "Aaron",
+   "Eli"
+  ],
+  "ref": "Luke 1:59",
+  "book": "Luke",
+  "cat": "people",
+  "diff": 3
+ },
+ {
+  "id": "luk-048",
+  "q": "In Luke 2, which emperor issues the decree that all the world should be registered?",
+  "a": "Augustus",
+  "d": [
+   "Tiberius",
+   "Claudius",
+   "Nero"
+  ],
+  "ref": "Luke 2:1",
+  "book": "Luke",
+  "cat": "people",
+  "diff": 2
+ },
+ {
+  "id": "luk-049",
+  "q": "In Luke 2, where does Mary lay her firstborn son after wrapping him in bands of cloth?",
+  "a": "In a manger",
+  "d": [
+   "In a basket",
+   "In a cradle",
+   "On a couch"
+  ],
+  "ref": "Luke 2:7",
+  "book": "Luke",
+  "cat": "objects",
+  "diff": 1
+ },
+ {
+  "id": "luk-050",
+  "q": "In Luke 2, to whom does an angel announce the birth of Jesus in the fields by night?",
+  "a": "Shepherds",
+  "d": [
+   "Wise men",
+   "Fishermen",
+   "Priests"
+  ],
+  "ref": "Luke 2:8-11",
+  "book": "Luke",
+  "cat": "people",
+  "diff": 1
+ },
+ {
+  "id": "luk-051",
+  "q": "In Luke 2, on which day is the child circumcised and given the name Jesus?",
+  "a": "The eighth day",
+  "d": [
+   "The third day",
+   "The seventh day",
+   "The fortieth day"
+  ],
+  "ref": "Luke 2:21",
+  "book": "Luke",
+  "cat": "law-worship",
+  "diff": 2
+ },
+ {
+  "id": "luk-052",
+  "q": "In Luke 2, what is the name of the righteous man in Jerusalem who takes the child Jesus in his arms and praises God?",
+  "a": "Simeon",
+  "d": [
+   "Zechariah",
+   "Nicodemus",
+   "Gamaliel"
+  ],
+  "ref": "Luke 2:25-28",
+  "book": "Luke",
+  "cat": "people",
+  "diff": 2
+ },
+ {
+  "id": "luk-053",
+  "q": "In Luke 2, who is named as the father of the prophet Anna?",
+  "a": "Phanuel",
+  "d": [
+   "Jairus",
+   "Matthat",
+   "Cosam"
+  ],
+  "ref": "Luke 2:36",
+  "book": "Luke",
+  "cat": "people",
+  "diff": 4
+ },
+ {
+  "id": "luk-054",
+  "q": "In Luke 3, who is named as ruler of Abilene when the word of God came to John?",
+  "a": "Lysanias",
+  "d": [
+   "Philip",
+   "Archelaus",
+   "Aretas"
+  ],
+  "ref": "Luke 3:1",
+  "book": "Luke",
+  "cat": "people",
+  "diff": 4
+ },
+ {
+  "id": "luk-055",
+  "q": "In Luke 3, which group does John tell to be satisfied with their wages?",
+  "a": "Soldiers",
+  "d": [
+   "Tax collectors",
+   "Shepherds",
+   "Laborers"
+  ],
+  "ref": "Luke 3:14",
+  "book": "Luke",
+  "cat": "people",
+  "diff": 3
+ },
+ {
+  "id": "luk-056",
+  "q": "In which chapter of Luke does the genealogy of Jesus appear?",
+  "a": "Luke 3",
+  "d": [
+   "Luke 1",
+   "Luke 2",
+   "Luke 4"
+  ],
+  "ref": "Luke 3:23-38",
+  "book": "Luke",
+  "cat": "structure",
+  "diff": 3
+ },
+ {
+  "id": "luk-057",
+  "q": "In Luke's genealogy, Joseph is called the son of whom?",
+  "a": "Heli",
+  "d": [
+   "Matthat",
+   "Levi",
+   "Melchi"
+  ],
+  "ref": "Luke 3:23",
+  "book": "Luke",
+  "cat": "people",
+  "diff": 4
+ },
+ {
+  "id": "luk-058",
+  "q": "In Luke's genealogy, through which son of David is the line of Jesus traced?",
+  "a": "Nathan",
+  "d": [
+   "Solomon",
+   "Absalom",
+   "Adonijah"
+  ],
+  "ref": "Luke 3:31",
+  "book": "Luke",
+  "cat": "people",
+  "diff": 4
+ },
+ {
+  "id": "luk-059",
+  "q": "In Luke 4, from which prophet's scroll does Jesus read in the synagogue at Nazareth?",
+  "a": "Isaiah",
+  "d": [
+   "Jeremiah",
+   "Ezekiel",
+   "Malachi"
+  ],
+  "ref": "Luke 4:17",
+  "book": "Luke",
+  "cat": "people",
+  "diff": 2
+ },
+ {
+  "id": "luk-060",
+  "q": "In Luke 4, to which town in Sidon does Jesus say Elijah was sent to a widow?",
+  "a": "Zarephath",
+  "d": [
+   "Shunem",
+   "Tyre",
+   "Cherith"
+  ],
+  "ref": "Luke 4:26",
+  "book": "Luke",
+  "cat": "places",
+  "diff": 3
+ },
+ {
+  "id": "luk-061",
+  "q": "In Luke's list of the twelve apostles, what is the second Simon called?",
+  "a": "The Zealot",
+  "d": [
+   "The Tanner",
+   "The Leper",
+   "The Cyrenian"
+  ],
+  "ref": "Luke 6:15",
+  "book": "Luke",
+  "cat": "people",
+  "diff": 3
+ },
+ {
+  "id": "luk-062",
+  "q": "In Luke 7, what is the name of the Pharisee in whose house a woman bathes Jesus' feet with her tears?",
+  "a": "Simon",
+  "d": [
+   "Nicodemus",
+   "Joseph",
+   "Jairus"
+  ],
+  "ref": "Luke 7:40",
+  "book": "Luke",
+  "cat": "people",
+  "diff": 3
+ },
+ {
+  "id": "luk-063",
+  "q": "In Luke 8, how many demons had gone out from Mary called Magdalene?",
+  "a": "Seven",
+  "d": [
+   "Three",
+   "Five",
+   "Twelve"
+  ],
+  "ref": "Luke 8:2",
+  "book": "Luke",
+  "cat": "numbers",
+  "diff": 2
+ },
+ {
+  "id": "luk-064",
+  "q": "In Luke 8, which woman is named along with Mary Magdalene and Joanna as providing for Jesus and the twelve?",
+  "a": "Susanna",
+  "d": [
+   "Salome",
+   "Martha",
+   "Lydia"
+  ],
+  "ref": "Luke 8:3",
+  "book": "Luke",
+  "cat": "people",
+  "diff": 4
+ },
+ {
+  "id": "luk-065",
+  "q": "In Luke, about how many days after Peter's confession does the transfiguration take place?",
+  "a": "Eight",
+  "d": [
+   "Three",
+   "Seven",
+   "Ten"
+  ],
+  "ref": "Luke 9:28",
+  "book": "Luke",
+  "cat": "numbers",
+  "diff": 4
+ },
+ {
+  "id": "luk-066",
+  "q": "In Luke 9, to what tool does Jesus say no one who puts a hand and looks back is fit for the kingdom of God?",
+  "a": "The plow",
+  "d": [
+   "The sickle",
+   "The oar",
+   "The yoke"
+  ],
+  "ref": "Luke 9:62",
+  "book": "Luke",
+  "cat": "objects",
+  "diff": 2
+ },
+ {
+  "id": "luk-067",
+  "q": "In Luke's parable of the good Samaritan, who passes by on the other side after the priest?",
+  "a": "A Levite",
+  "d": [
+   "A scribe",
+   "A Pharisee",
+   "A lawyer"
+  ],
+  "ref": "Luke 10:32",
+  "book": "Luke",
+  "cat": "people",
+  "diff": 2
+ },
+ {
+  "id": "luk-068",
+  "q": "In Luke 10, which sister sits at the Lord's feet and listens while the other is distracted by her many tasks?",
+  "a": "Mary",
+  "d": [
+   "Martha",
+   "Salome",
+   "Elizabeth"
+  ],
+  "ref": "Luke 10:39",
+  "book": "Luke",
+  "cat": "people",
+  "diff": 2
+ },
+ {
+  "id": "luk-069",
+  "q": "In Luke 12, which birds does Jesus tell the disciples to consider, that neither sow nor reap?",
+  "a": "Ravens",
+  "d": [
+   "Sparrows",
+   "Doves",
+   "Swallows"
+  ],
+  "ref": "Luke 12:24",
+  "book": "Luke",
+  "cat": "objects",
+  "diff": 3
+ },
+ {
+  "id": "luk-070",
+  "q": "In Luke 13, who is said to have mingled the blood of some Galileans with their sacrifices?",
+  "a": "Pilate",
+  "d": [
+   "Herod",
+   "Caiaphas",
+   "Archelaus"
+  ],
+  "ref": "Luke 13:1",
+  "book": "Luke",
+  "cat": "people",
+  "diff": 3
+ },
+ {
+  "id": "luk-071",
+  "q": "In Luke 13, for how many years had the woman Jesus heals in a synagogue on the sabbath been bent over?",
+  "a": "Eighteen",
+  "d": [
+   "Twelve",
+   "Thirty-eight",
+   "Seven"
+  ],
+  "ref": "Luke 13:11",
+  "book": "Luke",
+  "cat": "numbers",
+  "diff": 3
+ },
+ {
+  "id": "luk-072",
+  "q": "In Luke 14, from what condition does the man suffer whom Jesus heals on the sabbath at the house of a leader of the Pharisees?",
+  "a": "Dropsy",
+  "d": [
+   "Palsy",
+   "Leprosy",
+   "A withered hand"
+  ],
+  "ref": "Luke 14:2",
+  "book": "Luke",
+  "cat": "objects",
+  "diff": 4
+ },
+ {
+  "id": "luk-073",
+  "q": "In Luke 14, how many yoke of oxen has one invited guest bought as his excuse for not coming to the great dinner?",
+  "a": "Five",
+  "d": [
+   "Two",
+   "Seven",
+   "Twelve"
+  ],
+  "ref": "Luke 14:19",
+  "book": "Luke",
+  "cat": "numbers",
+  "diff": 3
+ },
+ {
+  "id": "luk-074",
+  "q": "In Luke 14, a king with ten thousand considers whether he can meet one who comes against him with how many?",
+  "a": "Twenty thousand",
+  "d": [
+   "Fifteen thousand",
+   "Thirty thousand",
+   "Fifty thousand"
+  ],
+  "ref": "Luke 14:31",
+  "book": "Luke",
+  "cat": "numbers",
+  "diff": 4
+ },
+ {
+  "id": "luk-075",
+  "q": "In Luke 15, how many silver coins does the woman have before she loses one?",
+  "a": "Ten",
+  "d": [
+   "Seven",
+   "Twelve",
+   "Thirty"
+  ],
+  "ref": "Luke 15:8",
+  "book": "Luke",
+  "cat": "numbers",
+  "diff": 2
+ },
+ {
+  "id": "luk-076",
+  "q": "In Luke 15, what animals is the younger son sent into the fields to feed in the distant country?",
+  "a": "Pigs",
+  "d": [
+   "Sheep",
+   "Goats",
+   "Camels"
+  ],
+  "ref": "Luke 15:15",
+  "book": "Luke",
+  "cat": "objects",
+  "diff": 1
+ },
+ {
+  "id": "luk-077",
+  "q": "In Luke 16, to what figure does the dishonest manager reduce the bill of a hundred containers of wheat?",
+  "a": "Eighty",
+  "d": [
+   "Fifty",
+   "Sixty",
+   "Seventy"
+  ],
+  "ref": "Luke 16:7",
+  "book": "Luke",
+  "cat": "numbers",
+  "diff": 4,
+  "note": "The bill of a hundred jugs of olive oil is cut to fifty."
+ },
+ {
+  "id": "luk-078",
+  "q": "In Luke 17, whose wife does Jesus tell his hearers to remember?",
+  "a": "Lot's wife",
+  "d": [
+   "Noah's wife",
+   "Job's wife",
+   "Uriah's wife"
+  ],
+  "ref": "Luke 17:32",
+  "book": "Luke",
+  "cat": "sayings",
+  "diff": 2
+ },
+ {
+  "id": "luk-079",
+  "q": "In Luke 19, what kind of tree does Zacchaeus climb in order to see Jesus?",
+  "a": "A sycamore",
+  "d": [
+   "A palm",
+   "An olive",
+   "A cedar"
+  ],
+  "ref": "Luke 19:4",
+  "book": "Luke",
+  "cat": "objects",
+  "diff": 1
+ },
+ {
+  "id": "luk-080",
+  "q": "In Luke's parable of the pounds, in what had one slave kept his pound laid away?",
+  "a": "A piece of cloth",
+  "d": [
+   "A hole in the ground",
+   "A jar of clay",
+   "A locked chest"
+  ],
+  "ref": "Luke 19:20",
+  "book": "Luke",
+  "cat": "objects",
+  "diff": 3
+ },
+ {
+  "id": "luk-081",
+  "q": "In Luke 19, what does Jesus say would shout out if his disciples were silent?",
+  "a": "The stones",
+  "d": [
+   "The trees",
+   "The mountains",
+   "The children"
+  ],
+  "ref": "Luke 19:40",
+  "book": "Luke",
+  "cat": "sayings",
+  "diff": 2
+ },
+ {
+  "id": "luk-082",
+  "q": "In Luke 22, about how far does Jesus withdraw from the disciples to pray on the Mount of Olives?",
+  "a": "A stone's throw",
+  "d": [
+   "A bowshot",
+   "A sabbath day's journey",
+   "A hundred cubits"
+  ],
+  "ref": "Luke 22:41",
+  "book": "Luke",
+  "cat": "numbers",
+  "diff": 3
+ },
+ {
+  "id": "luk-083",
+  "q": "Which Gospel says that the Lord turned and looked at Peter after his third denial?",
+  "a": "Luke",
+  "d": [
+   "Matthew",
+   "Mark",
+   "John"
+  ],
+  "ref": "Luke 22:61",
+  "book": "Luke",
+  "cat": "structure",
+  "diff": 3
+ },
+ {
+  "id": "luk-084",
+  "q": "In Luke 23, which two men became friends with each other on the day of Jesus' trial?",
+  "a": "Herod and Pilate",
+  "d": [
+   "Pilate and Caiaphas",
+   "Annas and Caiaphas",
+   "Herod and Caiaphas"
+  ],
+  "ref": "Luke 23:12",
+  "book": "Luke",
+  "cat": "people",
+  "diff": 4
+ },
+ {
+  "id": "luk-085",
+  "q": "In Luke 23, whom does Jesus tell not to weep for him but for themselves and for their children?",
+  "a": "Daughters of Jerusalem",
+  "d": [
+   "Daughters of Zion",
+   "Women of Galilee",
+   "Mothers of Israel"
+  ],
+  "ref": "Luke 23:28",
+  "book": "Luke",
+  "cat": "sayings",
+  "diff": 3
+ },
+ {
+  "id": "luk-086",
+  "q": "In Luke 23, to whom does Jesus say, 'Today you will be with me in Paradise'?",
+  "a": "A crucified criminal",
+  "d": [
+   "The centurion",
+   "Simon of Cyrene",
+   "A weeping woman"
+  ],
+  "ref": "Luke 23:43",
+  "book": "Luke",
+  "cat": "sayings",
+  "diff": 2
+ },
+ {
+  "id": "luk-087",
+  "q": "In Luke 24, at what action are the eyes of the two disciples opened so that they recognize Jesus?",
+  "a": "The breaking of the bread",
+  "d": [
+   "The washing of their feet",
+   "The showing of his hands",
+   "The reading of the scroll"
+  ],
+  "ref": "Luke 24:30-31",
+  "book": "Luke",
+  "cat": "events",
+  "diff": 2
+ },
+ {
+  "id": "luk-088",
+  "q": "Where are the disciples continually blessing God in the last verse of Luke's Gospel?",
+  "a": "In the temple",
+  "d": [
+   "In the upper room",
+   "On the Mount of Olives",
+   "In Galilee"
+  ],
+  "ref": "Luke 24:53",
+  "book": "Luke",
+  "cat": "places",
+  "diff": 3
+ },
+ {
+  "id": "jhn-043",
+  "q": "Which Gospel begins with the words 'In the beginning was the Word'?",
+  "a": "John",
+  "d": [
+   "Matthew",
+   "Mark",
+   "Luke"
+  ],
+  "ref": "John 1:1",
+  "book": "John",
+  "cat": "structure",
+  "diff": 1
+ },
+ {
+  "id": "jhn-044",
+  "q": "In John 1, what name does Jesus give Simon, which is translated Peter?",
+  "a": "Cephas",
+  "d": [
+   "Boanerges",
+   "Barsabbas",
+   "Bartholomew"
+  ],
+  "ref": "John 1:42",
+  "book": "John",
+  "cat": "people",
+  "diff": 2
+ },
+ {
+  "id": "jhn-045",
+  "q": "In John 1, under what kind of tree does Jesus say he saw Nathanael before Philip called him?",
+  "a": "A fig tree",
+  "d": [
+   "An olive tree",
+   "A palm tree",
+   "An almond tree"
+  ],
+  "ref": "John 1:48",
+  "book": "John",
+  "cat": "objects",
+  "diff": 2
+ },
+ {
+  "id": "jhn-046",
+  "q": "In John 2, who tells the servants at the wedding, 'Do whatever he tells you'?",
+  "a": "The mother of Jesus",
+  "d": [
+   "The chief steward",
+   "The bridegroom",
+   "The disciple Philip"
+  ],
+  "ref": "John 2:5",
+  "book": "John",
+  "cat": "sayings",
+  "diff": 2
+ },
+ {
+  "id": "jhn-047",
+  "q": "According to John, what was the first of Jesus' signs?",
+  "a": "Turning water into wine",
+  "d": [
+   "Healing an official's son",
+   "Feeding the five thousand",
+   "Healing a man born blind"
+  ],
+  "ref": "John 2:11",
+  "book": "John",
+  "cat": "events",
+  "diff": 1
+ },
+ {
+  "id": "jhn-048",
+  "q": "In John 2, what does Jesus make to drive the sheep and cattle out of the temple?",
+  "a": "A whip of cords",
+  "d": [
+   "A staff of reeds",
+   "A yoke of wood",
+   "A bundle of branches"
+  ],
+  "ref": "John 2:15",
+  "book": "John",
+  "cat": "objects",
+  "diff": 2
+ },
+ {
+  "id": "jhn-049",
+  "q": "In John 3, at what time does Nicodemus come to Jesus?",
+  "a": "By night",
+  "d": [
+   "At dawn",
+   "At noon",
+   "At sunset"
+  ],
+  "ref": "John 3:2",
+  "book": "John",
+  "cat": "events",
+  "diff": 2
+ },
+ {
+  "id": "jhn-050",
+  "q": "In John 3:16, what did God give because he so loved the world?",
+  "a": "His only Son",
+  "d": [
+   "His holy law",
+   "His Holy Spirit",
+   "His own kingdom"
+  ],
+  "ref": "John 3:16",
+  "book": "John",
+  "cat": "sayings",
+  "diff": 1
+ },
+ {
+  "id": "jhn-051",
+  "q": "In John 3, who says of Jesus, 'He must increase, but I must decrease'?",
+  "a": "John the Baptist",
+  "d": [
+   "Nicodemus",
+   "Andrew",
+   "Nathanael"
+  ],
+  "ref": "John 3:30",
+  "book": "John",
+  "cat": "sayings",
+  "diff": 2
+ },
+ {
+  "id": "jhn-052",
+  "q": "In John 4, what does the Samaritan woman leave behind when she goes back to the city?",
+  "a": "Her water jar",
+  "d": [
+   "Her cloak",
+   "Her sandals",
+   "Her basket"
+  ],
+  "ref": "John 4:28",
+  "book": "John",
+  "cat": "objects",
+  "diff": 3
+ },
+ {
+  "id": "jhn-053",
+  "q": "In John 4, how many months does the saying Jesus quotes put before the harvest comes?",
+  "a": "Four",
+  "d": [
+   "Two",
+   "Three",
+   "Six"
+  ],
+  "ref": "John 4:35",
+  "book": "John",
+  "cat": "numbers",
+  "diff": 4
+ },
+ {
+  "id": "jhn-054",
+  "q": "In John 4, how many days does Jesus stay with the Samaritans when they ask him to remain?",
+  "a": "Two",
+  "d": [
+   "Three",
+   "Four",
+   "Seven"
+  ],
+  "ref": "John 4:40",
+  "book": "John",
+  "cat": "numbers",
+  "diff": 4
+ },
+ {
+  "id": "jhn-055",
+  "q": "In John 5, how many porticoes has the pool in Jerusalem where the man who had been ill for many years lay?",
+  "a": "Five",
+  "d": [
+   "Three",
+   "Four",
+   "Seven"
+  ],
+  "ref": "John 5:2",
+  "book": "John",
+  "cat": "numbers",
+  "diff": 3
+ },
+ {
+  "id": "jhn-056",
+  "q": "In John 6, which disciple tells Jesus about the boy who has five loaves and two fish?",
+  "a": "Andrew",
+  "d": [
+   "Thomas",
+   "Peter",
+   "Judas"
+  ],
+  "ref": "John 6:8-9",
+  "book": "John",
+  "cat": "people",
+  "diff": 2
+ },
+ {
+  "id": "jhn-057",
+  "q": "In John 6, of what grain are the five loaves that the boy has?",
+  "a": "Barley",
+  "d": [
+   "Wheat",
+   "Spelt",
+   "Millet"
+  ],
+  "ref": "John 6:9",
+  "book": "John",
+  "cat": "objects",
+  "diff": 4
+ },
+ {
+  "id": "jhn-058",
+  "q": "In John 6, who answers Jesus, 'Lord, to whom can we go? You have the words of eternal life'?",
+  "a": "Simon Peter",
+  "d": [
+   "Thomas",
+   "Philip",
+   "Andrew"
+  ],
+  "ref": "John 6:68",
+  "book": "John",
+  "cat": "sayings",
+  "diff": 2
+ },
+ {
+  "id": "jhn-059",
+  "q": "In John 7, what does Jesus say is performed on the sabbath so that the law of Moses may not be broken?",
+  "a": "Circumcision",
+  "d": [
+   "Sacrifice",
+   "Purification",
+   "Burial"
+  ],
+  "ref": "John 7:22-23",
+  "book": "John",
+  "cat": "law-worship",
+  "diff": 4
+ },
+ {
+  "id": "jhn-060",
+  "q": "In John 8, the Jews say Jesus is not yet how many years old and yet claims to have seen Abraham?",
+  "a": "Fifty",
+  "d": [
+   "Thirty",
+   "Forty",
+   "Seventy"
+  ],
+  "ref": "John 8:57",
+  "book": "John",
+  "cat": "numbers",
+  "diff": 3
+ },
+ {
+  "id": "jhn-061",
+  "q": "In John 9, who says of the man born blind, 'He is of age; ask him'?",
+  "a": "His parents",
+  "d": [
+   "His neighbors",
+   "The Pharisees",
+   "The disciples"
+  ],
+  "ref": "John 9:20-21",
+  "book": "John",
+  "cat": "sayings",
+  "diff": 3
+ },
+ {
+  "id": "jhn-062",
+  "q": "In John's good shepherd discourse, who runs away when he sees the wolf coming?",
+  "a": "The hired hand",
+  "d": [
+   "The thief",
+   "The gatekeeper",
+   "The stranger"
+  ],
+  "ref": "John 10:12",
+  "book": "John",
+  "cat": "people",
+  "diff": 2
+ },
+ {
+  "id": "jhn-063",
+  "q": "In John 11, how many hours of daylight does Jesus say there are?",
+  "a": "Twelve",
+  "d": [
+   "Six",
+   "Ten",
+   "Fourteen"
+  ],
+  "ref": "John 11:9",
+  "book": "John",
+  "cat": "numbers",
+  "diff": 4
+ },
+ {
+  "id": "jhn-064",
+  "q": "In John 11, to whom does Jesus say, 'I am the resurrection and the life'?",
+  "a": "Martha",
+  "d": [
+   "Mary",
+   "Thomas",
+   "Lazarus"
+  ],
+  "ref": "John 11:24-25",
+  "book": "John",
+  "cat": "sayings",
+  "diff": 2
+ },
+ {
+  "id": "jhn-065",
+  "q": "In John 12, what did Judas keep, from which he used to steal?",
+  "a": "The common purse",
+  "d": [
+   "The temple tax",
+   "The bread basket",
+   "The alms box"
+  ],
+  "ref": "John 12:6",
+  "book": "John",
+  "cat": "objects",
+  "diff": 3
+ },
+ {
+  "id": "jhn-066",
+  "q": "In John 12, whom do the chief priests plan to put to death as well as Jesus?",
+  "a": "Lazarus",
+  "d": [
+   "Nicodemus",
+   "Simon Peter",
+   "The man born blind"
+  ],
+  "ref": "John 12:10",
+  "book": "John",
+  "cat": "people",
+  "diff": 4
+ },
+ {
+  "id": "jhn-067",
+  "q": "Which Gospel alone says the crowd took branches of palm trees to meet Jesus as he came to Jerusalem?",
+  "a": "John",
+  "d": [
+   "Matthew",
+   "Mark",
+   "Luke"
+  ],
+  "ref": "John 12:13",
+  "book": "John",
+  "cat": "structure",
+  "diff": 3
+ },
+ {
+  "id": "jhn-068",
+  "q": "In John 12, to which disciple do some Greeks come saying, 'Sir, we wish to see Jesus'?",
+  "a": "Philip",
+  "d": [
+   "Andrew",
+   "Peter",
+   "Thomas"
+  ],
+  "ref": "John 12:20-21",
+  "book": "John",
+  "cat": "people",
+  "diff": 3,
+  "note": "Philip tells Andrew, and the two of them tell Jesus."
+ },
+ {
+  "id": "jhn-069",
+  "q": "In John 12, what do some in the crowd say they heard when the voice came from heaven?",
+  "a": "Thunder",
+  "d": [
+   "An earthquake",
+   "A trumpet",
+   "A rushing wind"
+  ],
+  "ref": "John 12:29",
+  "book": "John",
+  "cat": "events",
+  "diff": 4
+ },
+ {
+  "id": "jhn-070",
+  "q": "In John 13, what is said about the hour when Judas goes out after receiving the piece of bread?",
+  "a": "It was night",
+  "d": [
+   "It was early morning",
+   "It was about noon",
+   "It was the sabbath"
+  ],
+  "ref": "John 13:30",
+  "book": "John",
+  "cat": "sayings",
+  "diff": 3
+ },
+ {
+  "id": "jhn-071",
+  "q": "In John 13, what new commandment does Jesus give his disciples?",
+  "a": "Love one another",
+  "d": [
+   "Keep watch and pray",
+   "Feed my sheep",
+   "Go and make disciples"
+  ],
+  "ref": "John 13:34",
+  "book": "John",
+  "cat": "sayings",
+  "diff": 1
+ },
+ {
+  "id": "jhn-072",
+  "q": "In John, Jesus says 'I am the vine' and tells his disciples that they are what?",
+  "a": "The branches",
+  "d": [
+   "The fruit",
+   "The roots",
+   "The leaves"
+  ],
+  "ref": "John 15:5",
+  "book": "John",
+  "cat": "sayings",
+  "diff": 2
+ },
+ {
+  "id": "jhn-073",
+  "q": "In John 18, what happens to those who come to arrest Jesus when he says, 'I am he'?",
+  "a": "They fall to the ground",
+  "d": [
+   "They take up stones",
+   "They tear their clothes",
+   "They seize the disciples"
+  ],
+  "ref": "John 18:6",
+  "book": "John",
+  "cat": "events",
+  "diff": 3
+ },
+ {
+  "id": "jhn-074",
+  "q": "In John 18, who is guarding the gate of the high priest's courtyard when Peter is brought in?",
+  "a": "A woman",
+  "d": [
+   "A soldier",
+   "A Levite",
+   "A boy"
+  ],
+  "ref": "John 18:16-17",
+  "book": "John",
+  "cat": "people",
+  "diff": 4
+ },
+ {
+  "id": "jhn-075",
+  "q": "In John 19, who answers Pilate, 'We have no king but the emperor'?",
+  "a": "The chief priests",
+  "d": [
+   "The scribes",
+   "The soldiers",
+   "The Herodians"
+  ],
+  "ref": "John 19:15",
+  "book": "John",
+  "cat": "sayings",
+  "diff": 3
+ },
+ {
+  "id": "jhn-076",
+  "q": "In John 19, to whose care does Jesus entrust his mother from the cross?",
+  "a": "The disciple whom he loved",
+  "d": [
+   "James the brother of the Lord",
+   "Nicodemus the Pharisee",
+   "Simon Peter the fisherman"
+  ],
+  "ref": "John 19:26-27",
+  "book": "John",
+  "cat": "people",
+  "diff": 2
+ },
+ {
+  "id": "jhn-077",
+  "q": "In John 19, on a branch of what plant is the sponge full of sour wine held up to Jesus?",
+  "a": "Hyssop",
+  "d": [
+   "Cedar",
+   "Myrtle",
+   "Olive"
+  ],
+  "ref": "John 19:29",
+  "book": "John",
+  "cat": "objects",
+  "diff": 3
+ },
+ {
+  "id": "jhn-078",
+  "q": "In John 19, about how many pounds does the mixture of myrrh and aloes brought for Jesus' burial weigh?",
+  "a": "A hundred",
+  "d": [
+   "Thirty",
+   "Fifty",
+   "Three hundred"
+  ],
+  "ref": "John 19:39",
+  "book": "John",
+  "cat": "numbers",
+  "diff": 4
+ },
+ {
+  "id": "jhn-079",
+  "q": "In John 20, what Hebrew word, meaning Teacher, does Mary Magdalene say when she recognizes Jesus?",
+  "a": "Rabbouni",
+  "d": [
+   "Adonai",
+   "Abba",
+   "Hosanna"
+  ],
+  "ref": "John 20:16",
+  "book": "John",
+  "cat": "sayings",
+  "diff": 2
+ },
+ {
+  "id": "jhn-080",
+  "q": "In John 20, what does the risen Jesus do to the disciples as he says, 'Receive the Holy Spirit'?",
+  "a": "He breathes on them",
+  "d": [
+   "He lays hands on them",
+   "He anoints them with oil",
+   "He washes their feet"
+  ],
+  "ref": "John 20:22",
+  "book": "John",
+  "cat": "events",
+  "diff": 3
+ },
+ {
+  "id": "jhn-081",
+  "q": "In John 20, which disciple says to the risen Jesus, 'My Lord and my God'?",
+  "a": "Thomas",
+  "d": [
+   "Peter",
+   "Philip",
+   "Nathanael"
+  ],
+  "ref": "John 20:28",
+  "book": "John",
+  "cat": "sayings",
+  "diff": 1
+ },
+ {
+  "id": "jhn-082",
+  "q": "In which chapter of John is it said that these things are written so that you may come to believe that Jesus is the Messiah?",
+  "a": "John 20",
+  "d": [
+   "John 1",
+   "John 19",
+   "John 21"
+  ],
+  "ref": "John 20:31",
+  "book": "John",
+  "cat": "structure",
+  "diff": 3
+ },
+ {
+  "id": "jhn-083",
+  "q": "In John 21, Nathanael is said to be from which town in Galilee?",
+  "a": "Cana",
+  "d": [
+   "Bethsaida",
+   "Nain",
+   "Magdala"
+  ],
+  "ref": "John 21:2",
+  "book": "John",
+  "cat": "places",
+  "diff": 4
+ },
+ {
+  "id": "jhn-084",
+  "q": "In John 21, how many times does Jesus ask Simon Peter whether he loves him?",
+  "a": "Three",
+  "d": [
+   "Two",
+   "Four",
+   "Seven"
+  ],
+  "ref": "John 21:15-17",
+  "book": "John",
+  "cat": "numbers",
+  "diff": 1
+ }
+]

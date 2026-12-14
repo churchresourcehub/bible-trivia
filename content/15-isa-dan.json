@@ -1,0 +1,1845 @@
+[
+ {
+  "id": "isa-037",
+  "q": "\"Though your sins are like scarlet, they shall be like\" what?",
+  "a": "Snow",
+  "d": [
+   "Milk",
+   "Linen",
+   "Light"
+  ],
+  "ref": "Isaiah 1:18",
+  "book": "Isaiah",
+  "cat": "sayings",
+  "diff": 2
+ },
+ {
+  "id": "isa-038",
+  "q": "\"The ox knows its owner, and the donkey its master's\" what?",
+  "a": "Crib",
+  "d": [
+   "Stall",
+   "Voice",
+   "Field"
+  ],
+  "ref": "Isaiah 1:3",
+  "book": "Isaiah",
+  "cat": "sayings",
+  "diff": 3
+ },
+ {
+  "id": "isa-039",
+  "q": "In Isaiah 4, how many women take hold of one man, asking only to be called by his name?",
+  "a": "Seven",
+  "d": [
+   "Three",
+   "Five",
+   "Ten"
+  ],
+  "ref": "Isaiah 4:1",
+  "book": "Isaiah",
+  "cat": "numbers",
+  "diff": 4
+ },
+ {
+  "id": "isa-040",
+  "q": "\"Holy, holy, holy is the Lord of hosts; the whole earth is full of his\" what?",
+  "a": "Glory",
+  "d": [
+   "Praise",
+   "Mercy",
+   "Splendor"
+  ],
+  "ref": "Isaiah 6:3",
+  "book": "Isaiah",
+  "cat": "sayings",
+  "diff": 1
+ },
+ {
+  "id": "isa-041",
+  "q": "Which prophet answered the question \"Whom shall I send?\" with \"Here am I; send me!\"?",
+  "a": "Isaiah",
+  "d": [
+   "Jeremiah",
+   "Samuel",
+   "Ezekiel"
+  ],
+  "ref": "Isaiah 6:8",
+  "book": "Isaiah",
+  "cat": "sayings",
+  "diff": 1
+ },
+ {
+  "id": "isa-042",
+  "q": "Whom did Aram and Ephraim plan to make king in Judah in place of the house of David?",
+  "a": "The son of Tabeel",
+  "d": [
+   "The son of Remaliah",
+   "The son of Hazael",
+   "The son of Jeroboam"
+  ],
+  "ref": "Isaiah 7:6",
+  "book": "Isaiah",
+  "cat": "people",
+  "diff": 4
+ },
+ {
+  "id": "isa-043",
+  "q": "Within how many years did Isaiah say Ephraim would be shattered and no longer be a people?",
+  "a": "Sixty-five",
+  "d": [
+   "Forty",
+   "Fifty",
+   "Seventy"
+  ],
+  "ref": "Isaiah 7:8",
+  "book": "Isaiah",
+  "cat": "numbers",
+  "diff": 4
+ },
+ {
+  "id": "isa-044",
+  "q": "Which king refused to ask the Lord for a sign, saying he would not put the Lord to the test?",
+  "a": "Ahaz",
+  "d": [
+   "Hezekiah",
+   "Jotham",
+   "Uzziah"
+  ],
+  "ref": "Isaiah 7:10-12",
+  "book": "Isaiah",
+  "cat": "people",
+  "diff": 2
+ },
+ {
+  "id": "isa-045",
+  "q": "In Isaiah 9, which title completes the list \"Wonderful Counselor, Mighty God, Everlasting Father\"?",
+  "a": "Prince of Peace",
+  "d": [
+   "King of Glory",
+   "Lord of Hosts",
+   "Son of David"
+  ],
+  "ref": "Isaiah 9:6",
+  "book": "Isaiah",
+  "cat": "sayings",
+  "diff": 1
+ },
+ {
+  "id": "isa-046",
+  "q": "Which nation does Isaiah 10 call \"the rod of my anger\"?",
+  "a": "Assyria",
+  "d": [
+   "Babylon",
+   "Egypt",
+   "Aram"
+  ],
+  "ref": "Isaiah 10:5",
+  "book": "Isaiah",
+  "cat": "sayings",
+  "diff": 2
+ },
+ {
+  "id": "isa-047",
+  "q": "\"The wolf shall live with the\" what?",
+  "a": "Lamb",
+  "d": [
+   "Kid",
+   "Calf",
+   "Ox"
+  ],
+  "ref": "Isaiah 11:6",
+  "book": "Isaiah",
+  "cat": "objects",
+  "diff": 1
+ },
+ {
+  "id": "isa-048",
+  "q": "Which people does Isaiah 13 say the Lord is stirring up against Babylon?",
+  "a": "The Medes",
+  "d": [
+   "The Persians",
+   "The Elamites",
+   "The Assyrians"
+  ],
+  "ref": "Isaiah 13:17",
+  "book": "Isaiah",
+  "cat": "people",
+  "diff": 3
+ },
+ {
+  "id": "isa-049",
+  "q": "In Isaiah 19, how many cities in the land of Egypt will speak the language of Canaan?",
+  "a": "Five",
+  "d": [
+   "Three",
+   "Seven",
+   "Ten"
+  ],
+  "ref": "Isaiah 19:18",
+  "book": "Isaiah",
+  "cat": "numbers",
+  "diff": 4
+ },
+ {
+  "id": "isa-050",
+  "q": "In Isaiah 21, which city is announced with the cry \"Fallen, fallen\"?",
+  "a": "Babylon",
+  "d": [
+   "Nineveh",
+   "Tyre",
+   "Damascus"
+  ],
+  "ref": "Isaiah 21:9",
+  "book": "Isaiah",
+  "cat": "places",
+  "diff": 2
+ },
+ {
+  "id": "isa-051",
+  "q": "In the oracle concerning Dumah, from where does a voice call, \"Sentinel, what of the night?\"",
+  "a": "Seir",
+  "d": [
+   "Teman",
+   "Bozrah",
+   "Kedar"
+  ],
+  "ref": "Isaiah 21:11",
+  "book": "Isaiah",
+  "cat": "places",
+  "diff": 4
+ },
+ {
+  "id": "isa-052",
+  "q": "Which creature does Isaiah 27 call the fleeing serpent, to be punished with the Lord's great and strong sword?",
+  "a": "Leviathan",
+  "d": [
+   "Rahab",
+   "Behemoth",
+   "Abaddon"
+  ],
+  "ref": "Isaiah 27:1",
+  "book": "Isaiah",
+  "cat": "objects",
+  "diff": 3
+ },
+ {
+  "id": "isa-053",
+  "q": "\"Then the lame shall leap like a\" what?",
+  "a": "Deer",
+  "d": [
+   "Lamb",
+   "Calf",
+   "Colt"
+  ],
+  "ref": "Isaiah 35:6",
+  "book": "Isaiah",
+  "cat": "objects",
+  "diff": 2
+ },
+ {
+  "id": "isa-054",
+  "q": "From which city did the king of Assyria send the Rabshakeh with a great army to Jerusalem?",
+  "a": "Lachish",
+  "d": [
+   "Libnah",
+   "Nineveh",
+   "Samaria"
+  ],
+  "ref": "Isaiah 36:2",
+  "book": "Isaiah",
+  "cat": "places",
+  "diff": 3
+ },
+ {
+  "id": "isa-055",
+  "q": "Who was the recorder among the three officials who went out to meet the Rabshakeh?",
+  "a": "Joah",
+  "d": [
+   "Shebna",
+   "Eliakim",
+   "Jehoshaphat"
+  ],
+  "ref": "Isaiah 36:3",
+  "book": "Isaiah",
+  "cat": "people",
+  "diff": 4,
+  "note": "Joah son of Asaph went with Eliakim, who was over the palace, and Shebna the secretary."
+ },
+ {
+  "id": "isa-056",
+  "q": "Which nation did the Rabshakeh call \"that broken reed of a staff\"?",
+  "a": "Egypt",
+  "d": [
+   "Ethiopia",
+   "Aram",
+   "Babylon"
+  ],
+  "ref": "Isaiah 36:6",
+  "book": "Isaiah",
+  "cat": "sayings",
+  "diff": 3
+ },
+ {
+  "id": "isa-057",
+  "q": "Which king of Ethiopia was reported to have set out to fight against Sennacherib?",
+  "a": "Tirhakah",
+  "d": [
+   "Shishak",
+   "Neco",
+   "Zerah"
+  ],
+  "ref": "Isaiah 37:9",
+  "book": "Isaiah",
+  "cat": "people",
+  "diff": 4
+ },
+ {
+  "id": "isa-058",
+  "q": "Which son succeeded Sennacherib as king of Assyria?",
+  "a": "Esar-haddon",
+  "d": [
+   "Adrammelech",
+   "Sharezer",
+   "Sargon"
+  ],
+  "ref": "Isaiah 37:38",
+  "book": "Isaiah",
+  "cat": "people",
+  "diff": 3
+ },
+ {
+  "id": "isa-059",
+  "q": "As a sign to Hezekiah, how many steps did the shadow turn back on the dial of Ahaz?",
+  "a": "Ten",
+  "d": [
+   "Seven",
+   "Twelve",
+   "Fifteen"
+  ],
+  "ref": "Isaiah 38:8",
+  "book": "Isaiah",
+  "cat": "numbers",
+  "diff": 3
+ },
+ {
+  "id": "isa-060",
+  "q": "\"The grass withers, the flower fades; but the word of our God will\" do what?",
+  "a": "Stand forever",
+  "d": [
+   "Not return empty",
+   "Go out from Zion",
+   "Give light"
+  ],
+  "ref": "Isaiah 40:8",
+  "book": "Isaiah",
+  "cat": "sayings",
+  "diff": 2
+ },
+ {
+  "id": "isa-061",
+  "q": "Those who wait for the Lord \"shall mount up with wings like\" which birds?",
+  "a": "Eagles",
+  "d": [
+   "Doves",
+   "Hawks",
+   "Storks"
+  ],
+  "ref": "Isaiah 40:31",
+  "book": "Isaiah",
+  "cat": "sayings",
+  "diff": 1
+ },
+ {
+  "id": "isa-062",
+  "q": "In Isaiah 49, where does the Lord say he has inscribed Zion?",
+  "a": "On the palms of his hands",
+  "d": [
+   "On the tablet of his heart",
+   "On the stones of the altar",
+   "On the doorposts of his house"
+  ],
+  "ref": "Isaiah 49:16",
+  "book": "Isaiah",
+  "cat": "objects",
+  "diff": 2
+ },
+ {
+  "id": "isa-063",
+  "q": "In Isaiah 51, which woman is named alongside Abraham as the one \"who bore you\"?",
+  "a": "Sarah",
+  "d": [
+   "Rachel",
+   "Rebekah",
+   "Hagar"
+  ],
+  "ref": "Isaiah 51:2",
+  "book": "Isaiah",
+  "cat": "people",
+  "diff": 3
+ },
+ {
+  "id": "isa-064",
+  "q": "In Isaiah 53, the servant is silent like a sheep before whom?",
+  "a": "Its shearers",
+  "d": [
+   "Its shepherd",
+   "Its buyers",
+   "Its butchers"
+  ],
+  "ref": "Isaiah 53:7",
+  "book": "Isaiah",
+  "cat": "objects",
+  "diff": 2
+ },
+ {
+  "id": "isa-065",
+  "q": "Which chapter of Isaiah opens \"Ho, everyone who thirsts, come to the waters\"?",
+  "a": "55",
+  "d": [
+   "35",
+   "44",
+   "58"
+  ],
+  "ref": "Isaiah 55:1",
+  "book": "Isaiah",
+  "cat": "structure",
+  "diff": 3
+ },
+ {
+  "id": "isa-066",
+  "q": "\"My house shall be called a house of prayer for\" whom?",
+  "a": "All peoples",
+  "d": [
+   "All Israel",
+   "The righteous",
+   "The humble"
+  ],
+  "ref": "Isaiah 56:7",
+  "book": "Isaiah",
+  "cat": "sayings",
+  "diff": 2
+ },
+ {
+  "id": "isa-067",
+  "q": "In Isaiah 59, what does the Lord put on like a breastplate?",
+  "a": "Righteousness",
+  "d": [
+   "Salvation",
+   "Vengeance",
+   "Fury"
+  ],
+  "ref": "Isaiah 59:17",
+  "book": "Isaiah",
+  "cat": "objects",
+  "diff": 3,
+  "note": "Salvation is the helmet, vengeance the clothing and fury the mantle in the same verse."
+ },
+ {
+  "id": "isa-068",
+  "q": "In Isaiah 62, Zion's land shall no more be termed Desolate. What shall it be called instead?",
+  "a": "Married",
+  "d": [
+   "Redeemed",
+   "Fruitful",
+   "Blessed"
+  ],
+  "ref": "Isaiah 62:4",
+  "book": "Isaiah",
+  "cat": "sayings",
+  "diff": 4
+ },
+ {
+  "id": "isa-069",
+  "q": "In Isaiah 63, the one in crimson-stained garments comes from Edom, from which city?",
+  "a": "Bozrah",
+  "d": [
+   "Teman",
+   "Sela",
+   "Dedan"
+  ],
+  "ref": "Isaiah 63:1",
+  "book": "Isaiah",
+  "cat": "places",
+  "diff": 3
+ },
+ {
+  "id": "isa-070",
+  "q": "In the new heavens and new earth of Isaiah 65, one who dies at what age will be considered a youth?",
+  "a": "A hundred",
+  "d": [
+   "Seventy",
+   "Eighty",
+   "A hundred and twenty"
+  ],
+  "ref": "Isaiah 65:20",
+  "book": "Isaiah",
+  "cat": "numbers",
+  "diff": 3
+ },
+ {
+  "id": "isa-071",
+  "q": "\"Heaven is my throne and the earth is my\" what?",
+  "a": "Footstool",
+  "d": [
+   "Dwelling",
+   "Temple",
+   "Garden"
+  ],
+  "ref": "Isaiah 66:1",
+  "book": "Isaiah",
+  "cat": "sayings",
+  "diff": 2
+ },
+ {
+  "id": "isa-072",
+  "q": "According to the last verse of Isaiah, the worm of those who rebelled shall not die and what of theirs shall not be quenched?",
+  "a": "Their fire",
+  "d": [
+   "Their thirst",
+   "Their wrath",
+   "Their shame"
+  ],
+  "ref": "Isaiah 66:24",
+  "book": "Isaiah",
+  "cat": "structure",
+  "diff": 3
+ },
+ {
+  "id": "jer-035",
+  "q": "What was the name of Jeremiah's father?",
+  "a": "Hilkiah",
+  "d": [
+   "Shaphan",
+   "Neriah",
+   "Amoz"
+  ],
+  "ref": "Jeremiah 1:1",
+  "book": "Jeremiah",
+  "cat": "people",
+  "diff": 3
+ },
+ {
+  "id": "jer-036",
+  "q": "To which prophet did the Lord say, \"Before I formed you in the womb I knew you\"?",
+  "a": "Jeremiah",
+  "d": [
+   "Isaiah",
+   "Samuel",
+   "Ezekiel"
+  ],
+  "ref": "Jeremiah 1:5",
+  "book": "Jeremiah",
+  "cat": "sayings",
+  "diff": 1
+ },
+ {
+  "id": "jer-037",
+  "q": "At Jeremiah's call, what part of him did the Lord put out his hand and touch?",
+  "a": "His mouth",
+  "d": [
+   "His eyes",
+   "His ears",
+   "His hands"
+  ],
+  "ref": "Jeremiah 1:9",
+  "book": "Jeremiah",
+  "cat": "events",
+  "diff": 2
+ },
+ {
+  "id": "jer-038",
+  "q": "In Jeremiah 2, the people forsook the fountain of living water and dug out what for themselves?",
+  "a": "Cracked cisterns",
+  "d": [
+   "Shallow wells",
+   "Muddy pools",
+   "Dry channels"
+  ],
+  "ref": "Jeremiah 2:13",
+  "book": "Jeremiah",
+  "cat": "objects",
+  "diff": 2
+ },
+ {
+  "id": "jer-039",
+  "q": "\"They have treated the wound of my people carelessly, saying\" what, when there is none?",
+  "a": "\"Peace, peace\"",
+  "d": [
+   "\"Rest, rest\"",
+   "\"Mercy, mercy\"",
+   "\"Health, health\""
+  ],
+  "ref": "Jeremiah 6:14",
+  "book": "Jeremiah",
+  "cat": "sayings",
+  "diff": 2
+ },
+ {
+  "id": "jer-040",
+  "q": "In the temple sermon, how many times in a row are the deceptive words \"the temple of the Lord\" repeated?",
+  "a": "Three",
+  "d": [
+   "Two",
+   "Four",
+   "Seven"
+  ],
+  "ref": "Jeremiah 7:4",
+  "book": "Jeremiah",
+  "cat": "numbers",
+  "diff": 3
+ },
+ {
+  "id": "jer-041",
+  "q": "In the temple sermon, the Lord asks whether the house called by his name has become what in the people's sight?",
+  "a": "A den of robbers",
+  "d": [
+   "A house of traders",
+   "A shrine of idols",
+   "A refuge of liars"
+  ],
+  "ref": "Jeremiah 7:11",
+  "book": "Jeremiah",
+  "cat": "sayings",
+  "diff": 1
+ },
+ {
+  "id": "jer-042",
+  "q": "In Jeremiah 7, for whom do the women knead dough to make cakes?",
+  "a": "The queen of heaven",
+  "d": [
+   "The host of heaven",
+   "The Baal of Peor",
+   "The king of Babylon"
+  ],
+  "ref": "Jeremiah 7:18",
+  "book": "Jeremiah",
+  "cat": "law-worship",
+  "diff": 2
+ },
+ {
+  "id": "jer-043",
+  "q": "\"O that my head were a spring of water, and my eyes a fountain of\" what?",
+  "a": "Tears",
+  "d": [
+   "Sorrow",
+   "Mercy",
+   "Waters"
+  ],
+  "ref": "Jeremiah 9:1",
+  "book": "Jeremiah",
+  "cat": "sayings",
+  "diff": 2
+ },
+ {
+  "id": "jer-044",
+  "q": "\"If you have raced with foot-runners and they have wearied you, how will you compete with\" what?",
+  "a": "Horses",
+  "d": [
+   "Chariots",
+   "Lions",
+   "Eagles"
+  ],
+  "ref": "Jeremiah 12:5",
+  "book": "Jeremiah",
+  "cat": "sayings",
+  "diff": 3
+ },
+ {
+  "id": "jer-045",
+  "q": "\"Can Ethiopians change their skin or\" which animals \"their spots?\"",
+  "a": "Leopards",
+  "d": [
+   "Lions",
+   "Jackals",
+   "Hyenas"
+  ],
+  "ref": "Jeremiah 13:23",
+  "book": "Jeremiah",
+  "cat": "objects",
+  "diff": 1
+ },
+ {
+  "id": "jer-046",
+  "q": "In Jeremiah 15, which two men does the Lord say could stand before him without turning his heart toward this people?",
+  "a": "Moses and Samuel",
+  "d": [
+   "Moses and Aaron",
+   "Abraham and Moses",
+   "Samuel and David"
+  ],
+  "ref": "Jeremiah 15:1",
+  "book": "Jeremiah",
+  "cat": "people",
+  "diff": 3
+ },
+ {
+  "id": "jer-047",
+  "q": "In Jeremiah 16, what did the Lord forbid Jeremiah to take in that place?",
+  "a": "A wife",
+  "d": [
+   "A field",
+   "A servant",
+   "A vow"
+  ],
+  "ref": "Jeremiah 16:2",
+  "book": "Jeremiah",
+  "cat": "events",
+  "diff": 3
+ },
+ {
+  "id": "jer-048",
+  "q": "Jeremiah said the word became in his heart like a burning fire shut up where?",
+  "a": "In his bones",
+  "d": [
+   "In his chest",
+   "In his mouth",
+   "In his belly"
+  ],
+  "ref": "Jeremiah 20:9",
+  "book": "Jeremiah",
+  "cat": "sayings",
+  "diff": 2
+ },
+ {
+  "id": "jer-049",
+  "q": "By what name does Jeremiah 22 call the son of Josiah who succeeded his father and went away, never to return?",
+  "a": "Shallum",
+  "d": [
+   "Coniah",
+   "Eliakim",
+   "Mattaniah"
+  ],
+  "ref": "Jeremiah 22:11",
+  "book": "Jeremiah",
+  "cat": "people",
+  "diff": 4
+ },
+ {
+  "id": "jer-050",
+  "q": "Which king did Jeremiah say would be buried with the burial of a donkey?",
+  "a": "Jehoiakim",
+  "d": [
+   "Zedekiah",
+   "Jehoiachin",
+   "Jehoahaz"
+  ],
+  "ref": "Jeremiah 22:18-19",
+  "book": "Jeremiah",
+  "cat": "people",
+  "diff": 3
+ },
+ {
+  "id": "jer-051",
+  "q": "By what name will the righteous Branch raised up for David be called, in Jeremiah 23?",
+  "a": "\"The Lord is our righteousness\"",
+  "d": [
+   "\"The Lord is our banner\"",
+   "\"The Lord will provide\"",
+   "\"The Lord is our peace\""
+  ],
+  "ref": "Jeremiah 23:5-6",
+  "book": "Jeremiah",
+  "cat": "sayings",
+  "diff": 3
+ },
+ {
+  "id": "jer-052",
+  "q": "In Jeremiah 23, the Lord's word is like fire and like what tool that breaks a rock in pieces?",
+  "a": "A hammer",
+  "d": [
+   "An ax",
+   "A chisel",
+   "A pick"
+  ],
+  "ref": "Jeremiah 23:29",
+  "book": "Jeremiah",
+  "cat": "objects",
+  "diff": 2
+ },
+ {
+  "id": "jer-053",
+  "q": "In the vision of the fig baskets, whom do the good figs represent?",
+  "a": "The exiles from Judah",
+  "d": [
+   "Those left in Jerusalem",
+   "Those settled in Egypt",
+   "Zedekiah and his officials"
+  ],
+  "ref": "Jeremiah 24:5",
+  "book": "Jeremiah",
+  "cat": "events",
+  "diff": 3
+ },
+ {
+  "id": "jer-054",
+  "q": "Which prophet from Kiriath-jearim fled to Egypt but was brought back and killed by King Jehoiakim?",
+  "a": "Uriah",
+  "d": [
+   "Hananiah",
+   "Zechariah",
+   "Azariah"
+  ],
+  "ref": "Jeremiah 26:20-23",
+  "book": "Jeremiah",
+  "cat": "people",
+  "diff": 4
+ },
+ {
+  "id": "jer-055",
+  "q": "In which prophetic book does the Lord say, \"I have loved you with an everlasting love\"?",
+  "a": "Jeremiah",
+  "d": [
+   "Isaiah",
+   "Hosea",
+   "Ezekiel"
+  ],
+  "ref": "Jeremiah 31:3",
+  "book": "Jeremiah",
+  "cat": "structure",
+  "diff": 2
+ },
+ {
+  "id": "jer-056",
+  "q": "In what were Jeremiah's deeds of purchase to be put so that they would last a long time?",
+  "a": "An earthenware jar",
+  "d": [
+   "A cedar chest",
+   "A bronze box",
+   "A leather bag"
+  ],
+  "ref": "Jeremiah 32:14",
+  "book": "Jeremiah",
+  "cat": "objects",
+  "diff": 3
+ },
+ {
+  "id": "jer-057",
+  "q": "Besides Lachish, which fortified city of Judah was still holding out when the king of Babylon fought against Jerusalem?",
+  "a": "Azekah",
+  "d": [
+   "Libnah",
+   "Mareshah",
+   "Beth-shemesh"
+  ],
+  "ref": "Jeremiah 34:7",
+  "book": "Jeremiah",
+  "cat": "places",
+  "diff": 4
+ },
+ {
+  "id": "jer-058",
+  "q": "Which king of Judah made a covenant with the people of Jerusalem to free their Hebrew slaves, who were afterward taken back?",
+  "a": "Zedekiah",
+  "d": [
+   "Josiah",
+   "Jehoiakim",
+   "Hezekiah"
+  ],
+  "ref": "Jeremiah 34:8-11",
+  "book": "Jeremiah",
+  "cat": "events",
+  "diff": 3
+ },
+ {
+  "id": "jer-059",
+  "q": "In whose chamber in the house of the Lord did Baruch read the scroll in the hearing of all the people?",
+  "a": "Gemariah",
+  "d": [
+   "Elishama",
+   "Delaiah",
+   "Elnathan"
+  ],
+  "ref": "Jeremiah 36:10",
+  "book": "Jeremiah",
+  "cat": "people",
+  "diff": 4,
+  "note": "Gemariah was a son of Shaphan the secretary; the chamber was in the upper court."
+ },
+ {
+  "id": "jer-060",
+  "q": "What was Jeremiah given each day in the court of the guard until the city's supply ran out?",
+  "a": "A loaf of bread",
+  "d": [
+   "A cake of figs",
+   "A measure of barley",
+   "A jar of oil"
+  ],
+  "ref": "Jeremiah 37:21",
+  "book": "Jeremiah",
+  "cat": "objects",
+  "diff": 3
+ },
+ {
+  "id": "jer-061",
+  "q": "In which year of Zedekiah was a breach made in the wall of Jerusalem?",
+  "a": "Eleventh",
+  "d": [
+   "Ninth",
+   "Tenth",
+   "Twelfth"
+  ],
+  "ref": "Jeremiah 39:2",
+  "book": "Jeremiah",
+  "cat": "numbers",
+  "diff": 3,
+  "note": "The siege had begun in his ninth year."
+ },
+ {
+  "id": "jer-062",
+  "q": "In the plains of which city did the Chaldean army overtake the fleeing Zedekiah?",
+  "a": "Jericho",
+  "d": [
+   "Gilgal",
+   "Bethel",
+   "Hebron"
+  ],
+  "ref": "Jeremiah 39:5",
+  "book": "Jeremiah",
+  "cat": "places",
+  "diff": 2
+ },
+ {
+  "id": "jer-063",
+  "q": "Which king of the Ammonites was behind the plot against Gedaliah's life?",
+  "a": "Baalis",
+  "d": [
+   "Nahash",
+   "Hanun",
+   "Shobi"
+  ],
+  "ref": "Jeremiah 40:14",
+  "book": "Jeremiah",
+  "cat": "people",
+  "diff": 4
+ },
+ {
+  "id": "jer-064",
+  "q": "After the remnant asked Jeremiah to pray about where they should go, how many days passed before the word of the Lord came to him?",
+  "a": "Ten",
+  "d": [
+   "Three",
+   "Seven",
+   "Forty"
+  ],
+  "ref": "Jeremiah 42:7",
+  "book": "Jeremiah",
+  "cat": "numbers",
+  "diff": 4
+ },
+ {
+  "id": "jer-065",
+  "q": "Which Pharaoh did Jeremiah say would be given into the hands of his enemies, just as Zedekiah had been?",
+  "a": "Hophra",
+  "d": [
+   "Neco",
+   "Shishak",
+   "Tirhakah"
+  ],
+  "ref": "Jeremiah 44:30",
+  "book": "Jeremiah",
+  "cat": "people",
+  "diff": 4
+ },
+ {
+  "id": "jer-066",
+  "q": "At which city by the river Euphrates did Nebuchadrezzar defeat the army of Egypt in the fourth year of Jehoiakim?",
+  "a": "Carchemish",
+  "d": [
+   "Megiddo",
+   "Riblah",
+   "Haran"
+  ],
+  "ref": "Jeremiah 46:2",
+  "book": "Jeremiah",
+  "cat": "places",
+  "diff": 3
+ },
+ {
+  "id": "jer-067",
+  "q": "Which god of Moab does Jeremiah 48 say shall go out into exile with his priests and attendants?",
+  "a": "Chemosh",
+  "d": [
+   "Dagon",
+   "Baal-zebub",
+   "Nisroch"
+  ],
+  "ref": "Jeremiah 48:7",
+  "book": "Jeremiah",
+  "cat": "law-worship",
+  "diff": 3
+ },
+ {
+  "id": "jer-068",
+  "q": "Whom did Jeremiah tell to read his scroll about Babylon, tie a stone to it and throw it into the Euphrates?",
+  "a": "Seraiah",
+  "d": [
+   "Baruch",
+   "Gedaliah",
+   "Elasah"
+  ],
+  "ref": "Jeremiah 51:59-64",
+  "book": "Jeremiah",
+  "cat": "people",
+  "diff": 4,
+  "note": "Seraiah son of Neriah was the quartermaster who went with Zedekiah to Babylon."
+ },
+ {
+  "id": "jer-069",
+  "q": "In which year of his exile was King Jehoiachin brought out of prison?",
+  "a": "Thirty-seventh",
+  "d": [
+   "Twenty-fifth",
+   "Thirtieth",
+   "Fortieth"
+  ],
+  "ref": "Jeremiah 52:31",
+  "book": "Jeremiah",
+  "cat": "numbers",
+  "diff": 4
+ },
+ {
+  "id": "lam-009",
+  "q": "The book of Lamentations mourns the downfall of which city?",
+  "a": "Jerusalem",
+  "d": [
+   "Samaria",
+   "Babylon",
+   "Nineveh"
+  ],
+  "ref": "Lamentations 1:7-8",
+  "book": "Lamentations",
+  "cat": "places",
+  "diff": 1
+ },
+ {
+  "id": "lam-010",
+  "q": "With what word do chapters 1, 2 and 4 of Lamentations each begin?",
+  "a": "\"How\"",
+  "d": [
+   "\"Woe\"",
+   "\"Alas\"",
+   "\"Remember\""
+  ],
+  "ref": "Lamentations 1:1; 2:1; 4:1",
+  "book": "Lamentations",
+  "cat": "structure",
+  "diff": 3,
+  "note": "Chapter 5 begins with \"Remember\"."
+ },
+ {
+  "id": "lam-011",
+  "q": "\"Is it nothing to you, all you who pass by?\" The speaker asks them to look and see if there is any what like hers?",
+  "a": "Sorrow",
+  "d": [
+   "Shame",
+   "Ruin",
+   "Wound"
+  ],
+  "ref": "Lamentations 1:12",
+  "book": "Lamentations",
+  "cat": "sayings",
+  "diff": 3
+ },
+ {
+  "id": "lam-012",
+  "q": "In the acrostic of Lamentations 3, how many consecutive verses begin with each letter of the Hebrew alphabet?",
+  "a": "Three",
+  "d": [
+   "One",
+   "Two",
+   "Four"
+  ],
+  "ref": "Lamentations 3:1-3",
+  "book": "Lamentations",
+  "cat": "numbers",
+  "diff": 4
+ },
+ {
+  "id": "lam-013",
+  "q": "\"The Lord is my\" what, \"says my soul, therefore I will hope in him\"?",
+  "a": "Portion",
+  "d": [
+   "Shepherd",
+   "Rock",
+   "Refuge"
+  ],
+  "ref": "Lamentations 3:24",
+  "book": "Lamentations",
+  "cat": "sayings",
+  "diff": 2
+ },
+ {
+  "id": "lam-014",
+  "q": "According to Lamentations 3, \"It is good for one to bear\" what \"in youth\"?",
+  "a": "The yoke",
+  "d": [
+   "The rod",
+   "The burden",
+   "The cup"
+  ],
+  "ref": "Lamentations 3:27",
+  "book": "Lamentations",
+  "cat": "sayings",
+  "diff": 2
+ },
+ {
+  "id": "lam-015",
+  "q": "In Lamentations 4, the poet's people have become cruel like which birds in the wilderness?",
+  "a": "Ostriches",
+  "d": [
+   "Vultures",
+   "Ravens",
+   "Owls"
+  ],
+  "ref": "Lamentations 4:3",
+  "book": "Lamentations",
+  "cat": "objects",
+  "diff": 4
+ },
+ {
+  "id": "lam-016",
+  "q": "Lamentations 4 says the chastisement of the poet's people has been greater than the punishment of which city, overthrown in a moment?",
+  "a": "Sodom",
+  "d": [
+   "Nineveh",
+   "Jericho",
+   "Shiloh"
+  ],
+  "ref": "Lamentations 4:6",
+  "book": "Lamentations",
+  "cat": "places",
+  "diff": 3
+ },
+ {
+  "id": "eze-029",
+  "q": "Ezekiel's opening vision is dated to which year of the exile of King Jehoiachin?",
+  "a": "Fifth",
+  "d": [
+   "First",
+   "Seventh",
+   "Tenth"
+  ],
+  "ref": "Ezekiel 1:2",
+  "book": "Ezekiel",
+  "cat": "numbers",
+  "diff": 4
+ },
+ {
+  "id": "eze-030",
+  "q": "In which land was Ezekiel living when the word of the Lord first came to him?",
+  "a": "The land of the Chaldeans",
+  "d": [
+   "The land of Egypt",
+   "The land of Assyria",
+   "The land of the Medes"
+  ],
+  "ref": "Ezekiel 1:3",
+  "book": "Ezekiel",
+  "cat": "places",
+  "diff": 1
+ },
+ {
+  "id": "eze-031",
+  "q": "According to Ezekiel 1:3, what office did Ezekiel hold?",
+  "a": "Priest",
+  "d": [
+   "Scribe",
+   "Elder",
+   "Gatekeeper"
+  ],
+  "ref": "Ezekiel 1:3",
+  "book": "Ezekiel",
+  "cat": "people",
+  "diff": 2
+ },
+ {
+  "id": "eze-032",
+  "q": "In Ezekiel's first vision, what did he see on the earth beside each living creature, built as if one were within another?",
+  "a": "A wheel",
+  "d": [
+   "A throne",
+   "A lamp",
+   "A sword"
+  ],
+  "ref": "Ezekiel 1:15-16",
+  "book": "Ezekiel",
+  "cat": "objects",
+  "diff": 1
+ },
+ {
+  "id": "eze-033",
+  "q": "The Lord told Ezekiel he had made his forehead like the hardest stone, harder than what?",
+  "a": "Flint",
+  "d": [
+   "Iron",
+   "Bronze",
+   "Marble"
+  ],
+  "ref": "Ezekiel 3:9",
+  "book": "Ezekiel",
+  "cat": "objects",
+  "diff": 4
+ },
+ {
+  "id": "eze-034",
+  "q": "For how many days was Ezekiel told to lie on his right side for the house of Judah?",
+  "a": "Forty",
+  "d": [
+   "Seven",
+   "Seventy",
+   "A hundred and fifty"
+  ],
+  "ref": "Ezekiel 4:6",
+  "book": "Ezekiel",
+  "cat": "numbers",
+  "diff": 3
+ },
+ {
+  "id": "eze-035",
+  "q": "What fuel was Ezekiel allowed to use for baking his bread after he protested against human dung?",
+  "a": "Cow's dung",
+  "d": [
+   "Thorn bushes",
+   "Olive wood",
+   "Dry straw"
+  ],
+  "ref": "Ezekiel 4:15",
+  "book": "Ezekiel",
+  "cat": "objects",
+  "diff": 3
+ },
+ {
+  "id": "eze-036",
+  "q": "Into how many parts was Ezekiel to divide the hair he shaved from his head and beard?",
+  "a": "Three",
+  "d": [
+   "Two",
+   "Four",
+   "Seven"
+  ],
+  "ref": "Ezekiel 5:1-2",
+  "book": "Ezekiel",
+  "cat": "numbers",
+  "diff": 3,
+  "note": "A third was burned, a third struck with the sword and a third scattered to the wind."
+ },
+ {
+  "id": "eze-037",
+  "q": "By what was Ezekiel taken hold of when the spirit lifted him up and brought him in visions to Jerusalem?",
+  "a": "A lock of his hair",
+  "d": [
+   "The hem of his robe",
+   "His right hand",
+   "His shoulders"
+  ],
+  "ref": "Ezekiel 8:3",
+  "book": "Ezekiel",
+  "cat": "events",
+  "diff": 3
+ },
+ {
+  "id": "eze-038",
+  "q": "In Ezekiel 9, where was a mark put on those who sighed and groaned over Jerusalem's abominations?",
+  "a": "On their foreheads",
+  "d": [
+   "On their right hands",
+   "On their doorposts",
+   "On their garments"
+  ],
+  "ref": "Ezekiel 9:4",
+  "book": "Ezekiel",
+  "cat": "events",
+  "diff": 2
+ },
+ {
+  "id": "eze-039",
+  "q": "In Ezekiel 10, what did Ezekiel come to know the living creatures were?",
+  "a": "Cherubim",
+  "d": [
+   "Seraphim",
+   "Watchers",
+   "Holy ones"
+  ],
+  "ref": "Ezekiel 10:20",
+  "book": "Ezekiel",
+  "cat": "objects",
+  "diff": 3
+ },
+ {
+  "id": "eze-040",
+  "q": "Which official of the people died while Ezekiel was prophesying in the vision of Ezekiel 11?",
+  "a": "Pelatiah",
+  "d": [
+   "Jaazaniah",
+   "Azzur",
+   "Hananiah"
+  ],
+  "ref": "Ezekiel 11:13",
+  "book": "Ezekiel",
+  "cat": "people",
+  "diff": 4
+ },
+ {
+  "id": "eze-041",
+  "q": "In Ezekiel 12, through what did Ezekiel dig in the people's sight, carrying an exile's baggage?",
+  "a": "The wall",
+  "d": [
+   "The gate",
+   "The roof",
+   "The floor"
+  ],
+  "ref": "Ezekiel 12:5-7",
+  "book": "Ezekiel",
+  "cat": "events",
+  "diff": 3
+ },
+ {
+  "id": "eze-042",
+  "q": "In the riddle of Ezekiel 17, which great bird came to the Lebanon and took the top of the cedar?",
+  "a": "An eagle",
+  "d": [
+   "A vulture",
+   "A raven",
+   "A hawk"
+  ],
+  "ref": "Ezekiel 17:3",
+  "book": "Ezekiel",
+  "cat": "objects",
+  "diff": 3
+ },
+ {
+  "id": "eze-043",
+  "q": "In Ezekiel 21, which organ does the king of Babylon inspect as he uses divination at the fork in the road?",
+  "a": "The liver",
+  "d": [
+   "The heart",
+   "The kidneys",
+   "The gall"
+  ],
+  "ref": "Ezekiel 21:21",
+  "book": "Ezekiel",
+  "cat": "law-worship",
+  "diff": 4,
+  "note": "He also shakes the arrows and consults the teraphim."
+ },
+ {
+  "id": "eze-044",
+  "q": "Ezekiel's oracles against foreign nations begin in chapter 25 with which people?",
+  "a": "The Ammonites",
+  "d": [
+   "The Moabites",
+   "The Edomites",
+   "The Philistines"
+  ],
+  "ref": "Ezekiel 25:1-2",
+  "book": "Ezekiel",
+  "cat": "structure",
+  "diff": 4
+ },
+ {
+  "id": "eze-045",
+  "q": "In Ezekiel 28, the prince of Tyre is told that he is indeed wiser than whom?",
+  "a": "Daniel",
+  "d": [
+   "Solomon",
+   "Joseph",
+   "Job"
+  ],
+  "ref": "Ezekiel 28:3",
+  "book": "Ezekiel",
+  "cat": "people",
+  "diff": 3
+ },
+ {
+  "id": "eze-046",
+  "q": "Which ruler is quoted in Ezekiel 29 as saying, \"My Nile is my own; I made it for myself\"?",
+  "a": "Pharaoh",
+  "d": [
+   "Nebuchadrezzar",
+   "Gog",
+   "The prince of Tyre"
+  ],
+  "ref": "Ezekiel 29:3",
+  "book": "Ezekiel",
+  "cat": "sayings",
+  "diff": 3
+ },
+ {
+  "id": "eze-047",
+  "q": "To which tree does Ezekiel 31 compare Assyria?",
+  "a": "A cedar of Lebanon",
+  "d": [
+   "An oak of Bashan",
+   "A palm of Jericho",
+   "A fig of Samaria"
+  ],
+  "ref": "Ezekiel 31:3",
+  "book": "Ezekiel",
+  "cat": "objects",
+  "diff": 3
+ },
+ {
+  "id": "eze-048",
+  "q": "\"I have no pleasure in the death of\" whom?",
+  "a": "The wicked",
+  "d": [
+   "The proud",
+   "The foolish",
+   "The nations"
+  ],
+  "ref": "Ezekiel 33:11",
+  "book": "Ezekiel",
+  "cat": "sayings",
+  "diff": 2
+ },
+ {
+  "id": "eze-049",
+  "q": "What news did the fugitive from Jerusalem bring to Ezekiel in the twelfth year of the exile?",
+  "a": "The city has fallen",
+  "d": [
+   "The king has died",
+   "The siege has lifted",
+   "The temple is rebuilt"
+  ],
+  "ref": "Ezekiel 33:21",
+  "book": "Ezekiel",
+  "cat": "events",
+  "diff": 2
+ },
+ {
+  "id": "eze-050",
+  "q": "Whom does the Lord name in Ezekiel 34 as the one shepherd he will set over his flock?",
+  "a": "David",
+  "d": [
+   "Moses",
+   "Solomon",
+   "Zerubbabel"
+  ],
+  "ref": "Ezekiel 34:23",
+  "book": "Ezekiel",
+  "cat": "people",
+  "diff": 2
+ },
+ {
+  "id": "eze-051",
+  "q": "What did Ezekiel answer when asked, \"Can these bones live?\"",
+  "a": "\"O Lord God, you know\"",
+  "d": [
+   "\"Surely they shall live\"",
+   "\"They are cut off\"",
+   "\"Speak, and they will\""
+  ],
+  "ref": "Ezekiel 37:3",
+  "book": "Ezekiel",
+  "cat": "sayings",
+  "diff": 2
+ },
+ {
+  "id": "eze-052",
+  "q": "Gog is called the chief prince of Meshech and which other people?",
+  "a": "Tubal",
+  "d": [
+   "Gomer",
+   "Javan",
+   "Togarmah"
+  ],
+  "ref": "Ezekiel 38:2",
+  "book": "Ezekiel",
+  "cat": "people",
+  "diff": 4
+ },
+ {
+  "id": "eze-053",
+  "q": "In Ezekiel 47, people will stand fishing beside the sea from En-gedi to which place?",
+  "a": "En-eglaim",
+  "d": [
+   "En-rogel",
+   "En-dor",
+   "En-gannim"
+  ],
+  "ref": "Ezekiel 47:10",
+  "book": "Ezekiel",
+  "cat": "places",
+  "diff": 4
+ },
+ {
+  "id": "eze-054",
+  "q": "In Ezekiel 47, the fruit of the trees along the river is for food. What are their leaves for?",
+  "a": "Healing",
+  "d": [
+   "Shade",
+   "Fragrance",
+   "Kindling"
+  ],
+  "ref": "Ezekiel 47:12",
+  "book": "Ezekiel",
+  "cat": "objects",
+  "diff": 2
+ },
+ {
+  "id": "eze-055",
+  "q": "Which tribe receives the northernmost portion in the allotment of Ezekiel 48?",
+  "a": "Dan",
+  "d": [
+   "Asher",
+   "Naphtali",
+   "Gad"
+  ],
+  "ref": "Ezekiel 48:1",
+  "book": "Ezekiel",
+  "cat": "places",
+  "diff": 4,
+  "note": "Gad receives the southernmost portion."
+ },
+ {
+  "id": "eze-056",
+  "q": "How many gates does the city have in Ezekiel 48, each named for a tribe of Israel?",
+  "a": "Twelve",
+  "d": [
+   "Four",
+   "Seven",
+   "Ten"
+  ],
+  "ref": "Ezekiel 48:30-34",
+  "book": "Ezekiel",
+  "cat": "numbers",
+  "diff": 2
+ },
+ {
+  "id": "dan-025",
+  "q": "From which tribe were Daniel, Hananiah, Mishael and Azariah?",
+  "a": "Judah",
+  "d": [
+   "Benjamin",
+   "Levi",
+   "Ephraim"
+  ],
+  "ref": "Daniel 1:6",
+  "book": "Daniel",
+  "cat": "people",
+  "diff": 2
+ },
+ {
+  "id": "dan-026",
+  "q": "What food did Daniel ask to be given in place of the royal rations?",
+  "a": "Vegetables",
+  "d": [
+   "Bread",
+   "Fish",
+   "Barley"
+  ],
+  "ref": "Daniel 1:12",
+  "book": "Daniel",
+  "cat": "objects",
+  "diff": 1
+ },
+ {
+  "id": "dan-027",
+  "q": "For how many days did Daniel ask the guard to test him and his companions on their chosen diet?",
+  "a": "Ten",
+  "d": [
+   "Seven",
+   "Thirty",
+   "Forty"
+  ],
+  "ref": "Daniel 1:12-14",
+  "book": "Daniel",
+  "cat": "numbers",
+  "diff": 2
+ },
+ {
+  "id": "dan-028",
+  "q": "In Nebuchadnezzar's dream of the great statue, of what were its feet made?",
+  "a": "Iron and clay",
+  "d": [
+   "Bronze and iron",
+   "Clay and straw",
+   "Iron and stone"
+  ],
+  "ref": "Daniel 2:33",
+  "book": "Daniel",
+  "cat": "objects",
+  "diff": 2
+ },
+ {
+  "id": "dan-029",
+  "q": "In Nebuchadnezzar's dream, what struck the statue on its feet and then became a great mountain?",
+  "a": "A stone",
+  "d": [
+   "A hammer",
+   "A sword",
+   "A star"
+  ],
+  "ref": "Daniel 2:34-35",
+  "book": "Daniel",
+  "cat": "objects",
+  "diff": 2
+ },
+ {
+  "id": "dan-030",
+  "q": "In Nebuchadnezzar's tree dream, how many times were to pass over the one given the mind of an animal?",
+  "a": "Seven",
+  "d": [
+   "Three",
+   "Ten",
+   "Seventy"
+  ],
+  "ref": "Daniel 4:16",
+  "book": "Daniel",
+  "cat": "numbers",
+  "diff": 3
+ },
+ {
+  "id": "dan-031",
+  "q": "How many months after his tree dream was Nebuchadnezzar walking on the palace roof when the sentence fell on him?",
+  "a": "Twelve",
+  "d": [
+   "Three",
+   "Six",
+   "Seven"
+  ],
+  "ref": "Daniel 4:29",
+  "book": "Daniel",
+  "cat": "numbers",
+  "diff": 4
+ },
+ {
+  "id": "dan-032",
+  "q": "When Nebuchadnezzar was driven away from human society, what did he eat like oxen?",
+  "a": "Grass",
+  "d": [
+   "Straw",
+   "Thorns",
+   "Roots"
+  ],
+  "ref": "Daniel 4:33",
+  "book": "Daniel",
+  "cat": "objects",
+  "diff": 1
+ },
+ {
+  "id": "dan-033",
+  "q": "At Belshazzar's feast, what appeared and wrote on the plaster of the palace wall?",
+  "a": "A human hand",
+  "d": [
+   "A flame of fire",
+   "A winged angel",
+   "A beam of light"
+  ],
+  "ref": "Daniel 5:5",
+  "book": "Daniel",
+  "cat": "events",
+  "diff": 1
+ },
+ {
+  "id": "dan-034",
+  "q": "What rank in the kingdom did Belshazzar promise to whoever could read the writing?",
+  "a": "Third",
+  "d": [
+   "Second",
+   "Fifth",
+   "Seventh"
+  ],
+  "ref": "Daniel 5:7",
+  "book": "Daniel",
+  "cat": "numbers",
+  "diff": 2
+ },
+ {
+  "id": "dan-035",
+  "q": "Who reminded Belshazzar that there was a man in his kingdom able to interpret the writing?",
+  "a": "The queen",
+  "d": [
+   "The palace master",
+   "The chief of the magicians",
+   "The captain of the guard"
+  ],
+  "ref": "Daniel 5:10-12",
+  "book": "Daniel",
+  "cat": "people",
+  "diff": 3
+ },
+ {
+  "id": "dan-036",
+  "q": "What happened to Belshazzar on the very night Daniel interpreted the writing?",
+  "a": "He was killed",
+  "d": [
+   "He went mad",
+   "He fled the city",
+   "He was blinded"
+  ],
+  "ref": "Daniel 5:30",
+  "book": "Daniel",
+  "cat": "events",
+  "diff": 2
+ },
+ {
+  "id": "dan-037",
+  "q": "How many satraps did Darius set over his kingdom?",
+  "a": "120",
+  "d": [
+   "70",
+   "127",
+   "300"
+  ],
+  "ref": "Daniel 6:1",
+  "book": "Daniel",
+  "cat": "numbers",
+  "diff": 3
+ },
+ {
+  "id": "dan-038",
+  "q": "For how many days did the interdict signed by Darius forbid prayer to anyone but the king?",
+  "a": "Thirty",
+  "d": [
+   "Seven",
+   "Ten",
+   "Forty"
+  ],
+  "ref": "Daniel 6:7",
+  "book": "Daniel",
+  "cat": "numbers",
+  "diff": 3
+ },
+ {
+  "id": "dan-039",
+  "q": "According to Daniel's words to the king, whom did God send to shut the lions' mouths?",
+  "a": "His angel",
+  "d": [
+   "His prophet",
+   "A deep sleep",
+   "A great wind"
+  ],
+  "ref": "Daniel 6:22",
+  "book": "Daniel",
+  "cat": "events",
+  "diff": 1
+ },
+ {
+  "id": "dan-040",
+  "q": "For how many evenings and mornings does Daniel 8 say the sanctuary will be trampled before it is restored?",
+  "a": "2,300",
+  "d": [
+   "1,260",
+   "1,290",
+   "490"
+  ],
+  "ref": "Daniel 8:14",
+  "book": "Daniel",
+  "cat": "numbers",
+  "diff": 4
+ },
+ {
+  "id": "dan-041",
+  "q": "In the interpretation given in Daniel 8, whose kings do the two horns of the ram represent?",
+  "a": "Media and Persia",
+  "d": [
+   "Babylon and Assyria",
+   "Egypt and Syria",
+   "Elam and Babylon"
+  ],
+  "ref": "Daniel 8:20",
+  "book": "Daniel",
+  "cat": "events",
+  "diff": 3
+ },
+ {
+  "id": "dan-042",
+  "q": "Who was the father of Darius the Mede, according to Daniel 9?",
+  "a": "Ahasuerus",
+  "d": [
+   "Cyrus",
+   "Artaxerxes",
+   "Belshazzar"
+  ],
+  "ref": "Daniel 9:1",
+  "book": "Daniel",
+  "cat": "people",
+  "diff": 4
+ },
+ {
+  "id": "dan-043",
+  "q": "In the word of the Lord to which prophet did Daniel read the number of years for Jerusalem's devastation?",
+  "a": "Jeremiah",
+  "d": [
+   "Isaiah",
+   "Ezekiel",
+   "Micah"
+  ],
+  "ref": "Daniel 9:2",
+  "book": "Daniel",
+  "cat": "people",
+  "diff": 3
+ },
+ {
+  "id": "dan-044",
+  "q": "How many weeks did Gabriel say are decreed for Daniel's people and holy city?",
+  "a": "Seventy",
+  "d": [
+   "Seven",
+   "Forty",
+   "Sixty-two"
+  ],
+  "ref": "Daniel 9:24",
+  "book": "Daniel",
+  "cat": "numbers",
+  "diff": 2
+ },
+ {
+  "id": "dan-045",
+  "q": "On the bank of which great river did Daniel see the man clothed in linen with a belt of gold?",
+  "a": "Tigris",
+  "d": [
+   "Euphrates",
+   "Chebar",
+   "Jordan"
+  ],
+  "ref": "Daniel 10:4-5",
+  "book": "Daniel",
+  "cat": "places",
+  "diff": 3
+ },
+ {
+  "id": "dan-046",
+  "q": "Which chief prince came to help the messenger who had been opposed by the prince of Persia?",
+  "a": "Michael",
+  "d": [
+   "Raphael",
+   "Uriel",
+   "Melchizedek"
+  ],
+  "ref": "Daniel 10:13",
+  "book": "Daniel",
+  "cat": "people",
+  "diff": 2
+ },
+ {
+  "id": "dan-047",
+  "q": "In Daniel 12, those who lead many to righteousness shall shine like what forever and ever?",
+  "a": "The stars",
+  "d": [
+   "The sun",
+   "The moon",
+   "The dawn"
+  ],
+  "ref": "Daniel 12:3",
+  "book": "Daniel",
+  "cat": "sayings",
+  "diff": 3
+ },
+ {
+  "id": "dan-048",
+  "q": "From the time the regular burnt offering is taken away, how many days does Daniel 12 count?",
+  "a": "1,290",
+  "d": [
+   "1,150",
+   "1,260",
+   "2,300"
+  ],
+  "ref": "Daniel 12:11",
+  "book": "Daniel",
+  "cat": "numbers",
+  "diff": 4
+ }
+]

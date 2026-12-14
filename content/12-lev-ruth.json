@@ -1,0 +1,1981 @@
+[
+  {
+    "id": "lev-019",
+    "q": "Complete the command from Leviticus 19: \"You shall be holy, for I the LORD your God am\" what?",
+    "a": "Holy",
+    "d": [
+      "Jealous",
+      "Merciful",
+      "Righteous"
+    ],
+    "ref": "Leviticus 19:2",
+    "book": "Leviticus",
+    "cat": "sayings",
+    "diff": 1
+  },
+  {
+    "id": "lev-020",
+    "q": "Leviticus 23 says work may be done for six days. Which day of the week is a sabbath of complete rest?",
+    "a": "Seventh",
+    "d": [
+      "First",
+      "Sixth",
+      "Eighth"
+    ],
+    "ref": "Leviticus 23:3",
+    "book": "Leviticus",
+    "cat": "law-worship",
+    "diff": 1
+  },
+  {
+    "id": "lev-021",
+    "q": "Which animal does Leviticus 11 call unclean because it has divided hoofs but does not chew the cud?",
+    "a": "Pig",
+    "d": [
+      "Camel",
+      "Hare",
+      "Rock badger"
+    ],
+    "ref": "Leviticus 11:7",
+    "book": "Leviticus",
+    "cat": "objects",
+    "diff": 2,
+    "note": "The other three chew the cud but lack divided hoofs."
+  },
+  {
+    "id": "lev-022",
+    "q": "What was a person with a leprous disease required to cry out?",
+    "a": "\"Unclean, unclean\"",
+    "d": [
+      "\"Have mercy, have mercy\"",
+      "\"Keep away, keep away\"",
+      "\"Woe is me\""
+    ],
+    "ref": "Leviticus 13:45",
+    "book": "Leviticus",
+    "cat": "sayings",
+    "diff": 2
+  },
+  {
+    "id": "lev-023",
+    "q": "According to Leviticus 19, for whom were the edges of the field and the fallen grapes of the vineyard to be left?",
+    "a": "The poor and the alien",
+    "d": [
+      "The priests and the Levites",
+      "The hired laborers",
+      "The elders of the town"
+    ],
+    "ref": "Leviticus 19:9-10",
+    "book": "Leviticus",
+    "cat": "law-worship",
+    "diff": 2
+  },
+  {
+    "id": "lev-024",
+    "q": "Which year was Israel to hallow as the jubilee?",
+    "a": "Fiftieth",
+    "d": [
+      "Seventh",
+      "Fortieth",
+      "Seventieth"
+    ],
+    "ref": "Leviticus 25:10",
+    "book": "Leviticus",
+    "cat": "numbers",
+    "diff": 2
+  },
+  {
+    "id": "lev-025",
+    "q": "After two of Aaron's sons died before the LORD, which two sons were left to serve as priests?",
+    "a": "Eleazar and Ithamar",
+    "d": [
+      "Gershom and Eliezer",
+      "Hophni and Phinehas",
+      "Gershon and Merari"
+    ],
+    "ref": "Leviticus 10:12",
+    "book": "Leviticus",
+    "cat": "people",
+    "diff": 3
+  },
+  {
+    "id": "lev-026",
+    "q": "For how many days were the Israelites to live in booths during the festival of booths?",
+    "a": "Seven",
+    "d": [
+      "Three",
+      "Ten",
+      "Fourteen"
+    ],
+    "ref": "Leviticus 23:42",
+    "book": "Leviticus",
+    "cat": "numbers",
+    "diff": 2
+  },
+  {
+    "id": "lev-027",
+    "q": "On which day of the seventh month was a day of rest to be commemorated with trumpet blasts?",
+    "a": "First",
+    "d": [
+      "Seventh",
+      "Tenth",
+      "Fifteenth"
+    ],
+    "ref": "Leviticus 23:24",
+    "book": "Leviticus",
+    "cat": "law-worship",
+    "diff": 3
+  },
+  {
+    "id": "lev-028",
+    "q": "After childbirth, what could a mother offer if she could not afford a sheep?",
+    "a": "Two turtledoves or pigeons",
+    "d": [
+      "A measure of choice flour",
+      "A male goat kid",
+      "A log of olive oil"
+    ],
+    "ref": "Leviticus 12:8",
+    "book": "Leviticus",
+    "cat": "law-worship",
+    "diff": 3
+  },
+  {
+    "id": "lev-029",
+    "q": "To which god does Leviticus 18 forbid Israel to give any of their offspring?",
+    "a": "Molech",
+    "d": [
+      "Baal",
+      "Chemosh",
+      "Dagon"
+    ],
+    "ref": "Leviticus 18:21",
+    "book": "Leviticus",
+    "cat": "law-worship",
+    "diff": 3
+  },
+  {
+    "id": "lev-030",
+    "q": "What two features must a creature living in the water have to be clean for eating?",
+    "a": "Fins and scales",
+    "d": [
+      "Gills and scales",
+      "Fins and a tail",
+      "Scales and a backbone"
+    ],
+    "ref": "Leviticus 11:9",
+    "book": "Leviticus",
+    "cat": "objects",
+    "diff": 2
+  },
+  {
+    "id": "lev-031",
+    "q": "Leviticus 19 forbids putting a stumbling block in front of whom?",
+    "a": "The blind",
+    "d": [
+      "The deaf",
+      "The lame",
+      "The aged"
+    ],
+    "ref": "Leviticus 19:14",
+    "book": "Leviticus",
+    "cat": "law-worship",
+    "diff": 3,
+    "note": "The same verse forbids reviling the deaf."
+  },
+  {
+    "id": "lev-032",
+    "q": "What did Moses put in the breastpiece when he vested Aaron for his ordination?",
+    "a": "The Urim and Thummim",
+    "d": [
+      "The two onyx stones",
+      "The tablets of the covenant",
+      "The golden bells"
+    ],
+    "ref": "Leviticus 8:8",
+    "book": "Leviticus",
+    "cat": "objects",
+    "diff": 3
+  },
+  {
+    "id": "lev-033",
+    "q": "Of what material were the garments the high priest wore into the holy place on the Day of Atonement?",
+    "a": "Linen",
+    "d": [
+      "Wool",
+      "Goats' hair",
+      "Fine leather"
+    ],
+    "ref": "Leviticus 16:4",
+    "book": "Leviticus",
+    "cat": "objects",
+    "diff": 3
+  },
+  {
+    "id": "lev-034",
+    "q": "Within what period could the seller redeem a dwelling house sold in a walled city?",
+    "a": "One year",
+    "d": [
+      "Seven years",
+      "Thirty days",
+      "Three years"
+    ],
+    "ref": "Leviticus 25:29",
+    "book": "Leviticus",
+    "cat": "law-worship",
+    "diff": 4,
+    "note": "After that the house passed to the buyer for good and was not released in the jubilee."
+  },
+  {
+    "id": "lev-035",
+    "q": "In the curses of Leviticus 26, how many women will bake bread in a single oven?",
+    "a": "Ten",
+    "d": [
+      "Three",
+      "Five",
+      "Seven"
+    ],
+    "ref": "Leviticus 26:26",
+    "book": "Leviticus",
+    "cat": "numbers",
+    "diff": 4
+  },
+  {
+    "id": "lev-036",
+    "q": "In Leviticus 27, what was the set valuation of a man aged twenty to sixty?",
+    "a": "Fifty shekels",
+    "d": [
+      "Thirty shekels",
+      "Twenty shekels",
+      "One hundred shekels"
+    ],
+    "ref": "Leviticus 27:3",
+    "book": "Leviticus",
+    "cat": "numbers",
+    "diff": 4,
+    "note": "A woman of the same age was valued at thirty shekels."
+  },
+  {
+    "id": "num-031",
+    "q": "What animal spoke to Balaam after the angel of the LORD blocked the road?",
+    "a": "Donkey",
+    "d": [
+      "Camel",
+      "Horse",
+      "Ox"
+    ],
+    "ref": "Numbers 22:28",
+    "book": "Numbers",
+    "cat": "objects",
+    "diff": 1
+  },
+  {
+    "id": "num-032",
+    "q": "Which two of the men sent to spy out Canaan urged Israel to go up and take the land?",
+    "a": "Joshua and Caleb",
+    "d": [
+      "Moses and Aaron",
+      "Eldad and Medad",
+      "Nadab and Abihu"
+    ],
+    "ref": "Numbers 14:6-9",
+    "book": "Numbers",
+    "cat": "people",
+    "diff": 1
+  },
+  {
+    "id": "num-033",
+    "q": "After the people refused to enter the land, for how many years did the LORD say they would stay in the wilderness?",
+    "a": "Forty",
+    "d": [
+      "Thirty",
+      "Fifty",
+      "Seventy"
+    ],
+    "ref": "Numbers 14:33-34",
+    "book": "Numbers",
+    "cat": "numbers",
+    "diff": 1
+  },
+  {
+    "id": "num-034",
+    "q": "At Meribah, what did Moses strike twice with his staff so that water came out?",
+    "a": "The rock",
+    "d": [
+      "The ground",
+      "The well",
+      "The riverbed"
+    ],
+    "ref": "Numbers 20:11",
+    "book": "Numbers",
+    "cat": "events",
+    "diff": 1
+  },
+  {
+    "id": "num-035",
+    "q": "Which tribe's camp set out first whenever Israel broke camp?",
+    "a": "Judah",
+    "d": [
+      "Reuben",
+      "Ephraim",
+      "Levi"
+    ],
+    "ref": "Numbers 10:14",
+    "book": "Numbers",
+    "cat": "people",
+    "diff": 3
+  },
+  {
+    "id": "num-036",
+    "q": "Which tribe's camp marched last as the rear guard of all the camps?",
+    "a": "Dan",
+    "d": [
+      "Naphtali",
+      "Asher",
+      "Benjamin"
+    ],
+    "ref": "Numbers 10:25",
+    "book": "Numbers",
+    "cat": "people",
+    "diff": 4
+  },
+  {
+    "id": "num-037",
+    "q": "How many firstborn Israelites exceeded the number of the Levites and had to be redeemed at five shekels each?",
+    "a": "273",
+    "d": [
+      "237",
+      "300",
+      "372"
+    ],
+    "ref": "Numbers 3:46",
+    "book": "Numbers",
+    "cat": "numbers",
+    "diff": 4
+  },
+  {
+    "id": "num-038",
+    "q": "According to Numbers 4, between what ages did Levites do the work of the tent of meeting?",
+    "a": "Thirty to fifty",
+    "d": [
+      "Twenty to fifty",
+      "Twenty to sixty",
+      "Thirty to sixty"
+    ],
+    "ref": "Numbers 4:3",
+    "book": "Numbers",
+    "cat": "numbers",
+    "diff": 3
+  },
+  {
+    "id": "num-039",
+    "q": "In the ordeal of Numbers 5, what did the priest put into the holy water that a wife suspected of unfaithfulness had to drink?",
+    "a": "Dust from the tabernacle floor",
+    "d": [
+      "Ashes from the altar",
+      "Blood of the offering",
+      "Salt from the grain offering"
+    ],
+    "ref": "Numbers 5:17",
+    "book": "Numbers",
+    "cat": "law-worship",
+    "diff": 4
+  },
+  {
+    "id": "num-040",
+    "q": "Besides avoiding grape products and leaving the hair uncut, what were nazirites forbidden to go near?",
+    "a": "A corpse",
+    "d": [
+      "A foreign altar",
+      "A leprous person",
+      "An unclean animal"
+    ],
+    "ref": "Numbers 6:6",
+    "book": "Numbers",
+    "cat": "law-worship",
+    "diff": 3
+  },
+  {
+    "id": "num-041",
+    "q": "In which month could those who were unclean or away on a journey keep a delayed passover?",
+    "a": "Second month",
+    "d": [
+      "Third month",
+      "Seventh month",
+      "Twelfth month"
+    ],
+    "ref": "Numbers 9:10-11",
+    "book": "Numbers",
+    "cat": "law-worship",
+    "diff": 3
+  },
+  {
+    "id": "num-042",
+    "q": "What covered the tabernacle by day and had the appearance of fire by night?",
+    "a": "The cloud",
+    "d": [
+      "The smoke of incense",
+      "The curtain of goats' hair",
+      "A whirlwind"
+    ],
+    "ref": "Numbers 9:15-16",
+    "book": "Numbers",
+    "cat": "objects",
+    "diff": 2
+  },
+  {
+    "id": "num-043",
+    "q": "What name was given to the place where the people who craved meat were buried after the plague?",
+    "a": "Kibroth-hattaavah",
+    "d": [
+      "Taberah",
+      "Hazeroth",
+      "Hormah"
+    ],
+    "ref": "Numbers 11:34",
+    "book": "Numbers",
+    "cat": "places",
+    "diff": 4,
+    "note": "The name means graves of craving."
+  },
+  {
+    "id": "num-044",
+    "q": "How many elders did the LORD tell Moses to gather so that they could share the burden of the people?",
+    "a": "Seventy",
+    "d": [
+      "Twelve",
+      "Forty",
+      "Fifty"
+    ],
+    "ref": "Numbers 11:16",
+    "book": "Numbers",
+    "cat": "numbers",
+    "diff": 2
+  },
+  {
+    "id": "num-045",
+    "q": "Miriam and Aaron spoke against Moses because of the woman he had married. Of what nationality was she?",
+    "a": "Cushite",
+    "d": [
+      "Midianite",
+      "Egyptian",
+      "Moabite"
+    ],
+    "ref": "Numbers 12:1",
+    "book": "Numbers",
+    "cat": "people",
+    "diff": 3
+  },
+  {
+    "id": "num-046",
+    "q": "From which tribe was Joshua son of Nun sent as a spy?",
+    "a": "Ephraim",
+    "d": [
+      "Judah",
+      "Benjamin",
+      "Manasseh"
+    ],
+    "ref": "Numbers 13:8",
+    "book": "Numbers",
+    "cat": "people",
+    "diff": 3
+  },
+  {
+    "id": "num-047",
+    "q": "Which city does Numbers say was built seven years before Zoan in Egypt?",
+    "a": "Hebron",
+    "d": [
+      "Jericho",
+      "Shechem",
+      "Beer-sheba"
+    ],
+    "ref": "Numbers 13:22",
+    "book": "Numbers",
+    "cat": "places",
+    "diff": 4
+  },
+  {
+    "id": "num-048",
+    "q": "The spies said that beside the people of the land they seemed to themselves like what?",
+    "a": "Grasshoppers",
+    "d": [
+      "Ants",
+      "Worms",
+      "Children"
+    ],
+    "ref": "Numbers 13:33",
+    "book": "Numbers",
+    "cat": "sayings",
+    "diff": 2
+  },
+  {
+    "id": "num-049",
+    "q": "What happened to Dathan and Abiram and their households for rebelling against Moses?",
+    "a": "The earth swallowed them",
+    "d": [
+      "Fire consumed them",
+      "They were stoned",
+      "Serpents bit them"
+    ],
+    "ref": "Numbers 16:31-33",
+    "book": "Numbers",
+    "cat": "events",
+    "diff": 2
+  },
+  {
+    "id": "num-050",
+    "q": "How many men offering incense were consumed by fire in Korah's rebellion?",
+    "a": "250",
+    "d": [
+      "70",
+      "120",
+      "300"
+    ],
+    "ref": "Numbers 16:35",
+    "book": "Numbers",
+    "cat": "numbers",
+    "diff": 3
+  },
+  {
+    "id": "num-051",
+    "q": "Which nation's king refused to let Israel pass through his territory by the King's Highway and came out with a large force?",
+    "a": "Edom",
+    "d": [
+      "Moab",
+      "Ammon",
+      "Midian"
+    ],
+    "ref": "Numbers 20:14-21",
+    "book": "Numbers",
+    "cat": "places",
+    "diff": 2
+  },
+  {
+    "id": "num-052",
+    "q": "Which city was the city of King Sihon of the Amorites?",
+    "a": "Heshbon",
+    "d": [
+      "Edrei",
+      "Dibon",
+      "Rabbah"
+    ],
+    "ref": "Numbers 21:26",
+    "book": "Numbers",
+    "cat": "places",
+    "diff": 3
+  },
+  {
+    "id": "num-053",
+    "q": "From which town on the Euphrates was Balaam summoned?",
+    "a": "Pethor",
+    "d": [
+      "Haran",
+      "Carchemish",
+      "Tiphsah"
+    ],
+    "ref": "Numbers 22:5",
+    "book": "Numbers",
+    "cat": "places",
+    "diff": 4
+  },
+  {
+    "id": "num-054",
+    "q": "How many times had Balaam blessed Israel when Balak struck his hands together in anger and sent him home?",
+    "a": "Three",
+    "d": [
+      "Two",
+      "Four",
+      "Seven"
+    ],
+    "ref": "Numbers 24:10",
+    "book": "Numbers",
+    "cat": "numbers",
+    "diff": 3
+  },
+  {
+    "id": "num-055",
+    "q": "What was the total of the second census, taken on the plains of Moab?",
+    "a": "601,730",
+    "d": [
+      "603,550",
+      "598,730",
+      "611,730"
+    ],
+    "ref": "Numbers 26:51",
+    "book": "Numbers",
+    "cat": "numbers",
+    "diff": 4
+  },
+  {
+    "id": "num-056",
+    "q": "How many young bulls were offered on the first day of the festival of booths in Numbers 29?",
+    "a": "Thirteen",
+    "d": [
+      "Seven",
+      "Twelve",
+      "Fourteen"
+    ],
+    "ref": "Numbers 29:13",
+    "book": "Numbers",
+    "cat": "law-worship",
+    "diff": 4,
+    "note": "The number drops by one each day, down to seven on the seventh day."
+  },
+  {
+    "id": "num-057",
+    "q": "Half of which tribe received Gilead and Bashan east of the Jordan?",
+    "a": "Manasseh",
+    "d": [
+      "Ephraim",
+      "Dan",
+      "Naphtali"
+    ],
+    "ref": "Numbers 32:33",
+    "book": "Numbers",
+    "cat": "places",
+    "diff": 2
+  },
+  {
+    "id": "num-058",
+    "q": "Who warned, \"be sure your sin will find you out\"?",
+    "a": "Moses",
+    "d": [
+      "Aaron",
+      "Joshua",
+      "Balaam"
+    ],
+    "ref": "Numbers 32:23",
+    "book": "Numbers",
+    "cat": "sayings",
+    "diff": 3,
+    "note": "He said it to the tribes asking to settle east of the Jordan."
+  },
+  {
+    "id": "num-059",
+    "q": "According to Numbers 33, how old was Aaron when he died?",
+    "a": "123",
+    "d": [
+      "110",
+      "120",
+      "137"
+    ],
+    "ref": "Numbers 33:39",
+    "book": "Numbers",
+    "cat": "numbers",
+    "diff": 4
+  },
+  {
+    "id": "num-060",
+    "q": "The last chapter of Numbers rules that daughters who inherit land must marry within what?",
+    "a": "Their father's tribe",
+    "d": [
+      "The tribe of Levi",
+      "Their mother's clan",
+      "Their own town"
+    ],
+    "ref": "Numbers 36:6",
+    "book": "Numbers",
+    "cat": "law-worship",
+    "diff": 3
+  },
+  {
+    "id": "deu-025",
+    "q": "On how many stone tablets did the LORD write the commandments spoken at the mountain?",
+    "a": "Two",
+    "d": [
+      "One",
+      "Three",
+      "Four"
+    ],
+    "ref": "Deuteronomy 5:22",
+    "book": "Deuteronomy",
+    "cat": "numbers",
+    "diff": 1
+  },
+  {
+    "id": "deu-026",
+    "q": "Moses describes Canaan as a land flowing with milk and what?",
+    "a": "Honey",
+    "d": [
+      "Wine",
+      "Oil",
+      "Water"
+    ],
+    "ref": "Deuteronomy 26:9",
+    "book": "Deuteronomy",
+    "cat": "sayings",
+    "diff": 1
+  },
+  {
+    "id": "deu-027",
+    "q": "At Horeb, Israel cast for themselves an image of what animal?",
+    "a": "Calf",
+    "d": [
+      "Lamb",
+      "Goat",
+      "Serpent"
+    ],
+    "ref": "Deuteronomy 9:16",
+    "book": "Deuteronomy",
+    "cat": "objects",
+    "diff": 1
+  },
+  {
+    "id": "deu-028",
+    "q": "Complete the command: \"You shall love the LORD your God with all your heart, and with all your soul, and with all your\" what?",
+    "a": "Might",
+    "d": [
+      "Mind",
+      "Spirit",
+      "Breath"
+    ],
+    "ref": "Deuteronomy 6:5",
+    "book": "Deuteronomy",
+    "cat": "sayings",
+    "diff": 2,
+    "note": "Some translations read \"strength\" for the same word."
+  },
+  {
+    "id": "deu-029",
+    "q": "Deuteronomy 2 says Israel must not take land from Moab or Ammon because it was given to whose descendants?",
+    "a": "Lot",
+    "d": [
+      "Esau",
+      "Ishmael",
+      "Laban"
+    ],
+    "ref": "Deuteronomy 2:9",
+    "book": "Deuteronomy",
+    "cat": "people",
+    "diff": 3,
+    "note": "Mount Seir, in the same chapter, belongs to the descendants of Esau."
+  },
+  {
+    "id": "deu-030",
+    "q": "By what name did the Sidonians call Mount Hermon?",
+    "a": "Sirion",
+    "d": [
+      "Senir",
+      "Pisgah",
+      "Seir"
+    ],
+    "ref": "Deuteronomy 3:9",
+    "book": "Deuteronomy",
+    "cat": "places",
+    "diff": 4,
+    "note": "The Amorites called it Senir."
+  },
+  {
+    "id": "deu-031",
+    "q": "At which place does Deuteronomy 6 say Israel put the LORD to the test?",
+    "a": "Massah",
+    "d": [
+      "Taberah",
+      "Marah",
+      "Hormah"
+    ],
+    "ref": "Deuteronomy 6:16",
+    "book": "Deuteronomy",
+    "cat": "places",
+    "diff": 3
+  },
+  {
+    "id": "deu-032",
+    "q": "How many nations mightier and more numerous than Israel does Deuteronomy 7 say the LORD will clear away?",
+    "a": "Seven",
+    "d": [
+      "Five",
+      "Six",
+      "Ten"
+    ],
+    "ref": "Deuteronomy 7:1",
+    "book": "Deuteronomy",
+    "cat": "numbers",
+    "diff": 3
+  },
+  {
+    "id": "deu-033",
+    "q": "According to Deuteronomy 10, of what wood did Moses make the ark?",
+    "a": "Acacia",
+    "d": [
+      "Cedar",
+      "Cypress",
+      "Olive"
+    ],
+    "ref": "Deuteronomy 10:3",
+    "book": "Deuteronomy",
+    "cat": "objects",
+    "diff": 2
+  },
+  {
+    "id": "deu-034",
+    "q": "According to Deuteronomy 10, at what place did Aaron die and his son succeed him as priest?",
+    "a": "Moserah",
+    "d": [
+      "Gudgodah",
+      "Jotbathah",
+      "Kadesh"
+    ],
+    "ref": "Deuteronomy 10:6",
+    "book": "Deuteronomy",
+    "cat": "places",
+    "diff": 4
+  },
+  {
+    "id": "deu-035",
+    "q": "On which mountain were the stones to be set up, covered with plaster and inscribed with the law?",
+    "a": "Mount Ebal",
+    "d": [
+      "Mount Gerizim",
+      "Mount Tabor",
+      "Mount Hermon"
+    ],
+    "ref": "Deuteronomy 27:4",
+    "book": "Deuteronomy",
+    "cat": "places",
+    "diff": 3
+  },
+  {
+    "id": "deu-036",
+    "q": "How many curses did the Levites declare in Deuteronomy 27, each answered by the people with \"Amen\"?",
+    "a": "Twelve",
+    "d": [
+      "Seven",
+      "Ten",
+      "Fourteen"
+    ],
+    "ref": "Deuteronomy 27:15-26",
+    "book": "Deuteronomy",
+    "cat": "numbers",
+    "diff": 4
+  },
+  {
+    "id": "deu-037",
+    "q": "How often was the full tithe to be stored in the towns for the Levites, aliens, orphans and widows?",
+    "a": "Every third year",
+    "d": [
+      "Every year",
+      "Every second year",
+      "Every seventh year"
+    ],
+    "ref": "Deuteronomy 14:28-29",
+    "book": "Deuteronomy",
+    "cat": "law-worship",
+    "diff": 3
+  },
+  {
+    "id": "deu-038",
+    "q": "On the evidence of at least how many witnesses could a person be put to death?",
+    "a": "Two",
+    "d": [
+      "One",
+      "Four",
+      "Seven"
+    ],
+    "ref": "Deuteronomy 17:6",
+    "book": "Deuteronomy",
+    "cat": "law-worship",
+    "diff": 2
+  },
+  {
+    "id": "deu-039",
+    "q": "What share of a father's property was owed to his firstborn son?",
+    "a": "A double portion",
+    "d": [
+      "An equal portion",
+      "A half portion",
+      "A tenth portion"
+    ],
+    "ref": "Deuteronomy 21:17",
+    "book": "Deuteronomy",
+    "cat": "law-worship",
+    "diff": 2
+  },
+  {
+    "id": "deu-040",
+    "q": "What does Deuteronomy 22 require a builder to make for the roof of a new house?",
+    "a": "A parapet",
+    "d": [
+      "A drain",
+      "A booth",
+      "A stairway"
+    ],
+    "ref": "Deuteronomy 22:8",
+    "book": "Deuteronomy",
+    "cat": "objects",
+    "diff": 4
+  },
+  {
+    "id": "deu-041",
+    "q": "No Ammonite or Moabite was to be admitted to the assembly of the LORD, even to which generation?",
+    "a": "Tenth",
+    "d": [
+      "Third",
+      "Fourth",
+      "Seventh"
+    ],
+    "ref": "Deuteronomy 23:3",
+    "book": "Deuteronomy",
+    "cat": "law-worship",
+    "diff": 4,
+    "note": "Children of Edomites and Egyptians could be admitted in the third generation."
+  },
+  {
+    "id": "deu-042",
+    "q": "What was a man to write and put in his wife's hand when he sent her out of his house?",
+    "a": "A certificate of divorce",
+    "d": [
+      "A deed of sale",
+      "A letter of release",
+      "A record of her dowry"
+    ],
+    "ref": "Deuteronomy 24:1",
+    "book": "Deuteronomy",
+    "cat": "law-worship",
+    "diff": 2
+  },
+  {
+    "id": "deu-043",
+    "q": "For how long was a newly married man free from going out with the army?",
+    "a": "One year",
+    "d": [
+      "One month",
+      "Seven days",
+      "Three years"
+    ],
+    "ref": "Deuteronomy 24:5",
+    "book": "Deuteronomy",
+    "cat": "law-worship",
+    "diff": 3
+  },
+  {
+    "id": "deu-044",
+    "q": "What was the greatest number of lashes a judge could order for a guilty person?",
+    "a": "Forty",
+    "d": [
+      "Twelve",
+      "Thirty",
+      "Seventy"
+    ],
+    "ref": "Deuteronomy 25:3",
+    "book": "Deuteronomy",
+    "cat": "numbers",
+    "diff": 2
+  },
+  {
+    "id": "deu-045",
+    "q": "In the blessings of Deuteronomy 28, the LORD will make Israel the head and not the what?",
+    "a": "Tail",
+    "d": [
+      "Foot",
+      "Heel",
+      "Hand"
+    ],
+    "ref": "Deuteronomy 28:13",
+    "book": "Deuteronomy",
+    "cat": "sayings",
+    "diff": 2
+  },
+  {
+    "id": "deu-046",
+    "q": "Where did Moses tell the Levites to put the book of the law once he had finished writing it?",
+    "a": "Beside the ark",
+    "d": [
+      "Inside the ark",
+      "Before the altar",
+      "At the tent entrance"
+    ],
+    "ref": "Deuteronomy 31:26",
+    "book": "Deuteronomy",
+    "cat": "objects",
+    "diff": 3
+  },
+  {
+    "id": "deu-047",
+    "q": "Which tribe is blessed last in Moses' blessing of the tribes?",
+    "a": "Asher",
+    "d": [
+      "Dan",
+      "Naphtali",
+      "Gad"
+    ],
+    "ref": "Deuteronomy 33:24",
+    "book": "Deuteronomy",
+    "cat": "structure",
+    "diff": 4
+  },
+  {
+    "id": "deu-048",
+    "q": "For how many days did the Israelites weep for Moses?",
+    "a": "Thirty",
+    "d": [
+      "Seven",
+      "Forty",
+      "Seventy"
+    ],
+    "ref": "Deuteronomy 34:8",
+    "book": "Deuteronomy",
+    "cat": "numbers",
+    "diff": 3
+  },
+  {
+    "id": "jos-027",
+    "q": "Who became Israel's leader after the death of Moses?",
+    "a": "Joshua",
+    "d": [
+      "Caleb",
+      "Eleazar",
+      "Phinehas"
+    ],
+    "ref": "Joshua 1:1-2",
+    "book": "Joshua",
+    "cat": "people",
+    "diff": 1
+  },
+  {
+    "id": "jos-028",
+    "q": "What instruments did seven priests carry before the ark as Israel marched around Jericho?",
+    "a": "Trumpets",
+    "d": [
+      "Lyres",
+      "Cymbals",
+      "Flutes"
+    ],
+    "ref": "Joshua 6:4",
+    "book": "Joshua",
+    "cat": "objects",
+    "diff": 1,
+    "note": "They were trumpets of rams' horns."
+  },
+  {
+    "id": "jos-029",
+    "q": "What was Rahab's occupation?",
+    "a": "Prostitute",
+    "d": [
+      "Midwife",
+      "Weaver",
+      "Servant girl"
+    ],
+    "ref": "Joshua 2:1",
+    "book": "Joshua",
+    "cat": "people",
+    "diff": 2
+  },
+  {
+    "id": "jos-030",
+    "q": "From which place did Joshua secretly send two men to view the land and Jericho?",
+    "a": "Shittim",
+    "d": [
+      "Gilgal",
+      "Kadesh",
+      "Peor"
+    ],
+    "ref": "Joshua 2:1",
+    "book": "Joshua",
+    "cat": "places",
+    "diff": 4
+  },
+  {
+    "id": "jos-031",
+    "q": "How did the two spies get out of Jericho from Rahab's house?",
+    "a": "Down a rope through the window",
+    "d": [
+      "Through a gap in the wall",
+      "Out the gate before it shut",
+      "Hidden in a merchant's cart"
+    ],
+    "ref": "Joshua 2:15",
+    "book": "Joshua",
+    "cat": "events",
+    "diff": 2
+  },
+  {
+    "id": "jos-032",
+    "q": "About how many cubits were the people to keep between themselves and the ark as they followed it to the Jordan?",
+    "a": "Two thousand",
+    "d": [
+      "Five hundred",
+      "One thousand",
+      "Three thousand"
+    ],
+    "ref": "Joshua 3:4",
+    "book": "Joshua",
+    "cat": "numbers",
+    "diff": 4
+  },
+  {
+    "id": "jos-033",
+    "q": "With what did Joshua circumcise the Israelites after they had crossed the Jordan?",
+    "a": "Flint knives",
+    "d": [
+      "Bronze knives",
+      "Iron blades",
+      "Sharpened shells"
+    ],
+    "ref": "Joshua 5:2-3",
+    "book": "Joshua",
+    "cat": "objects",
+    "diff": 3
+  },
+  {
+    "id": "jos-034",
+    "q": "What did the commander of the army of the LORD tell Joshua to remove?",
+    "a": "His sandals",
+    "d": [
+      "His sword",
+      "His armor",
+      "His cloak"
+    ],
+    "ref": "Joshua 5:15",
+    "book": "Joshua",
+    "cat": "events",
+    "diff": 2
+  },
+  {
+    "id": "jos-035",
+    "q": "Joshua's curse said that anyone who rebuilt Jericho would lay its foundation at the cost of whom?",
+    "a": "His firstborn",
+    "d": [
+      "His youngest",
+      "His wife",
+      "His father"
+    ],
+    "ref": "Joshua 6:26",
+    "book": "Joshua",
+    "cat": "sayings",
+    "diff": 3,
+    "note": "The gates would be set up at the cost of his youngest."
+  },
+  {
+    "id": "jos-036",
+    "q": "A beautiful mantle from which land was among the devoted things stolen from the spoil of Jericho?",
+    "a": "Shinar",
+    "d": [
+      "Egypt",
+      "Aram",
+      "Tyre"
+    ],
+    "ref": "Joshua 7:21",
+    "book": "Joshua",
+    "cat": "places",
+    "diff": 4
+  },
+  {
+    "id": "jos-037",
+    "q": "In which valley was the man who took the devoted things stoned?",
+    "a": "Valley of Achor",
+    "d": [
+      "Valley of Eshcol",
+      "Valley of Rephaim",
+      "Valley of Hinnom"
+    ],
+    "ref": "Joshua 7:24-26",
+    "book": "Joshua",
+    "cat": "places",
+    "diff": 3
+  },
+  {
+    "id": "jos-038",
+    "q": "What work were the people who tricked Joshua into a treaty assigned for the congregation and the altar?",
+    "a": "Cutting wood and drawing water",
+    "d": [
+      "Making bricks and mortar",
+      "Tending flocks and herds",
+      "Quarrying and hauling stone"
+    ],
+    "ref": "Joshua 9:27",
+    "book": "Joshua",
+    "cat": "events",
+    "diff": 2
+  },
+  {
+    "id": "jos-039",
+    "q": "What did the LORD throw down from heaven on the Amorites fleeing down the slope of Beth-horon?",
+    "a": "Hailstones",
+    "d": [
+      "Fire and sulfur",
+      "Thick darkness",
+      "Burning coals"
+    ],
+    "ref": "Joshua 10:11",
+    "book": "Joshua",
+    "cat": "events",
+    "diff": 2,
+    "note": "More died from the hailstones than from the sword."
+  },
+  {
+    "id": "jos-040",
+    "q": "Joshua commanded the sun to stand still at Gibeon and the moon in which valley?",
+    "a": "Aijalon",
+    "d": [
+      "Elah",
+      "Jezreel",
+      "Sorek"
+    ],
+    "ref": "Joshua 10:12",
+    "book": "Joshua",
+    "cat": "places",
+    "diff": 3
+  },
+  {
+    "id": "jos-041",
+    "q": "What did Joshua do to the horses of the northern kings after the battle by the waters of Merom?",
+    "a": "Hamstrung them",
+    "d": [
+      "Kept them as spoil",
+      "Gave them to the Levites",
+      "Drove them into the sea"
+    ],
+    "ref": "Joshua 11:9",
+    "book": "Joshua",
+    "cat": "events",
+    "diff": 4,
+    "note": "He also burned their chariots."
+  },
+  {
+    "id": "jos-042",
+    "q": "To which tribe alone did Moses give no inheritance of land?",
+    "a": "Levi",
+    "d": [
+      "Simeon",
+      "Dan",
+      "Benjamin"
+    ],
+    "ref": "Joshua 13:14",
+    "book": "Joshua",
+    "cat": "people",
+    "diff": 2
+  },
+  {
+    "id": "jos-043",
+    "q": "Which city did Joshua give to Caleb as his inheritance?",
+    "a": "Hebron",
+    "d": [
+      "Bethlehem",
+      "Beer-sheba",
+      "Lachish"
+    ],
+    "ref": "Joshua 14:13-14",
+    "book": "Joshua",
+    "cat": "places",
+    "diff": 2
+  },
+  {
+    "id": "jos-044",
+    "q": "According to Joshua 14, what was Hebron formerly called?",
+    "a": "Kiriath-arba",
+    "d": [
+      "Kiriath-jearim",
+      "Kiriath-sepher",
+      "Luz"
+    ],
+    "ref": "Joshua 14:15",
+    "book": "Joshua",
+    "cat": "places",
+    "diff": 3
+  },
+  {
+    "id": "jos-045",
+    "q": "Which inhabitants of Jerusalem could the people of Judah not drive out?",
+    "a": "Jebusites",
+    "d": [
+      "Hivites",
+      "Perizzites",
+      "Girgashites"
+    ],
+    "ref": "Joshua 15:63",
+    "book": "Joshua",
+    "cat": "people",
+    "diff": 2
+  },
+  {
+    "id": "jos-046",
+    "q": "According to Joshua 18, how many tribes had not yet received their inheritance when men were sent out to describe the land?",
+    "a": "Seven",
+    "d": [
+      "Five",
+      "Six",
+      "Nine"
+    ],
+    "ref": "Joshua 18:2",
+    "book": "Joshua",
+    "cat": "numbers",
+    "diff": 4
+  },
+  {
+    "id": "jos-047",
+    "q": "Within which tribe's territory did the tribe of Simeon receive its inheritance?",
+    "a": "Judah",
+    "d": [
+      "Benjamin",
+      "Ephraim",
+      "Dan"
+    ],
+    "ref": "Joshua 19:1",
+    "book": "Joshua",
+    "cat": "places",
+    "diff": 3
+  },
+  {
+    "id": "jos-048",
+    "q": "Which priest led the delegation sent to confront the eastern tribes about the altar they had built by the Jordan?",
+    "a": "Phinehas",
+    "d": [
+      "Eleazar",
+      "Ithamar",
+      "Abiathar"
+    ],
+    "ref": "Joshua 22:13",
+    "book": "Joshua",
+    "cat": "people",
+    "diff": 3
+  },
+  {
+    "id": "jos-049",
+    "q": "In his farewell address, Joshua said that one Israelite puts how many to flight?",
+    "a": "A thousand",
+    "d": [
+      "A hundred",
+      "Five hundred",
+      "Ten thousand"
+    ],
+    "ref": "Joshua 23:10",
+    "book": "Joshua",
+    "cat": "numbers",
+    "diff": 4
+  },
+  {
+    "id": "jos-050",
+    "q": "Joshua's covenant speech names the father of Abraham and Nahor, who lived beyond the Euphrates. Who was he?",
+    "a": "Terah",
+    "d": [
+      "Eber",
+      "Laban",
+      "Haran"
+    ],
+    "ref": "Joshua 24:2",
+    "book": "Joshua",
+    "cat": "people",
+    "diff": 3
+  },
+  {
+    "id": "jos-051",
+    "q": "According to Joshua 24, what did the LORD send ahead of Israel to drive out the two kings of the Amorites?",
+    "a": "The hornet",
+    "d": [
+      "The locust",
+      "The pestilence",
+      "The whirlwind"
+    ],
+    "ref": "Joshua 24:12",
+    "book": "Joshua",
+    "cat": "objects",
+    "diff": 4
+  },
+  {
+    "id": "jos-052",
+    "q": "What did Joshua set up under the oak in the sanctuary of the LORD as a witness against the people?",
+    "a": "A large stone",
+    "d": [
+      "A bronze pillar",
+      "An altar of earth",
+      "A wooden pole"
+    ],
+    "ref": "Joshua 24:26-27",
+    "book": "Joshua",
+    "cat": "objects",
+    "diff": 3
+  },
+  {
+    "id": "jdg-031",
+    "q": "Which woman coaxed Samson into telling her the secret of his strength?",
+    "a": "Delilah",
+    "d": [
+      "Jael",
+      "Bathsheba",
+      "Jezebel"
+    ],
+    "ref": "Judges 16:15-17",
+    "book": "Judges",
+    "cat": "people",
+    "diff": 1
+  },
+  {
+    "id": "jdg-032",
+    "q": "Which judge laid a fleece of wool on the threshing floor to ask God for a sign?",
+    "a": "Gideon",
+    "d": [
+      "Samson",
+      "Jephthah",
+      "Barak"
+    ],
+    "ref": "Judges 6:36-40",
+    "book": "Judges",
+    "cat": "people",
+    "diff": 1
+  },
+  {
+    "id": "jdg-033",
+    "q": "Which prophetess judged Israel, sitting under a palm between Ramah and Bethel?",
+    "a": "Deborah",
+    "d": [
+      "Miriam",
+      "Huldah",
+      "Hannah"
+    ],
+    "ref": "Judges 4:4-5",
+    "book": "Judges",
+    "cat": "people",
+    "diff": 1
+  },
+  {
+    "id": "jdg-034",
+    "q": "What did the Philistines gouge out when they seized Samson?",
+    "a": "His eyes",
+    "d": [
+      "His tongue",
+      "His teeth",
+      "His ears"
+    ],
+    "ref": "Judges 16:21",
+    "book": "Judges",
+    "cat": "events",
+    "diff": 1
+  },
+  {
+    "id": "jdg-035",
+    "q": "According to Judges 1, what was Bethel formerly called?",
+    "a": "Luz",
+    "d": [
+      "Jebus",
+      "Ephrath",
+      "Laish"
+    ],
+    "ref": "Judges 1:23",
+    "book": "Judges",
+    "cat": "places",
+    "diff": 3
+  },
+  {
+    "id": "jdg-036",
+    "q": "Which king of Aram-naharaim did Israel serve for eight years at the start of the time of the judges?",
+    "a": "Cushan-rishathaim",
+    "d": [
+      "Eglon",
+      "Jabin",
+      "Adoni-bezek"
+    ],
+    "ref": "Judges 3:8",
+    "book": "Judges",
+    "cat": "people",
+    "diff": 4
+  },
+  {
+    "id": "jdg-037",
+    "q": "Othniel son of Kenaz belonged to the family of whose younger brother?",
+    "a": "Caleb",
+    "d": [
+      "Joshua",
+      "Phinehas",
+      "Eleazar"
+    ],
+    "ref": "Judges 3:9",
+    "book": "Judges",
+    "cat": "people",
+    "diff": 3
+  },
+  {
+    "id": "jdg-038",
+    "q": "On which mountain did Barak gather ten thousand men before the battle with Sisera?",
+    "a": "Mount Tabor",
+    "d": [
+      "Mount Carmel",
+      "Mount Gilboa",
+      "Mount Hermon"
+    ],
+    "ref": "Judges 4:6",
+    "book": "Judges",
+    "cat": "places",
+    "diff": 3
+  },
+  {
+    "id": "jdg-039",
+    "q": "When Sisera asked for water in the tent where he hid, what was he given to drink instead?",
+    "a": "Milk",
+    "d": [
+      "Wine",
+      "Vinegar",
+      "Honey water"
+    ],
+    "ref": "Judges 4:19",
+    "book": "Judges",
+    "cat": "objects",
+    "diff": 2
+  },
+  {
+    "id": "jdg-040",
+    "q": "In the Song of Deborah, what fought from heaven against Sisera?",
+    "a": "The stars",
+    "d": [
+      "The angels",
+      "The winds",
+      "The clouds"
+    ],
+    "ref": "Judges 5:20",
+    "book": "Judges",
+    "cat": "sayings",
+    "diff": 3
+  },
+  {
+    "id": "jdg-041",
+    "q": "What name did Gideon give to the altar he built at Ophrah?",
+    "a": "The LORD is peace",
+    "d": [
+      "The LORD will provide",
+      "The LORD is my banner",
+      "The LORD is there"
+    ],
+    "ref": "Judges 6:24",
+    "book": "Judges",
+    "cat": "objects",
+    "diff": 4
+  },
+  {
+    "id": "jdg-042",
+    "q": "How many of Gideon's troops went home when the fearful and trembling were told to leave?",
+    "a": "Twenty-two thousand",
+    "d": [
+      "Ten thousand",
+      "Twelve thousand",
+      "Thirty-two thousand"
+    ],
+    "ref": "Judges 7:3",
+    "book": "Judges",
+    "cat": "numbers",
+    "diff": 3,
+    "note": "Ten thousand remained."
+  },
+  {
+    "id": "jdg-043",
+    "q": "In the Midianite's dream that Gideon overheard, what tumbled into the camp and struck the tent?",
+    "a": "A cake of barley bread",
+    "d": [
+      "A great millstone",
+      "A flaming torch",
+      "A broken chariot wheel"
+    ],
+    "ref": "Judges 7:13",
+    "book": "Judges",
+    "cat": "objects",
+    "diff": 3
+  },
+  {
+    "id": "jdg-044",
+    "q": "Besides trumpets, what did Gideon put into the hands of his men, with torches inside?",
+    "a": "Empty jars",
+    "d": [
+      "Wineskins",
+      "Baskets",
+      "Shields"
+    ],
+    "ref": "Judges 7:16",
+    "book": "Judges",
+    "cat": "objects",
+    "diff": 2
+  },
+  {
+    "id": "jdg-045",
+    "q": "Which two kings of Midian did Gideon pursue across the Jordan and kill?",
+    "a": "Zebah and Zalmunna",
+    "d": [
+      "Evi and Rekem",
+      "Sihon and Og",
+      "Hoham and Piram"
+    ],
+    "ref": "Judges 8:5",
+    "book": "Judges",
+    "cat": "people",
+    "diff": 3
+  },
+  {
+    "id": "jdg-046",
+    "q": "The elders of which town did Gideon punish with thorns and briers for refusing his men bread?",
+    "a": "Succoth",
+    "d": [
+      "Penuel",
+      "Shechem",
+      "Ophrah"
+    ],
+    "ref": "Judges 8:16",
+    "book": "Judges",
+    "cat": "places",
+    "diff": 4,
+    "note": "At Penuel he broke down the tower and killed the men of the city."
+  },
+  {
+    "id": "jdg-047",
+    "q": "What did Gideon make from the golden earrings taken as spoil, which became a snare to his family?",
+    "a": "An ephod",
+    "d": [
+      "A golden calf",
+      "A crown",
+      "An altar"
+    ],
+    "ref": "Judges 8:27",
+    "book": "Judges",
+    "cat": "objects",
+    "diff": 3
+  },
+  {
+    "id": "jdg-048",
+    "q": "Which son of Jerubbaal hid and survived when Abimelech killed his brothers on one stone?",
+    "a": "Jotham",
+    "d": [
+      "Jether",
+      "Gaal",
+      "Zebul"
+    ],
+    "ref": "Judges 9:5",
+    "book": "Judges",
+    "cat": "people",
+    "diff": 3
+  },
+  {
+    "id": "jdg-049",
+    "q": "To which land did Jephthah flee from his brothers?",
+    "a": "Tob",
+    "d": [
+      "Geshur",
+      "Uz",
+      "Seir"
+    ],
+    "ref": "Judges 11:3",
+    "book": "Judges",
+    "cat": "places",
+    "diff": 4
+  },
+  {
+    "id": "jdg-050",
+    "q": "Against which people did the elders of Gilead ask Jephthah to be their commander?",
+    "a": "Ammonites",
+    "d": [
+      "Moabites",
+      "Midianites",
+      "Philistines"
+    ],
+    "ref": "Judges 11:5-6",
+    "book": "Judges",
+    "cat": "people",
+    "diff": 2
+  },
+  {
+    "id": "jdg-051",
+    "q": "For how many years did Jephthah judge Israel?",
+    "a": "Six",
+    "d": [
+      "Seven",
+      "Eight",
+      "Ten"
+    ],
+    "ref": "Judges 12:7",
+    "book": "Judges",
+    "cat": "numbers",
+    "diff": 4
+  },
+  {
+    "id": "jdg-052",
+    "q": "Which judge from Bethlehem had thirty sons and thirty daughters?",
+    "a": "Ibzan",
+    "d": [
+      "Elon",
+      "Abdon",
+      "Tola"
+    ],
+    "ref": "Judges 12:8-9",
+    "book": "Judges",
+    "cat": "people",
+    "diff": 4
+  },
+  {
+    "id": "jdg-053",
+    "q": "To which tribe did Samson belong?",
+    "a": "Dan",
+    "d": [
+      "Judah",
+      "Benjamin",
+      "Ephraim"
+    ],
+    "ref": "Judges 13:2",
+    "book": "Judges",
+    "cat": "people",
+    "diff": 2
+  },
+  {
+    "id": "jdg-054",
+    "q": "What animals did Samson tie tail to tail with torches to burn the Philistines' standing grain?",
+    "a": "Foxes",
+    "d": [
+      "Dogs",
+      "Goats",
+      "Wild donkeys"
+    ],
+    "ref": "Judges 15:4",
+    "book": "Judges",
+    "cat": "objects",
+    "diff": 2
+  },
+  {
+    "id": "jdg-055",
+    "q": "What name was given to the spring that God opened for Samson at Lehi?",
+    "a": "En-hakkore",
+    "d": [
+      "En-gedi",
+      "En-rogel",
+      "En-dor"
+    ],
+    "ref": "Judges 15:19",
+    "book": "Judges",
+    "cat": "places",
+    "diff": 4
+  },
+  {
+    "id": "jdg-056",
+    "q": "From which Philistine city did Samson carry off the doors of the gate, posts and all?",
+    "a": "Gaza",
+    "d": [
+      "Ashkelon",
+      "Ashdod",
+      "Ekron"
+    ],
+    "ref": "Judges 16:1-3",
+    "book": "Judges",
+    "cat": "places",
+    "diff": 2
+  },
+  {
+    "id": "jdg-057",
+    "q": "How many men did the Danites send from Zorah and Eshtaol to spy out land to settle?",
+    "a": "Five",
+    "d": [
+      "Two",
+      "Seven",
+      "Twelve"
+    ],
+    "ref": "Judges 18:2",
+    "book": "Judges",
+    "cat": "numbers",
+    "diff": 4
+  },
+  {
+    "id": "jdg-058",
+    "q": "Into how many pieces did the Levite cut his concubine's body to send throughout Israel?",
+    "a": "Twelve",
+    "d": [
+      "Seven",
+      "Ten",
+      "Eleven"
+    ],
+    "ref": "Judges 19:29",
+    "book": "Judges",
+    "cat": "numbers",
+    "diff": 2
+  },
+  {
+    "id": "jdg-059",
+    "q": "How many picked left-handed Benjaminites could sling a stone at a hair and not miss?",
+    "a": "Seven hundred",
+    "d": [
+      "Three hundred",
+      "Six hundred",
+      "One thousand"
+    ],
+    "ref": "Judges 20:16",
+    "book": "Judges",
+    "cat": "numbers",
+    "diff": 4
+  },
+  {
+    "id": "jdg-060",
+    "q": "At which town's yearly festival did the Benjaminites carry off dancing young women as wives?",
+    "a": "Shiloh",
+    "d": [
+      "Bethel",
+      "Mizpah",
+      "Gilgal"
+    ],
+    "ref": "Judges 21:19-21",
+    "book": "Judges",
+    "cat": "places",
+    "diff": 3
+  },
+  {
+    "id": "rut-013",
+    "q": "What did Ruth do in the field of Boaz to get food for herself and Naomi?",
+    "a": "Gleaned grain",
+    "d": [
+      "Drew water",
+      "Tended sheep",
+      "Ground flour"
+    ],
+    "ref": "Ruth 2:2-3",
+    "book": "Ruth",
+    "cat": "events",
+    "diff": 1
+  },
+  {
+    "id": "rut-014",
+    "q": "The book of Ruth opens by setting its story in the days when who ruled?",
+    "a": "The judges",
+    "d": [
+      "The kings",
+      "The priests",
+      "The Philistines"
+    ],
+    "ref": "Ruth 1:1",
+    "book": "Ruth",
+    "cat": "structure",
+    "diff": 2
+  },
+  {
+    "id": "rut-015",
+    "q": "Why did Naomi's family leave Bethlehem for Moab?",
+    "a": "A famine",
+    "d": [
+      "A war",
+      "A plague",
+      "A blood feud"
+    ],
+    "ref": "Ruth 1:1",
+    "book": "Ruth",
+    "cat": "events",
+    "diff": 2
+  },
+  {
+    "id": "rut-016",
+    "q": "Who said, \"I went away full, but the LORD has brought me back empty\"?",
+    "a": "Naomi",
+    "d": [
+      "Ruth",
+      "Orpah",
+      "Hannah"
+    ],
+    "ref": "Ruth 1:21",
+    "book": "Ruth",
+    "cat": "sayings",
+    "diff": 2
+  },
+  {
+    "id": "rut-017",
+    "q": "With what words did Boaz greet his reapers when he came from Bethlehem?",
+    "a": "\"The LORD be with you\"",
+    "d": [
+      "\"The LORD bless you\"",
+      "\"Peace be with you\"",
+      "\"Blessed be the LORD\""
+    ],
+    "ref": "Ruth 2:4",
+    "book": "Ruth",
+    "cat": "sayings",
+    "diff": 3,
+    "note": "The reapers answered, \"The LORD bless you.\""
+  },
+  {
+    "id": "rut-018",
+    "q": "At mealtime Boaz invited Ruth to dip her morsel in what?",
+    "a": "Sour wine",
+    "d": [
+      "Olive oil",
+      "Honey",
+      "Goat's milk"
+    ],
+    "ref": "Ruth 2:14",
+    "book": "Ruth",
+    "cat": "objects",
+    "diff": 4,
+    "note": "Some translations read \"vinegar\"."
+  },
+  {
+    "id": "rut-019",
+    "q": "About how much grain did Ruth beat out at the end of her first day in the field?",
+    "a": "An ephah",
+    "d": [
+      "An omer",
+      "A homer",
+      "A seah"
+    ],
+    "ref": "Ruth 2:17",
+    "book": "Ruth",
+    "cat": "numbers",
+    "diff": 3
+  },
+  {
+    "id": "rut-020",
+    "q": "When Boaz woke at midnight and found Ruth at his feet, what did she ask him to spread over her?",
+    "a": "His cloak",
+    "d": [
+      "His hand",
+      "His shield",
+      "A sheepskin"
+    ],
+    "ref": "Ruth 3:9",
+    "book": "Ruth",
+    "cat": "sayings",
+    "diff": 3
+  },
+  {
+    "id": "rut-021",
+    "q": "How many measures of grain did Boaz pour into Ruth's cloak before she went back to the city?",
+    "a": "Six",
+    "d": [
+      "Three",
+      "Seven",
+      "Ten"
+    ],
+    "ref": "Ruth 3:15",
+    "book": "Ruth",
+    "cat": "numbers",
+    "diff": 4
+  },
+  {
+    "id": "rut-022",
+    "q": "The people at the gate prayed that Ruth would be like which two women who built up the house of Israel?",
+    "a": "Rachel and Leah",
+    "d": [
+      "Sarah and Rebekah",
+      "Sarah and Hagar",
+      "Bilhah and Zilpah"
+    ],
+    "ref": "Ruth 4:11",
+    "book": "Ruth",
+    "cat": "people",
+    "diff": 2
+  },
+  {
+    "id": "rut-023",
+    "q": "The women told Naomi that her daughter-in-law was more to her than how many sons?",
+    "a": "Seven",
+    "d": [
+      "Three",
+      "Ten",
+      "Twelve"
+    ],
+    "ref": "Ruth 4:15",
+    "book": "Ruth",
+    "cat": "numbers",
+    "diff": 2
+  },
+  {
+    "id": "rut-024",
+    "q": "According to the genealogy at the end of Ruth, who was the father of Boaz?",
+    "a": "Salmon",
+    "d": [
+      "Nahshon",
+      "Amminadab",
+      "Hezron"
+    ],
+    "ref": "Ruth 4:21",
+    "book": "Ruth",
+    "cat": "people",
+    "diff": 4
+  }
+]

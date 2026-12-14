@@ -99,6 +99,23 @@ h3.sect{font-size:13px;text-transform:uppercase;letter-spacing:.1em;color:var(--
 .banner.daily{--c:var(--gold);--d:var(--gold-d);--t:#3d2c00}
 .banner.daily .go{color:#8a5d00}
 .banner.road{--c:var(--ok);--d:var(--ok-d)}
+.trihead{display:flex;align-items:baseline;justify-content:space-between;margin:4px 2px 10px}
+.trihead h3{font-size:21px;font-weight:900;margin:0} .trihead span{font-size:12.5px;color:var(--mute);font-weight:900}
+.tri{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}
+.tcard{position:relative;border:0;border-bottom:6px solid var(--d);background:var(--c);color:var(--t,#fff);border-radius:20px;padding:14px 6px 11px;display:flex;flex-direction:column;align-items:center;gap:7px;transition:transform .05s;min-width:0}
+.tcard:active{transform:translateY(4px);border-bottom-width:2px;margin-bottom:4px}
+.tcard.seven{--c:var(--gold);--d:var(--gold-d);--t:#3d2c00} .tcard.four{--c:#9b5de5;--d:#7340b8} .tcard.name{--c:#ec4899;--d:#be2d77}
+.tcard .ti{width:54px;height:54px;border-radius:17px;background:rgba(255,255,255,.28);display:flex;align-items:center;justify-content:center}
+.tcard b{font-size:14.5px;font-weight:900;line-height:1.1;white-space:nowrap}
+.tcard .tgo{background:rgba(255,255,255,.95);color:var(--d);font-weight:900;font-size:12.5px;border-radius:10px;padding:5px 9px;letter-spacing:.03em;white-space:nowrap;text-transform:uppercase}
+.tcard.seven .tgo{color:#8a5d00}
+.tcard .tick{position:absolute;top:7px;right:7px;width:24px;height:24px;border-radius:50%;background:#fff;color:var(--ok-d);display:flex;align-items:center;justify-content:center}
+.trinote{font-size:13px;color:var(--mute);font-weight:800;text-align:center;margin:10px 0 16px}
+.sharebar{display:block;width:100%;margin:11px 0 16px;border:2px solid var(--line);border-bottom-width:5px;background:var(--card);color:var(--pri);font-weight:900;font-size:15px;border-radius:16px;padding:11px}
+.sharebar:active{transform:translateY(3px);border-bottom-width:2px;margin-bottom:19px}
+.clkrow{display:flex;align-items:center;gap:10px;margin-bottom:14px} .clkrow .tbar{flex:1;margin:0}
+.clk{font-size:24px;font-weight:900;min-width:30px;text-align:right;color:var(--gold-d);font-variant-numeric:tabular-nums;line-height:1}
+.sum.intro p{max-width:330px;margin-left:auto;margin-right:auto}
 .modes{display:grid;grid-template-columns:1fr 1fr;gap:11px}
 .mode{text-align:left;background:var(--card);border:2px solid var(--line);border-bottom-width:6px;border-radius:20px;padding:13px 12px 12px;display:block;width:100%;transition:transform .05s}
 .mode:active{transform:translateY(4px);border-bottom-width:2px;margin-bottom:4px}
@@ -311,8 +328,8 @@ textarea{width:100%;min-height:90px;border:2px solid var(--line);border-radius:1
 <body>
 <main id="main"></main>
 <nav id="tabs"></nav>
-<script src="books.js?v=5"></script>
-<script src="data.js?v=5"></script>
-<script src="app.js?v=5"></script>
+<script src="books.js?v=6"></script>
+<script src="data.js?v=6"></script>
+<script src="app.js?v=6"></script>
 </body>
 </html>

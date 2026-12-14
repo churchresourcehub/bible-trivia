@@ -62,3 +62,25 @@ A JSON array of objects, nothing else in the file:
 When done, check the file parses (`node -e "JSON.parse(require('fs').readFileSync(FILE,'utf8'))"`), then reread the
 whole file once as a hostile fact checker and delete or fix anything doubtful. Report only: the count per book and
 per difficulty, and any facts you were unsure about and removed.
+
+## Second and later rounds
+
+When adding to a section that already has a file:
+
+- Read the existing file(s) for your books first. Do not test any fact they already test, even reworded, and do not
+  reuse a question whose answer an existing question's wording gives away.
+- Write to a NEW file; never edit an existing one. Continue each id prefix from the next free number
+  (if `gen-080` is the highest, start at `gen-081`).
+- Go where the first round did not: chapters and figures it skipped, the second half of long books, lists, speeches,
+  genealogies, itineraries, lesser-known laws and oracles.
+- Difficulty mix for added rounds: level 1 about 12% (the bank is short of them: well-known stories asked plainly,
+  still answerable without options), level 2 about 28%, level 3 about 35%, level 4 about 25%.
+
+## Chapter and verse
+
+Never ask for a chapter or verse number (or which psalm) in a level 1 or level 2 question. Such questions are level 3
+or 4 only, and the app hides them from the Beginner and Easy settings. The build enforces this.
+
+## Namesake words
+
+Words in `words.json` are 4 to 7 letters. Nothing longer.

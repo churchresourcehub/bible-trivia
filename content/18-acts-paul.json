@@ -1,0 +1,2259 @@
+[
+ {
+  "id": "act-051",
+  "q": "To whom is the book of Acts addressed?",
+  "a": "Theophilus",
+  "d": [
+   "Timothy",
+   "Titus",
+   "Philemon"
+  ],
+  "ref": "Acts 1:1",
+  "book": "Acts",
+  "cat": "people",
+  "diff": 2
+ },
+ {
+  "id": "act-052",
+  "q": "For how many days did the risen Jesus appear to the apostles before he was taken up?",
+  "a": "Forty",
+  "d": [
+   "Seven",
+   "Fifty",
+   "Thirty"
+  ],
+  "ref": "Acts 1:3",
+  "book": "Acts",
+  "cat": "numbers",
+  "diff": 2
+ },
+ {
+  "id": "act-053",
+  "q": "Complete Jesus's words in Acts 1:8: \"in Jerusalem, in all Judea and ___, and to the ends of the earth.\"",
+  "a": "Samaria",
+  "d": [
+   "Galilee",
+   "Syria",
+   "Idumea"
+  ],
+  "ref": "Acts 1:8",
+  "book": "Acts",
+  "cat": "sayings",
+  "diff": 2
+ },
+ {
+  "id": "act-054",
+  "q": "From which mount did the apostles return to Jerusalem after Jesus was taken up?",
+  "a": "Olivet",
+  "d": [
+   "Zion",
+   "Tabor",
+   "Hermon"
+  ],
+  "ref": "Acts 1:12",
+  "book": "Acts",
+  "cat": "places",
+  "diff": 2,
+  "note": "It is described as a sabbath day's journey from Jerusalem."
+ },
+ {
+  "id": "act-055",
+  "q": "What was the field bought with the reward of Judas's wickedness called in the language of Jerusalem?",
+  "a": "Hakeldama",
+  "d": [
+   "Gabbatha",
+   "Golgotha",
+   "Beth-zatha"
+  ],
+  "ref": "Acts 1:19",
+  "book": "Acts",
+  "cat": "places",
+  "diff": 3,
+  "note": "Acts translates the name as Field of Blood."
+ },
+ {
+  "id": "act-056",
+  "q": "In which chapter of Acts is the coming of the Holy Spirit at Pentecost narrated?",
+  "a": "Chapter 2",
+  "d": [
+   "Chapter 1",
+   "Chapter 3",
+   "Chapter 4"
+  ],
+  "ref": "Acts 2:1-4",
+  "book": "Acts",
+  "cat": "structure",
+  "diff": 1
+ },
+ {
+  "id": "act-057",
+  "q": "What appeared among the believers and rested on each of them on the day of Pentecost?",
+  "a": "Tongues as of fire",
+  "d": [
+   "A dove from heaven",
+   "A pillar of cloud",
+   "A crown of light"
+  ],
+  "ref": "Acts 2:3",
+  "book": "Acts",
+  "cat": "objects",
+  "diff": 1
+ },
+ {
+  "id": "act-058",
+  "q": "Which prophet did Peter quote at Pentecost about God's Spirit being poured out on all flesh?",
+  "a": "Joel",
+  "d": [
+   "Isaiah",
+   "Ezekiel",
+   "Jeremiah"
+  ],
+  "ref": "Acts 2:16-17",
+  "book": "Acts",
+  "cat": "people",
+  "diff": 2
+ },
+ {
+  "id": "act-059",
+  "q": "In which part of the temple did the astonished people run together to Peter and John after the lame man was healed?",
+  "a": "Solomon's Portico",
+  "d": [
+   "The Royal Portico",
+   "The Court of Women",
+   "The Court of Israel"
+  ],
+  "ref": "Acts 3:11",
+  "book": "Acts",
+  "cat": "places",
+  "diff": 3
+ },
+ {
+  "id": "act-060",
+  "q": "To about what number did the men who believed come after the arrest of Peter and John?",
+  "a": "About five thousand",
+  "d": [
+   "About three thousand",
+   "About seven thousand",
+   "About ten thousand"
+  ],
+  "ref": "Acts 4:4",
+  "book": "Acts",
+  "cat": "numbers",
+  "diff": 3
+ },
+ {
+  "id": "act-061",
+  "q": "What was the name of the wife of Ananias, who fell dead after lying about the price of their land?",
+  "a": "Sapphira",
+  "d": [
+   "Priscilla",
+   "Drusilla",
+   "Damaris"
+  ],
+  "ref": "Acts 5:1-10",
+  "book": "Acts",
+  "cat": "people",
+  "diff": 1
+ },
+ {
+  "id": "act-062",
+  "q": "About how many men joined Theudas before he was killed, according to Gamaliel's speech?",
+  "a": "About four hundred",
+  "d": [
+   "About two hundred",
+   "About six hundred",
+   "About four thousand"
+  ],
+  "ref": "Acts 5:36",
+  "book": "Acts",
+  "cat": "numbers",
+  "diff": 4,
+  "note": "Gamaliel also cites Judas the Galilean, who rose up at the time of the census."
+ },
+ {
+  "id": "act-063",
+  "q": "According to Stephen's speech, where was Abraham when the God of glory appeared to him, before he lived in Haran?",
+  "a": "Mesopotamia",
+  "d": [
+   "Egypt",
+   "Canaan",
+   "Shechem"
+  ],
+  "ref": "Acts 7:2",
+  "book": "Acts",
+  "cat": "places",
+  "diff": 4
+ },
+ {
+  "id": "act-064",
+  "q": "At the feet of which young man did the witnesses lay their coats when Stephen was stoned?",
+  "a": "Saul",
+  "d": [
+   "Barnabas",
+   "Philip",
+   "John Mark"
+  ],
+  "ref": "Acts 7:58",
+  "book": "Acts",
+  "cat": "people",
+  "diff": 1
+ },
+ {
+  "id": "act-065",
+  "q": "Which prophet was the Ethiopian eunuch reading in his chariot when Philip joined him?",
+  "a": "Isaiah",
+  "d": [
+   "Jeremiah",
+   "Ezekiel",
+   "Daniel"
+  ],
+  "ref": "Acts 8:28",
+  "book": "Acts",
+  "cat": "objects",
+  "diff": 1
+ },
+ {
+  "id": "act-066",
+  "q": "At which town did Philip find himself after the Spirit of the Lord snatched him away from the eunuch?",
+  "a": "Azotus",
+  "d": [
+   "Joppa",
+   "Lydda",
+   "Caesarea"
+  ],
+  "ref": "Acts 8:40",
+  "book": "Acts",
+  "cat": "places",
+  "diff": 3,
+  "note": "From there he proclaimed the good news in all the towns until he came to Caesarea."
+ },
+ {
+  "id": "act-067",
+  "q": "For how many days was Saul without sight in Damascus, neither eating nor drinking?",
+  "a": "Three",
+  "d": [
+   "Seven",
+   "Two",
+   "Forty"
+  ],
+  "ref": "Acts 9:9",
+  "book": "Acts",
+  "cat": "numbers",
+  "diff": 2
+ },
+ {
+  "id": "act-068",
+  "q": "How did the disciples get Saul out of Damascus when his enemies were watching the gates?",
+  "a": "Lowered him in a basket",
+  "d": [
+   "Hid him in a wagon",
+   "Dressed him as a soldier",
+   "Led him through a tunnel"
+  ],
+  "ref": "Acts 9:25",
+  "book": "Acts",
+  "cat": "events",
+  "diff": 2
+ },
+ {
+  "id": "act-069",
+  "q": "Which of the Twelve did King Herod have killed with the sword?",
+  "a": "James, brother of John",
+  "d": [
+   "James son of Alphaeus",
+   "Andrew, brother of Peter",
+   "Philip of Bethsaida"
+  ],
+  "ref": "Acts 12:2",
+  "book": "Acts",
+  "cat": "people",
+  "diff": 2
+ },
+ {
+  "id": "act-070",
+  "q": "How many squads of soldiers did Herod assign to guard Peter in prison?",
+  "a": "Four",
+  "d": [
+   "Two",
+   "Three",
+   "Six"
+  ],
+  "ref": "Acts 12:4",
+  "book": "Acts",
+  "cat": "numbers",
+  "diff": 4
+ },
+ {
+  "id": "act-071",
+  "q": "To whose house did Peter go after the angel brought him out of prison?",
+  "a": "Mary, mother of John Mark",
+  "d": [
+   "Lydia, seller of purple",
+   "Tabitha, also called Dorcas",
+   "Priscilla, wife of Aquila"
+  ],
+  "ref": "Acts 12:12",
+  "book": "Acts",
+  "cat": "people",
+  "diff": 3
+ },
+ {
+  "id": "act-072",
+  "q": "How did King Herod die after the crowd shouted that his was the voice of a god?",
+  "a": "Eaten by worms",
+  "d": [
+   "Struck by lightning",
+   "Killed with the sword",
+   "Poisoned at a feast"
+  ],
+  "ref": "Acts 12:23",
+  "book": "Acts",
+  "cat": "events",
+  "diff": 2
+ },
+ {
+  "id": "act-073",
+  "q": "Which of the prophets and teachers at Antioch is described as a member of the court of Herod the ruler?",
+  "a": "Manaen",
+  "d": [
+   "Lucius",
+   "Simeon",
+   "Barnabas"
+  ],
+  "ref": "Acts 13:1",
+  "book": "Acts",
+  "cat": "people",
+  "diff": 4
+ },
+ {
+  "id": "act-074",
+  "q": "From which port did Barnabas and Saul sail for Cyprus when they were first sent out?",
+  "a": "Seleucia",
+  "d": [
+   "Caesarea",
+   "Attalia",
+   "Troas"
+  ],
+  "ref": "Acts 13:4",
+  "book": "Acts",
+  "cat": "places",
+  "diff": 4
+ },
+ {
+  "id": "act-075",
+  "q": "By what other name is the magician Elymas called in Acts 13?",
+  "a": "Bar-Jesus",
+  "d": [
+   "Barsabbas",
+   "Bartimaeus",
+   "Barabbas"
+  ],
+  "ref": "Acts 13:6-8",
+  "book": "Acts",
+  "cat": "people",
+  "diff": 3
+ },
+ {
+  "id": "act-076",
+  "q": "In which city was Paul stoned and dragged outside, supposed to be dead?",
+  "a": "Lystra",
+  "d": [
+   "Iconium",
+   "Derbe",
+   "Antioch in Pisidia"
+  ],
+  "ref": "Acts 14:19",
+  "book": "Acts",
+  "cat": "places",
+  "diff": 3,
+  "note": "Jews from Antioch and Iconium had won over the crowds."
+ },
+ {
+  "id": "act-077",
+  "q": "What opened the doors of the prison at Philippi while Paul and Silas were praying and singing hymns?",
+  "a": "An earthquake",
+  "d": [
+   "An angel",
+   "A riot",
+   "A flood"
+  ],
+  "ref": "Acts 16:25-26",
+  "book": "Acts",
+  "cat": "events",
+  "diff": 1
+ },
+ {
+  "id": "act-078",
+  "q": "Who asked Paul and Silas, \"Sirs, what must I do to be saved?\"",
+  "a": "The Philippian jailer",
+  "d": [
+   "The Ethiopian eunuch",
+   "Cornelius the centurion",
+   "The proconsul of Cyprus"
+  ],
+  "ref": "Acts 16:30",
+  "book": "Acts",
+  "cat": "sayings",
+  "diff": 1
+ },
+ {
+  "id": "act-079",
+  "q": "On how many sabbath days did Paul argue from the scriptures in the synagogue at Thessalonica?",
+  "a": "Three",
+  "d": [
+   "Two",
+   "Four",
+   "Seven"
+  ],
+  "ref": "Acts 17:2",
+  "book": "Acts",
+  "cat": "numbers",
+  "diff": 4
+ },
+ {
+  "id": "act-080",
+  "q": "What inscription did Paul say he had found on an altar in Athens?",
+  "a": "To an unknown god",
+  "d": [
+   "To the god of all",
+   "To the most high god",
+   "To gods of every land"
+  ],
+  "ref": "Acts 17:23",
+  "book": "Acts",
+  "cat": "sayings",
+  "diff": 2
+ },
+ {
+  "id": "act-081",
+  "q": "Which emperor had ordered all Jews to leave Rome, bringing Aquila and Priscilla to Corinth?",
+  "a": "Claudius",
+  "d": [
+   "Nero",
+   "Tiberius",
+   "Augustus"
+  ],
+  "ref": "Acts 18:2",
+  "book": "Acts",
+  "cat": "people",
+  "diff": 3
+ },
+ {
+  "id": "act-082",
+  "q": "What trade did Paul share with Aquila and Priscilla?",
+  "a": "Tentmaking",
+  "d": [
+   "Fishing",
+   "Carpentry",
+   "Pottery"
+  ],
+  "ref": "Acts 18:3",
+  "book": "Acts",
+  "cat": "objects",
+  "diff": 1
+ },
+ {
+  "id": "act-083",
+  "q": "How long did Paul stay in Corinth teaching the word of God, after the Lord spoke to him in a vision?",
+  "a": "A year and six months",
+  "d": [
+   "Two years and three months",
+   "Three years",
+   "Three months"
+  ],
+  "ref": "Acts 18:11",
+  "book": "Acts",
+  "cat": "numbers",
+  "diff": 4
+ },
+ {
+  "id": "act-084",
+  "q": "In whose lecture hall at Ephesus did Paul argue daily after leaving the synagogue?",
+  "a": "Tyrannus",
+  "d": [
+   "Sceva",
+   "Alexander",
+   "Gaius"
+  ],
+  "ref": "Acts 19:9",
+  "book": "Acts",
+  "cat": "people",
+  "diff": 4
+ },
+ {
+  "id": "act-085",
+  "q": "How many sons of the Jewish high priest Sceva tried to drive out evil spirits by the Jesus whom Paul proclaims?",
+  "a": "Seven",
+  "d": [
+   "Three",
+   "Five",
+   "Twelve"
+  ],
+  "ref": "Acts 19:14",
+  "book": "Acts",
+  "cat": "numbers",
+  "diff": 3
+ },
+ {
+  "id": "act-086",
+  "q": "Which goddess did the crowd in the theater at Ephesus acclaim for about two hours?",
+  "a": "Artemis",
+  "d": [
+   "Athena",
+   "Aphrodite",
+   "Hera"
+  ],
+  "ref": "Acts 19:34",
+  "book": "Acts",
+  "cat": "objects",
+  "diff": 2
+ },
+ {
+  "id": "act-087",
+  "q": "How many unmarried daughters with the gift of prophecy did Philip the evangelist have?",
+  "a": "Four",
+  "d": [
+   "Two",
+   "Three",
+   "Seven"
+  ],
+  "ref": "Acts 21:9",
+  "book": "Acts",
+  "cat": "numbers",
+  "diff": 3
+ },
+ {
+  "id": "act-088",
+  "q": "What did the prophet Agabus take and bind his own feet and hands with at Caesarea?",
+  "a": "Paul's belt",
+  "d": [
+   "Paul's cloak",
+   "A ship's rope",
+   "A soldier's chain"
+  ],
+  "ref": "Acts 21:11",
+  "book": "Acts",
+  "cat": "objects",
+  "diff": 3
+ },
+ {
+  "id": "act-089",
+  "q": "In which city was Paul born?",
+  "a": "Tarsus",
+  "d": [
+   "Damascus",
+   "Antioch",
+   "Jerusalem"
+  ],
+  "ref": "Acts 22:3",
+  "book": "Acts",
+  "cat": "places",
+  "diff": 1,
+  "note": "Tarsus was in Cilicia."
+ },
+ {
+  "id": "act-090",
+  "q": "How did the tribune in Jerusalem say he had obtained his Roman citizenship?",
+  "a": "For a large sum of money",
+  "d": [
+   "By long military service",
+   "By birth to a citizen",
+   "As a gift from the governor"
+  ],
+  "ref": "Acts 22:28",
+  "book": "Acts",
+  "cat": "events",
+  "diff": 3,
+  "note": "Paul answered that he was born a citizen."
+ },
+ {
+  "id": "act-091",
+  "q": "Which high priest ordered those standing near Paul to strike him on the mouth?",
+  "a": "Ananias",
+  "d": [
+   "Caiaphas",
+   "Annas",
+   "Alexander"
+  ],
+  "ref": "Acts 23:2",
+  "book": "Acts",
+  "cat": "people",
+  "diff": 3
+ },
+ {
+  "id": "act-092",
+  "q": "More than how many men bound themselves by an oath not to eat or drink until they had killed Paul?",
+  "a": "Forty",
+  "d": [
+   "Twelve",
+   "Seventy",
+   "One hundred"
+  ],
+  "ref": "Acts 23:12-13",
+  "book": "Acts",
+  "cat": "numbers",
+  "diff": 3
+ },
+ {
+  "id": "act-093",
+  "q": "How many horsemen were in the escort that took Paul away from Jerusalem by night?",
+  "a": "Seventy",
+  "d": [
+   "Forty",
+   "One hundred",
+   "Two hundred"
+  ],
+  "ref": "Acts 23:23",
+  "book": "Acts",
+  "cat": "numbers",
+  "diff": 4,
+  "note": "The escort also had two hundred soldiers and two hundred spearmen."
+ },
+ {
+  "id": "act-094",
+  "q": "What was the name of the wife of the governor Felix, who was Jewish?",
+  "a": "Drusilla",
+  "d": [
+   "Bernice",
+   "Herodias",
+   "Salome"
+  ],
+  "ref": "Acts 24:24",
+  "book": "Acts",
+  "cat": "people",
+  "diff": 3
+ },
+ {
+  "id": "act-095",
+  "q": "To whom did Paul appeal his case when he stood before Festus?",
+  "a": "The emperor",
+  "d": [
+   "The high priest",
+   "King Agrippa",
+   "The senate"
+  ],
+  "ref": "Acts 25:11",
+  "book": "Acts",
+  "cat": "events",
+  "diff": 1
+ },
+ {
+  "id": "act-096",
+  "q": "Which centurion of the Augustan Cohort was given charge of Paul for the voyage to Italy?",
+  "a": "Julius",
+  "d": [
+   "Cornelius",
+   "Claudius",
+   "Justus"
+  ],
+  "ref": "Acts 27:1",
+  "book": "Acts",
+  "cat": "people",
+  "diff": 4
+ },
+ {
+  "id": "act-097",
+  "q": "On which night of drifting across the sea of Adria did the sailors suspect they were nearing land?",
+  "a": "The fourteenth",
+  "d": [
+   "The third",
+   "The seventh",
+   "The tenth"
+  ],
+  "ref": "Acts 27:27",
+  "book": "Acts",
+  "cat": "numbers",
+  "diff": 4
+ },
+ {
+  "id": "act-098",
+  "q": "What was the name of the leading man of the island where Paul was shipwrecked, whose father Paul healed?",
+  "a": "Publius",
+  "d": [
+   "Sergius",
+   "Crispus",
+   "Titius"
+  ],
+  "ref": "Acts 28:7-8",
+  "book": "Acts",
+  "cat": "people",
+  "diff": 3
+ },
+ {
+  "id": "act-099",
+  "q": "Believers from Rome came to meet Paul as far as the Forum of Appius and which other place?",
+  "a": "Three Taverns",
+  "d": [
+   "Fair Havens",
+   "Rhegium",
+   "Syracuse"
+  ],
+  "ref": "Acts 28:15",
+  "book": "Acts",
+  "cat": "places",
+  "diff": 4
+ },
+ {
+  "id": "act-100",
+  "q": "How many chapters does Acts have?",
+  "a": "28",
+  "d": [
+   "24",
+   "26",
+   "30"
+  ],
+  "ref": "Acts 28:31",
+  "book": "Acts",
+  "cat": "structure",
+  "diff": 2
+ },
+ {
+  "id": "rom-017",
+  "q": "According to Romans 4, about how old was Abraham when he considered his own body as good as dead?",
+  "a": "About a hundred",
+  "d": [
+   "About seventy-five",
+   "About eighty-six",
+   "About ninety"
+  ],
+  "ref": "Romans 4:19",
+  "book": "Romans",
+  "cat": "numbers",
+  "diff": 3
+ },
+ {
+  "id": "rom-018",
+  "q": "In the chain of Romans 5:3-4 that begins with suffering, what is the last thing produced?",
+  "a": "Hope",
+  "d": [
+   "Endurance",
+   "Character",
+   "Peace"
+  ],
+  "ref": "Romans 5:3-4",
+  "book": "Romans",
+  "cat": "sayings",
+  "diff": 3,
+  "note": "Suffering produces endurance, endurance produces character, and character produces hope."
+ },
+ {
+  "id": "rom-019",
+  "q": "Which commandment does Paul cite in Romans 7 as the one through which he came to know sin?",
+  "a": "You shall not covet",
+  "d": [
+   "You shall not steal",
+   "You shall not murder",
+   "You shall not bear false witness"
+  ],
+  "ref": "Romans 7:7",
+  "book": "Romans",
+  "cat": "law-worship",
+  "diff": 3
+ },
+ {
+  "id": "rom-020",
+  "q": "Which chapter of Romans contains the cry, \"Wretched man that I am! Who will rescue me from this body of death?\"",
+  "a": "Chapter 7",
+  "d": [
+   "Chapter 5",
+   "Chapter 6",
+   "Chapter 9"
+  ],
+  "ref": "Romans 7:24",
+  "book": "Romans",
+  "cat": "structure",
+  "diff": 2
+ },
+ {
+  "id": "rom-021",
+  "q": "What Aramaic word do those who have received a spirit of adoption cry, according to Romans 8:15?",
+  "a": "Abba",
+  "d": [
+   "Maranatha",
+   "Hosanna",
+   "Rabbouni"
+  ],
+  "ref": "Romans 8:15",
+  "book": "Romans",
+  "cat": "objects",
+  "diff": 2
+ },
+ {
+  "id": "rom-022",
+  "q": "Which letter says that \"all things work together for good for those who love God\"?",
+  "a": "Romans",
+  "d": [
+   "Ephesians",
+   "Philippians",
+   "1 Corinthians"
+  ],
+  "ref": "Romans 8:28",
+  "book": "Romans",
+  "cat": "structure",
+  "diff": 1
+ },
+ {
+  "id": "rom-023",
+  "q": "Complete the quotation in Romans 9: \"I have loved Jacob, but I have hated ___.\"",
+  "a": "Esau",
+  "d": [
+   "Ishmael",
+   "Laban",
+   "Pharaoh"
+  ],
+  "ref": "Romans 9:13",
+  "book": "Romans",
+  "cat": "sayings",
+  "diff": 2
+ },
+ {
+  "id": "rom-024",
+  "q": "In Romans 9, which craftsman does Paul use to picture God's right over what he has made?",
+  "a": "The potter",
+  "d": [
+   "The weaver",
+   "The smith",
+   "The builder"
+  ],
+  "ref": "Romans 9:20-21",
+  "book": "Romans",
+  "cat": "objects",
+  "diff": 2
+ },
+ {
+  "id": "rom-025",
+  "q": "In Romans 11, how many does God say he has kept for himself who have not bowed the knee to Baal?",
+  "a": "Seven thousand",
+  "d": [
+   "Three thousand",
+   "Five thousand",
+   "Seven hundred"
+  ],
+  "ref": "Romans 11:4",
+  "book": "Romans",
+  "cat": "numbers",
+  "diff": 3,
+  "note": "Paul is quoting God's reply to Elijah."
+ },
+ {
+  "id": "rom-026",
+  "q": "Into what kind of tree does Paul say Gentile believers have been grafted like a wild shoot?",
+  "a": "Olive",
+  "d": [
+   "Fig",
+   "Cedar",
+   "Palm"
+  ],
+  "ref": "Romans 11:17",
+  "book": "Romans",
+  "cat": "objects",
+  "diff": 2
+ },
+ {
+  "id": "rom-027",
+  "q": "According to Romans 12, giving food and drink to your enemies will heap what on their heads?",
+  "a": "Burning coals",
+  "d": [
+   "Lasting shame",
+   "Dust and ashes",
+   "Rich blessings"
+  ],
+  "ref": "Romans 12:20",
+  "book": "Romans",
+  "cat": "objects",
+  "diff": 2
+ },
+ {
+  "id": "rom-028",
+  "q": "In Romans 14, what do \"the weak\" eat?",
+  "a": "Only vegetables",
+  "d": [
+   "Only bread",
+   "Only fish",
+   "Only fruit"
+  ],
+  "ref": "Romans 14:2",
+  "book": "Romans",
+  "cat": "objects",
+  "diff": 3
+ },
+ {
+  "id": "rom-029",
+  "q": "Of the church in which place was Phoebe a deacon?",
+  "a": "Cenchreae",
+  "d": [
+   "Corinth",
+   "Philippi",
+   "Ephesus"
+  ],
+  "ref": "Romans 16:1",
+  "book": "Romans",
+  "cat": "places",
+  "diff": 4
+ },
+ {
+  "id": "rom-030",
+  "q": "Which couple does Paul say in Romans 16 \"risked their necks for my life\"?",
+  "a": "Prisca and Aquila",
+  "d": [
+   "Andronicus and Junia",
+   "Philologus and Julia",
+   "Tryphaena and Tryphosa"
+  ],
+  "ref": "Romans 16:3-4",
+  "book": "Romans",
+  "cat": "people",
+  "diff": 3
+ },
+ {
+  "id": "rom-031",
+  "q": "Whose mother does Paul call \"a mother to me also\" in the greetings of Romans 16?",
+  "a": "Rufus",
+  "d": [
+   "Urbanus",
+   "Apelles",
+   "Hermas"
+  ],
+  "ref": "Romans 16:13",
+  "book": "Romans",
+  "cat": "people",
+  "diff": 4
+ },
+ {
+  "id": "rom-032",
+  "q": "What office did Erastus hold, according to the greetings at the end of Romans?",
+  "a": "City treasurer",
+  "d": [
+   "Town clerk",
+   "Synagogue official",
+   "Chief magistrate"
+  ],
+  "ref": "Romans 16:23",
+  "book": "Romans",
+  "cat": "people",
+  "diff": 4
+ },
+ {
+  "id": "1co-017",
+  "q": "Who is named with Paul as co-sender of 1 Corinthians?",
+  "a": "Sosthenes",
+  "d": [
+   "Timothy",
+   "Silvanus",
+   "Titus"
+  ],
+  "ref": "1 Corinthians 1:1",
+  "book": "1 Corinthians",
+  "cat": "people",
+  "diff": 3
+ },
+ {
+  "id": "1co-018",
+  "q": "Whom does Paul name together with Gaius as the only Corinthians he baptized, before recalling one household more?",
+  "a": "Crispus",
+  "d": [
+   "Apollos",
+   "Fortunatus",
+   "Erastus"
+  ],
+  "ref": "1 Corinthians 1:14",
+  "book": "1 Corinthians",
+  "cat": "people",
+  "diff": 3
+ },
+ {
+  "id": "1co-019",
+  "q": "According to 1 Corinthians 1, Jews demand signs and Greeks desire what?",
+  "a": "Wisdom",
+  "d": [
+   "Power",
+   "Eloquence",
+   "Glory"
+  ],
+  "ref": "1 Corinthians 1:22",
+  "book": "1 Corinthians",
+  "cat": "sayings",
+  "diff": 2
+ },
+ {
+  "id": "1co-020",
+  "q": "With what did Paul say he fed the Corinthians, because they were not ready for solid food?",
+  "a": "Milk",
+  "d": [
+   "Honey",
+   "Bread",
+   "Water"
+  ],
+  "ref": "1 Corinthians 3:2",
+  "book": "1 Corinthians",
+  "cat": "objects",
+  "diff": 2
+ },
+ {
+  "id": "1co-021",
+  "q": "What does 1 Corinthians 5 tell the church to clean out so that it may be a new batch?",
+  "a": "The old yeast",
+  "d": [
+   "The old wine",
+   "The old cloth",
+   "The old salt"
+  ],
+  "ref": "1 Corinthians 5:7",
+  "book": "1 Corinthians",
+  "cat": "objects",
+  "diff": 3
+ },
+ {
+  "id": "1co-022",
+  "q": "According to 1 Corinthians 6, your body is a temple of what?",
+  "a": "The Holy Spirit",
+  "d": [
+   "The living God",
+   "The Lord Jesus",
+   "The new covenant"
+  ],
+  "ref": "1 Corinthians 6:19",
+  "book": "1 Corinthians",
+  "cat": "sayings",
+  "diff": 1
+ },
+ {
+  "id": "1co-023",
+  "q": "Which chapter of 1 Corinthians gives Paul's instructions about marriage and the unmarried?",
+  "a": "Chapter 7",
+  "d": [
+   "Chapter 5",
+   "Chapter 9",
+   "Chapter 12"
+  ],
+  "ref": "1 Corinthians 7:1-40",
+  "book": "1 Corinthians",
+  "cat": "structure",
+  "diff": 2
+ },
+ {
+  "id": "1co-024",
+  "q": "Which animal does the law of Moses, quoted in 1 Corinthians 9, forbid muzzling while it treads out the grain?",
+  "a": "An ox",
+  "d": [
+   "A donkey",
+   "A horse",
+   "A mule"
+  ],
+  "ref": "1 Corinthians 9:9",
+  "book": "1 Corinthians",
+  "cat": "law-worship",
+  "diff": 2
+ },
+ {
+  "id": "1co-025",
+  "q": "In 1 Corinthians 9, what perishable prize do athletes exercise self-control to receive?",
+  "a": "A wreath",
+  "d": [
+   "A robe",
+   "A purse",
+   "A palm"
+  ],
+  "ref": "1 Corinthians 9:25",
+  "book": "1 Corinthians",
+  "cat": "objects",
+  "diff": 3
+ },
+ {
+  "id": "1co-026",
+  "q": "According to 1 Corinthians 10, how many Israelites fell in a single day because of sexual immorality?",
+  "a": "Twenty-three thousand",
+  "d": [
+   "Twenty-four thousand",
+   "Fourteen thousand",
+   "Three thousand"
+  ],
+  "ref": "1 Corinthians 10:8",
+  "book": "1 Corinthians",
+  "cat": "numbers",
+  "diff": 4
+ },
+ {
+  "id": "1co-027",
+  "q": "According to 1 Corinthians 11:10, because of whom ought a woman to have a symbol of authority on her head?",
+  "a": "The angels",
+  "d": [
+   "The elders",
+   "The outsiders",
+   "The prophets"
+  ],
+  "ref": "1 Corinthians 11:10",
+  "book": "1 Corinthians",
+  "cat": "sayings",
+  "diff": 4
+ },
+ {
+  "id": "1co-028",
+  "q": "In 1 Corinthians 12:28, after \"first apostles, second prophets,\" who are appointed third?",
+  "a": "Teachers",
+  "d": [
+   "Evangelists",
+   "Pastors",
+   "Elders"
+  ],
+  "ref": "1 Corinthians 12:28",
+  "book": "1 Corinthians",
+  "cat": "structure",
+  "diff": 3
+ },
+ {
+  "id": "1co-029",
+  "q": "Of faith, hope, and love, which does 1 Corinthians 13 call the greatest?",
+  "a": "Love",
+  "d": [
+   "Faith",
+   "Hope",
+   "All three alike"
+  ],
+  "ref": "1 Corinthians 13:13",
+  "book": "1 Corinthians",
+  "cat": "sayings",
+  "diff": 1
+ },
+ {
+  "id": "1co-030",
+  "q": "Who comes last in the list of those to whom the risen Christ appeared in 1 Corinthians 15?",
+  "a": "Paul",
+  "d": [
+   "James",
+   "Thomas",
+   "Stephen"
+  ],
+  "ref": "1 Corinthians 15:8",
+  "book": "1 Corinthians",
+  "cat": "people",
+  "diff": 2,
+  "note": "He describes himself as one untimely born."
+ },
+ {
+  "id": "1co-031",
+  "q": "In which city does Paul say he fought with wild animals?",
+  "a": "Ephesus",
+  "d": [
+   "Corinth",
+   "Philippi",
+   "Rome"
+  ],
+  "ref": "1 Corinthians 15:32",
+  "book": "1 Corinthians",
+  "cat": "places",
+  "diff": 3
+ },
+ {
+  "id": "1co-032",
+  "q": "Which brother did Paul strongly urge to visit Corinth, though he was not at all willing to come at that time?",
+  "a": "Apollos",
+  "d": [
+   "Timothy",
+   "Titus",
+   "Stephanas"
+  ],
+  "ref": "1 Corinthians 16:12",
+  "book": "1 Corinthians",
+  "cat": "people",
+  "diff": 4
+ },
+ {
+  "id": "2co-011",
+  "q": "In which region did Paul experience an affliction so crushing that he despaired of life itself?",
+  "a": "Asia",
+  "d": [
+   "Macedonia",
+   "Achaia",
+   "Galatia"
+  ],
+  "ref": "2 Corinthians 1:8",
+  "book": "2 Corinthians",
+  "cat": "places",
+  "diff": 3
+ },
+ {
+  "id": "2co-012",
+  "q": "Complete the line from 2 Corinthians 3: \"the letter kills, but the Spirit ___.\"",
+  "a": "Gives life",
+  "d": [
+   "Sets free",
+   "Makes new",
+   "Bears witness"
+  ],
+  "ref": "2 Corinthians 3:6",
+  "book": "2 Corinthians",
+  "cat": "sayings",
+  "diff": 2
+ },
+ {
+  "id": "2co-013",
+  "q": "In 2 Corinthians 4, in what kind of vessels do we have this treasure?",
+  "a": "Clay jars",
+  "d": [
+   "Gold bowls",
+   "Wood chests",
+   "Stone urns"
+  ],
+  "ref": "2 Corinthians 4:7",
+  "book": "2 Corinthians",
+  "cat": "objects",
+  "diff": 2
+ },
+ {
+  "id": "2co-014",
+  "q": "Which name for Christ's opposite appears in the questions of 2 Corinthians 6:15?",
+  "a": "Beliar",
+  "d": [
+   "Beelzebul",
+   "Abaddon",
+   "Apollyon"
+  ],
+  "ref": "2 Corinthians 6:15",
+  "book": "2 Corinthians",
+  "cat": "people",
+  "diff": 4
+ },
+ {
+  "id": "2co-015",
+  "q": "According to 2 Corinthians 11, as what does Satan disguise himself?",
+  "a": "An angel of light",
+  "d": [
+   "A prophet of God",
+   "A roaring lion",
+   "A gentle shepherd"
+  ],
+  "ref": "2 Corinthians 11:14",
+  "book": "2 Corinthians",
+  "cat": "sayings",
+  "diff": 2
+ },
+ {
+  "id": "2co-016",
+  "q": "For how long does Paul say he was adrift at sea?",
+  "a": "A night and a day",
+  "d": [
+   "Three days and nights",
+   "Two nights and a day",
+   "Fourteen days"
+  ],
+  "ref": "2 Corinthians 11:25",
+  "book": "2 Corinthians",
+  "cat": "numbers",
+  "diff": 4
+ },
+ {
+  "id": "2co-017",
+  "q": "How many years before writing was the person in Christ caught up to the third heaven, according to 2 Corinthians 12?",
+  "a": "Fourteen",
+  "d": [
+   "Three",
+   "Seven",
+   "Seventeen"
+  ],
+  "ref": "2 Corinthians 12:2",
+  "book": "2 Corinthians",
+  "cat": "numbers",
+  "diff": 4
+ },
+ {
+  "id": "2co-018",
+  "q": "Complete the Lord's reply to Paul in 2 Corinthians 12: \"My grace is ___ for you.\"",
+  "a": "Sufficient",
+  "d": [
+   "Abundant",
+   "Prepared",
+   "Poured out"
+  ],
+  "ref": "2 Corinthians 12:9",
+  "book": "2 Corinthians",
+  "cat": "sayings",
+  "diff": 1
+ },
+ {
+  "id": "2co-019",
+  "q": "The visit Paul announces at the close of 2 Corinthians would be which of his visits to Corinth?",
+  "a": "The third",
+  "d": [
+   "The second",
+   "The fourth",
+   "The fifth"
+  ],
+  "ref": "2 Corinthians 13:1",
+  "book": "2 Corinthians",
+  "cat": "numbers",
+  "diff": 3
+ },
+ {
+  "id": "2co-020",
+  "q": "Which letter ends with the blessing that joins the grace of the Lord Jesus Christ, the love of God, and the communion of the Holy Spirit?",
+  "a": "2 Corinthians",
+  "d": [
+   "1 Corinthians",
+   "Ephesians",
+   "Romans"
+  ],
+  "ref": "2 Corinthians 13:13",
+  "book": "2 Corinthians",
+  "cat": "structure",
+  "diff": 3
+ },
+ {
+  "id": "gal-011",
+  "q": "Which letter of Paul moves straight from its greeting to \"I am astonished that you are so quickly deserting the one who called you\"?",
+  "a": "Galatians",
+  "d": [
+   "2 Corinthians",
+   "Colossians",
+   "1 Corinthians"
+  ],
+  "ref": "Galatians 1:6",
+  "book": "Galatians",
+  "cat": "structure",
+  "diff": 2
+ },
+ {
+  "id": "gal-012",
+  "q": "Into which regions did Paul go after his first visit to Jerusalem, according to Galatians 1?",
+  "a": "Syria and Cilicia",
+  "d": [
+   "Phrygia and Galatia",
+   "Macedonia and Achaia",
+   "Judea and Samaria"
+  ],
+  "ref": "Galatians 1:21",
+  "book": "Galatians",
+  "cat": "places",
+  "diff": 4
+ },
+ {
+  "id": "gal-013",
+  "q": "Who is named with James and Cephas as the acknowledged pillars who gave Paul the right hand of fellowship?",
+  "a": "John",
+  "d": [
+   "Andrew",
+   "Philip",
+   "Matthias"
+  ],
+  "ref": "Galatians 2:9",
+  "book": "Galatians",
+  "cat": "people",
+  "diff": 3
+ },
+ {
+  "id": "gal-014",
+  "q": "Complete Paul's rebuke: \"You foolish Galatians! Who has ___ you?\"",
+  "a": "Bewitched",
+  "d": [
+   "Deceived",
+   "Troubled",
+   "Flattered"
+  ],
+  "ref": "Galatians 3:1",
+  "book": "Galatians",
+  "cat": "sayings",
+  "diff": 2
+ },
+ {
+  "id": "gal-015",
+  "q": "From which book of the law does Galatians 3:13 quote \"Cursed is everyone who hangs on a tree\"?",
+  "a": "Deuteronomy",
+  "d": [
+   "Leviticus",
+   "Exodus",
+   "Numbers"
+  ],
+  "ref": "Galatians 3:13",
+  "book": "Galatians",
+  "cat": "structure",
+  "diff": 3,
+  "note": "The line comes from Deuteronomy 21:23."
+ },
+ {
+  "id": "gal-016",
+  "q": "What does Paul say the Galatians would once have torn out and given to him, had it been possible?",
+  "a": "Their eyes",
+  "d": [
+   "Their hearts",
+   "Their tongues",
+   "Their hair"
+  ],
+  "ref": "Galatians 4:15",
+  "book": "Galatians",
+  "cat": "objects",
+  "diff": 3
+ },
+ {
+  "id": "gal-017",
+  "q": "Which quality is named last in the fruit of the Spirit in Galatians 5?",
+  "a": "Self-control",
+  "d": [
+   "Gentleness",
+   "Faithfulness",
+   "Patience"
+  ],
+  "ref": "Galatians 5:22-23",
+  "book": "Galatians",
+  "cat": "structure",
+  "diff": 3
+ },
+ {
+  "id": "gal-018",
+  "q": "According to Galatians 6:2, bearing one another's burdens fulfills what?",
+  "a": "The law of Christ",
+  "d": [
+   "The royal law",
+   "The law of liberty",
+   "The law of the Spirit"
+  ],
+  "ref": "Galatians 6:2",
+  "book": "Galatians",
+  "cat": "sayings",
+  "diff": 3
+ },
+ {
+  "id": "gal-019",
+  "q": "Complete the line from Galatians 6: \"God is not mocked, for you reap whatever you ___.\"",
+  "a": "Sow",
+  "d": [
+   "Earn",
+   "Give",
+   "Build"
+  ],
+  "ref": "Galatians 6:7",
+  "book": "Galatians",
+  "cat": "sayings",
+  "diff": 1
+ },
+ {
+  "id": "gal-020",
+  "q": "On whom, besides those who follow his rule, does Paul wish peace and mercy in Galatians 6:16?",
+  "a": "The Israel of God",
+  "d": [
+   "The household of faith",
+   "The churches of Galatia",
+   "The saints of Judea"
+  ],
+  "ref": "Galatians 6:16",
+  "book": "Galatians",
+  "cat": "sayings",
+  "diff": 4
+ },
+ {
+  "id": "eph-010",
+  "q": "On whose foundation is the household of God built, with Christ Jesus himself as the cornerstone?",
+  "a": "The apostles and prophets",
+  "d": [
+   "The patriarchs and prophets",
+   "The elders and teachers",
+   "The law and the prophets"
+  ],
+  "ref": "Ephesians 2:20",
+  "book": "Ephesians",
+  "cat": "people",
+  "diff": 3
+ },
+ {
+  "id": "eph-011",
+  "q": "In Ephesians 3:8, Paul calls himself \"the very least of all\" whom?",
+  "a": "The saints",
+  "d": [
+   "The apostles",
+   "The servants",
+   "The prophets"
+  ],
+  "ref": "Ephesians 3:8",
+  "book": "Ephesians",
+  "cat": "sayings",
+  "diff": 3,
+  "note": "In 1 Corinthians 15:9 he calls himself the least of the apostles."
+ },
+ {
+  "id": "eph-012",
+  "q": "Which chapter of Ephesians contains the prayer that begins, \"I bow my knees before the Father\"?",
+  "a": "Chapter 3",
+  "d": [
+   "Chapter 1",
+   "Chapter 4",
+   "Chapter 6"
+  ],
+  "ref": "Ephesians 3:14",
+  "book": "Ephesians",
+  "cat": "structure",
+  "diff": 4
+ },
+ {
+  "id": "eph-013",
+  "q": "In the list of Ephesians 4:11, which gift is named between prophets and pastors?",
+  "a": "Evangelists",
+  "d": [
+   "Teachers",
+   "Apostles",
+   "Healers"
+  ],
+  "ref": "Ephesians 4:11",
+  "book": "Ephesians",
+  "cat": "structure",
+  "diff": 3
+ },
+ {
+  "id": "eph-014",
+  "q": "Complete the line from Ephesians 4: \"do not let the sun go down on your ___.\"",
+  "a": "Anger",
+  "d": [
+   "Sorrow",
+   "Quarrel",
+   "Debts"
+  ],
+  "ref": "Ephesians 4:26",
+  "book": "Ephesians",
+  "cat": "sayings",
+  "diff": 1
+ },
+ {
+  "id": "eph-015",
+  "q": "According to Ephesians 5, husbands are to love their wives just as Christ loved what?",
+  "a": "The church",
+  "d": [
+   "The world",
+   "The Father",
+   "The disciples"
+  ],
+  "ref": "Ephesians 5:25",
+  "book": "Ephesians",
+  "cat": "sayings",
+  "diff": 1
+ },
+ {
+  "id": "eph-016",
+  "q": "With which piece of the armor of God can the flaming arrows of the evil one be quenched?",
+  "a": "The shield of faith",
+  "d": [
+   "The helmet of salvation",
+   "The belt of truth",
+   "The sword of the Spirit"
+  ],
+  "ref": "Ephesians 6:16",
+  "book": "Ephesians",
+  "cat": "objects",
+  "diff": 2
+ },
+ {
+  "id": "eph-017",
+  "q": "In Ephesians 6:20, Paul calls himself an ambassador in what?",
+  "a": "Chains",
+  "d": [
+   "Exile",
+   "Weakness",
+   "Tears"
+  ],
+  "ref": "Ephesians 6:20",
+  "book": "Ephesians",
+  "cat": "sayings",
+  "diff": 4
+ },
+ {
+  "id": "eph-018",
+  "q": "How many chapters does Ephesians have?",
+  "a": "Six",
+  "d": [
+   "Four",
+   "Five",
+   "Seven"
+  ],
+  "ref": "Ephesians 6:24",
+  "book": "Ephesians",
+  "cat": "structure",
+  "diff": 2
+ },
+ {
+  "id": "php-010",
+  "q": "Which two groups of officers are greeted along with the saints at the opening of Philippians?",
+  "a": "Bishops and deacons",
+  "d": [
+   "Elders and deacons",
+   "Prophets and teachers",
+   "Apostles and elders"
+  ],
+  "ref": "Philippians 1:1",
+  "book": "Philippians",
+  "cat": "people",
+  "diff": 3
+ },
+ {
+  "id": "php-011",
+  "q": "Throughout which body does Paul say it has become known that his imprisonment is for Christ?",
+  "a": "The imperial guard",
+  "d": [
+   "The Jewish council",
+   "The Roman senate",
+   "The city assembly"
+  ],
+  "ref": "Philippians 1:13",
+  "book": "Philippians",
+  "cat": "people",
+  "diff": 4
+ },
+ {
+  "id": "php-012",
+  "q": "According to Philippians 2, every tongue should confess that Jesus Christ is what?",
+  "a": "Lord",
+  "d": [
+   "King",
+   "Savior",
+   "Judge"
+  ],
+  "ref": "Philippians 2:11",
+  "book": "Philippians",
+  "cat": "sayings",
+  "diff": 1
+ },
+ {
+  "id": "php-013",
+  "q": "With what does Philippians 2:12 say to work out your own salvation?",
+  "a": "Fear and trembling",
+  "d": [
+   "Joy and gladness",
+   "Prayer and fasting",
+   "Patience and hope"
+  ],
+  "ref": "Philippians 2:12",
+  "book": "Philippians",
+  "cat": "sayings",
+  "diff": 2
+ },
+ {
+  "id": "php-014",
+  "q": "On which day of his life does Paul say he was circumcised, in Philippians 3?",
+  "a": "The eighth",
+  "d": [
+   "The third",
+   "The seventh",
+   "The fortieth"
+  ],
+  "ref": "Philippians 3:5",
+  "book": "Philippians",
+  "cat": "law-worship",
+  "diff": 2
+ },
+ {
+  "id": "php-015",
+  "q": "Which letter says, \"Rejoice in the Lord always; again I will say, Rejoice\"?",
+  "a": "Philippians",
+  "d": [
+   "Ephesians",
+   "Colossians",
+   "1 Thessalonians"
+  ],
+  "ref": "Philippians 4:4",
+  "book": "Philippians",
+  "cat": "structure",
+  "diff": 1
+ },
+ {
+  "id": "php-016",
+  "q": "What does Philippians 4:7 say \"surpasses all understanding\"?",
+  "a": "The peace of God",
+  "d": [
+   "The love of Christ",
+   "The grace of God",
+   "The wisdom of God"
+  ],
+  "ref": "Philippians 4:7",
+  "book": "Philippians",
+  "cat": "sayings",
+  "diff": 2
+ },
+ {
+  "id": "php-017",
+  "q": "Which quality comes first in the list of Philippians 4:8 that begins \"whatever is\"?",
+  "a": "True",
+  "d": [
+   "Honorable",
+   "Just",
+   "Pure"
+  ],
+  "ref": "Philippians 4:8",
+  "book": "Philippians",
+  "cat": "structure",
+  "diff": 3
+ },
+ {
+  "id": "php-018",
+  "q": "Paul recalls that the Philippians alone shared with him in giving and receiving when he left which region?",
+  "a": "Macedonia",
+  "d": [
+   "Achaia",
+   "Asia",
+   "Galatia"
+  ],
+  "ref": "Philippians 4:15",
+  "book": "Philippians",
+  "cat": "places",
+  "diff": 4
+ },
+ {
+  "id": "col-008",
+  "q": "According to Colossians 2:14, what did God do with the record that stood against us?",
+  "a": "Nailed it to the cross",
+  "d": [
+   "Sealed it in the tomb",
+   "Burned it on the altar",
+   "Cast it into the sea"
+  ],
+  "ref": "Colossians 2:14",
+  "book": "Colossians",
+  "cat": "events",
+  "diff": 2
+ },
+ {
+  "id": "col-009",
+  "q": "Colossians 2:16 names festivals, new moons, and which other observance as matters no one should condemn you over?",
+  "a": "Sabbaths",
+  "d": [
+   "Fasts",
+   "Vows",
+   "Tithes"
+  ],
+  "ref": "Colossians 2:16",
+  "book": "Colossians",
+  "cat": "law-worship",
+  "diff": 3
+ },
+ {
+  "id": "col-010",
+  "q": "Colossians 2:18 warns against those who insist on self-abasement and the worship of whom?",
+  "a": "Angels",
+  "d": [
+   "Ancestors",
+   "Rulers",
+   "Idols"
+  ],
+  "ref": "Colossians 2:18",
+  "book": "Colossians",
+  "cat": "law-worship",
+  "diff": 3
+ },
+ {
+  "id": "col-011",
+  "q": "Which people is named right after \"barbarian\" in the list of Colossians 3:11?",
+  "a": "Scythian",
+  "d": [
+   "Samaritan",
+   "Cretan",
+   "Roman"
+  ],
+  "ref": "Colossians 3:11",
+  "book": "Colossians",
+  "cat": "people",
+  "diff": 4
+ },
+ {
+  "id": "col-012",
+  "q": "With what should your speech be seasoned, according to Colossians 4:6?",
+  "a": "Salt",
+  "d": [
+   "Honey",
+   "Oil",
+   "Fire"
+  ],
+  "ref": "Colossians 4:6",
+  "book": "Colossians",
+  "cat": "objects",
+  "diff": 2
+ },
+ {
+  "id": "col-013",
+  "q": "By what other name is the co-worker Jesus known in the greetings of Colossians 4?",
+  "a": "Justus",
+  "d": [
+   "Niger",
+   "Titius",
+   "Barsabbas"
+  ],
+  "ref": "Colossians 4:11",
+  "book": "Colossians",
+  "cat": "people",
+  "diff": 4
+ },
+ {
+  "id": "col-014",
+  "q": "Which city is named last in Colossians 4:13 among the places for which Epaphras has worked hard?",
+  "a": "Hierapolis",
+  "d": [
+   "Ephesus",
+   "Philadelphia",
+   "Sardis"
+  ],
+  "ref": "Colossians 4:13",
+  "book": "Colossians",
+  "cat": "places",
+  "diff": 4
+ },
+ {
+  "id": "1th-008",
+  "q": "From what did the Thessalonians turn to serve a living and true God?",
+  "a": "Idols",
+  "d": [
+   "Demons",
+   "The law",
+   "Philosophy"
+  ],
+  "ref": "1 Thessalonians 1:9",
+  "book": "1 Thessalonians",
+  "cat": "objects",
+  "diff": 2
+ },
+ {
+  "id": "1th-009",
+  "q": "To what does Paul compare his gentleness among the Thessalonians in 1 Thessalonians 2:7?",
+  "a": "A nurse with her children",
+  "d": [
+   "A shepherd with his lambs",
+   "A hen with her brood",
+   "A gardener with his vines"
+  ],
+  "ref": "1 Thessalonians 2:7",
+  "book": "1 Thessalonians",
+  "cat": "sayings",
+  "diff": 3
+ },
+ {
+  "id": "1th-010",
+  "q": "The Thessalonians became imitators of the churches of God in which region by suffering from their own compatriots?",
+  "a": "Judea",
+  "d": [
+   "Galatia",
+   "Asia",
+   "Syria"
+  ],
+  "ref": "1 Thessalonians 2:14",
+  "book": "1 Thessalonians",
+  "cat": "places",
+  "diff": 4
+ },
+ {
+  "id": "1th-011",
+  "q": "Who does Paul say blocked his way when he wanted again and again to return to the Thessalonians?",
+  "a": "Satan",
+  "d": [
+   "The magistrates",
+   "The Holy Spirit",
+   "The synagogue rulers"
+  ],
+  "ref": "1 Thessalonians 2:18",
+  "book": "1 Thessalonians",
+  "cat": "people",
+  "diff": 3
+ },
+ {
+  "id": "1th-012",
+  "q": "Where will those who are alive be caught up to meet the Lord, according to 1 Thessalonians 4:17?",
+  "a": "In the air",
+  "d": [
+   "On Mount Zion",
+   "In Jerusalem",
+   "On the sea"
+  ],
+  "ref": "1 Thessalonians 4:17",
+  "book": "1 Thessalonians",
+  "cat": "places",
+  "diff": 2
+ },
+ {
+  "id": "1th-013",
+  "q": "To what does 1 Thessalonians 5:3 compare the sudden destruction that comes when people say \"peace and security\"?",
+  "a": "Labor pains",
+  "d": [
+   "A flood",
+   "A snare",
+   "A whirlwind"
+  ],
+  "ref": "1 Thessalonians 5:3",
+  "book": "1 Thessalonians",
+  "cat": "sayings",
+  "diff": 3
+ },
+ {
+  "id": "1th-014",
+  "q": "Complete the instruction in 1 Thessalonians 5:19: \"Do not ___ the Spirit.\"",
+  "a": "Quench",
+  "d": [
+   "Grieve",
+   "Resist",
+   "Test"
+  ],
+  "ref": "1 Thessalonians 5:19",
+  "book": "1 Thessalonians",
+  "cat": "sayings",
+  "diff": 2,
+  "note": "\"Do not grieve the Holy Spirit of God\" is in Ephesians 4:30."
+ },
+ {
+  "id": "2th-006",
+  "q": "With whom will the Lord Jesus be revealed from heaven in flaming fire, according to 2 Thessalonians 1?",
+  "a": "His mighty angels",
+  "d": [
+   "His twelve apostles",
+   "His holy prophets",
+   "His two witnesses"
+  ],
+  "ref": "2 Thessalonians 1:7",
+  "book": "2 Thessalonians",
+  "cat": "people",
+  "diff": 3
+ },
+ {
+  "id": "2th-007",
+  "q": "What does 2 Thessalonians 2:3 say \"comes first\" before that day arrives?",
+  "a": "The rebellion",
+  "d": [
+   "The harvest",
+   "The famine",
+   "The silence"
+  ],
+  "ref": "2 Thessalonians 2:3",
+  "book": "2 Thessalonians",
+  "cat": "events",
+  "diff": 2
+ },
+ {
+  "id": "2th-008",
+  "q": "In 2 Thessalonians 2:4, where does the one destined for destruction take his seat?",
+  "a": "The temple of God",
+  "d": [
+   "The throne of David",
+   "The seat of Moses",
+   "The gate of the city"
+  ],
+  "ref": "2 Thessalonians 2:4",
+  "book": "2 Thessalonians",
+  "cat": "places",
+  "diff": 3
+ },
+ {
+  "id": "2th-009",
+  "q": "With what will the Lord Jesus destroy the one whose coming is in the working of Satan, according to 2 Thessalonians 2:8?",
+  "a": "The breath of his mouth",
+  "d": [
+   "The rod of his anger",
+   "The fire of his altar",
+   "The sword of his angel"
+  ],
+  "ref": "2 Thessalonians 2:8",
+  "book": "2 Thessalonians",
+  "cat": "objects",
+  "diff": 4
+ },
+ {
+  "id": "2th-010",
+  "q": "What does 2 Thessalonians 3:11 call those who live in idleness and do no work?",
+  "a": "Busybodies",
+  "d": [
+   "Gluttons",
+   "Scoffers",
+   "Flatterers"
+  ],
+  "ref": "2 Thessalonians 3:11",
+  "book": "2 Thessalonians",
+  "cat": "sayings",
+  "diff": 3
+ },
+ {
+  "id": "1ti-008",
+  "q": "1 Timothy 1:4 warns against occupying oneself with myths and endless what?",
+  "a": "Genealogies",
+  "d": [
+   "Prophecies",
+   "Visions",
+   "Fasts"
+  ],
+  "ref": "1 Timothy 1:4",
+  "book": "1 Timothy",
+  "cat": "objects",
+  "diff": 3
+ },
+ {
+  "id": "1ti-009",
+  "q": "Complete the saying in 1 Timothy 1:15: \"Christ Jesus came into the world to save ___.\"",
+  "a": "Sinners",
+  "d": [
+   "The lost",
+   "The world",
+   "His people"
+  ],
+  "ref": "1 Timothy 1:15",
+  "book": "1 Timothy",
+  "cat": "sayings",
+  "diff": 1
+ },
+ {
+  "id": "1ti-010",
+  "q": "For whom, along with all who are in high positions, does 1 Timothy 2 urge that prayers be made?",
+  "a": "Kings",
+  "d": [
+   "Governors",
+   "Elders",
+   "Enemies"
+  ],
+  "ref": "1 Timothy 2:1-2",
+  "book": "1 Timothy",
+  "cat": "people",
+  "diff": 2
+ },
+ {
+  "id": "1ti-011",
+  "q": "Complete the line from 1 Timothy 4:12: \"Let no one despise your ___.\"",
+  "a": "Youth",
+  "d": [
+   "Weakness",
+   "Calling",
+   "Teaching"
+  ],
+  "ref": "1 Timothy 4:12",
+  "book": "1 Timothy",
+  "cat": "sayings",
+  "diff": 2
+ },
+ {
+  "id": "1ti-012",
+  "q": "On the evidence of how many witnesses may an accusation against an elder be accepted, according to 1 Timothy 5:19?",
+  "a": "Two or three",
+  "d": [
+   "One",
+   "Three or four",
+   "Seven"
+  ],
+  "ref": "1 Timothy 5:19",
+  "book": "1 Timothy",
+  "cat": "law-worship",
+  "diff": 3
+ },
+ {
+  "id": "1ti-013",
+  "q": "What does 1 Timothy 6:10 call \"a root of all kinds of evil\"?",
+  "a": "The love of money",
+  "d": [
+   "The pride of life",
+   "The fear of death",
+   "The lust of the eyes"
+  ],
+  "ref": "1 Timothy 6:10",
+  "book": "1 Timothy",
+  "cat": "sayings",
+  "diff": 1
+ },
+ {
+  "id": "1ti-014",
+  "q": "1 Timothy 6:20 tells Timothy to avoid the contradictions of what is \"falsely called\" what?",
+  "a": "Knowledge",
+  "d": [
+   "Wisdom",
+   "Godliness",
+   "Prophecy"
+  ],
+  "ref": "1 Timothy 6:20",
+  "book": "1 Timothy",
+  "cat": "sayings",
+  "diff": 4
+ },
+ {
+  "id": "2ti-007",
+  "q": "What was the name of Timothy's mother?",
+  "a": "Eunice",
+  "d": [
+   "Euodia",
+   "Claudia",
+   "Phoebe"
+  ],
+  "ref": "2 Timothy 1:5",
+  "book": "2 Timothy",
+  "cat": "people",
+  "diff": 2
+ },
+ {
+  "id": "2ti-008",
+  "q": "Who is named with Phygelus among those in Asia who turned away from Paul?",
+  "a": "Hermogenes",
+  "d": [
+   "Philetus",
+   "Alexander",
+   "Diotrephes"
+  ],
+  "ref": "2 Timothy 1:15",
+  "book": "2 Timothy",
+  "cat": "people",
+  "diff": 4
+ },
+ {
+  "id": "2ti-009",
+  "q": "Whose household does Paul bless in 2 Timothy 1 because he \"was not ashamed of my chain\"?",
+  "a": "Onesiphorus",
+  "d": [
+   "Stephanas",
+   "Aristobulus",
+   "Philemon"
+  ],
+  "ref": "2 Timothy 1:16",
+  "book": "2 Timothy",
+  "cat": "people",
+  "diff": 3,
+  "note": "He had searched eagerly for Paul in Rome and found him."
+ },
+ {
+  "id": "2ti-010",
+  "q": "Where had Titus gone, according to 2 Timothy 4:10?",
+  "a": "Dalmatia",
+  "d": [
+   "Galatia",
+   "Crete",
+   "Thessalonica"
+  ],
+  "ref": "2 Timothy 4:10",
+  "book": "2 Timothy",
+  "cat": "places",
+  "diff": 4,
+  "note": "The same verse sends Crescens to Galatia."
+ },
+ {
+  "id": "2ti-011",
+  "q": "Who alone was with Paul when he wrote the closing chapter of 2 Timothy?",
+  "a": "Luke",
+  "d": [
+   "Titus",
+   "Tychicus",
+   "Crescens"
+  ],
+  "ref": "2 Timothy 4:11",
+  "book": "2 Timothy",
+  "cat": "people",
+  "diff": 2
+ },
+ {
+  "id": "2ti-012",
+  "q": "Besides the cloak and the books, what does Paul ask Timothy above all to bring?",
+  "a": "The parchments",
+  "d": [
+   "The letters",
+   "The lampstand",
+   "The tools"
+  ],
+  "ref": "2 Timothy 4:13",
+  "book": "2 Timothy",
+  "cat": "objects",
+  "diff": 3
+ },
+ {
+  "id": "tit-005",
+  "q": "How many chapters does the letter to Titus have?",
+  "a": "Three",
+  "d": [
+   "Two",
+   "Four",
+   "Five"
+  ],
+  "ref": "Titus 3:15",
+  "book": "Titus",
+  "cat": "structure",
+  "diff": 2
+ },
+ {
+  "id": "tit-006",
+  "q": "After how many admonitions is Titus to have nothing more to do with someone who causes divisions?",
+  "a": "Two",
+  "d": [
+   "One",
+   "Three",
+   "Seven"
+  ],
+  "ref": "Titus 3:10",
+  "book": "Titus",
+  "cat": "numbers",
+  "diff": 3
+ },
+ {
+  "id": "tit-007",
+  "q": "Whom does Paul name with Tychicus as one he may send to Titus?",
+  "a": "Artemas",
+  "d": [
+   "Trophimus",
+   "Crescens",
+   "Epaphras"
+  ],
+  "ref": "Titus 3:12",
+  "book": "Titus",
+  "cat": "people",
+  "diff": 4
+ },
+ {
+  "id": "tit-008",
+  "q": "What is the profession of Zenas, whom Titus is to send on his way with Apollos?",
+  "a": "Lawyer",
+  "d": [
+   "Physician",
+   "Scribe",
+   "Tentmaker"
+  ],
+  "ref": "Titus 3:13",
+  "book": "Titus",
+  "cat": "people",
+  "diff": 3
+ },
+ {
+  "id": "phm-005",
+  "q": "What does Paul call Archippus in the opening of the letter to Philemon?",
+  "a": "Our fellow soldier",
+  "d": [
+   "Our fellow worker",
+   "Our fellow prisoner",
+   "Our fellow servant"
+  ],
+  "ref": "Philemon 2",
+  "book": "Philemon",
+  "cat": "people",
+  "diff": 4
+ },
+ {
+  "id": "phm-006",
+  "q": "As what, more than a slave, does Paul ask Philemon to have Onesimus back?",
+  "a": "A beloved brother",
+  "d": [
+   "A faithful steward",
+   "A freed citizen",
+   "A fellow worker"
+  ],
+  "ref": "Philemon 16",
+  "book": "Philemon",
+  "cat": "sayings",
+  "diff": 2
+ },
+ {
+  "id": "phm-007",
+  "q": "To whose account does Paul tell Philemon to charge anything Onesimus owes?",
+  "a": "Paul's",
+  "d": [
+   "Timothy's",
+   "Archippus's",
+   "Epaphras's"
+  ],
+  "ref": "Philemon 18",
+  "book": "Philemon",
+  "cat": "events",
+  "diff": 2,
+  "note": "Paul adds in his own hand that he will repay it."
+ },
+ {
+  "id": "phm-008",
+  "q": "How many verses does the letter to Philemon have?",
+  "a": "25",
+  "d": [
+   "21",
+   "23",
+   "27"
+  ],
+  "ref": "Philemon 25",
+  "book": "Philemon",
+  "cat": "numbers",
+  "diff": 3
+ }
+]

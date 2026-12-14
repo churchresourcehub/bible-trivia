@@ -62,19 +62,21 @@ function canonQs() {
     const base = { ref: 'Canon order', book: b.name, cat: 'structure', gen: 1 };
     if (i < 65) out.push({ ...base, id: 'bk-next-' + i, q: `Which book comes immediately after ${b.name}?`, a: bs[i + 1].name, d: near([i, i + 1]), diff });
     if (i > 0) out.push({ ...base, id: 'bk-prev-' + i, q: `Which book comes immediately before ${b.name}?`, a: bs[i - 1].name, d: near([i, i - 1]), diff });
-    out.push({ ...base, id: 'bk-ch-' + i, q: `How many chapters does ${b.name} have?`, a: String(b.ch), d: numD(b.ch), ref: b.name, diff: big.has(b.name) ? 3 : 4 });
+    out.push({ ...base, id: 'bk-ch-' + i, q: `How many chapters does ${b.name} have?`, a: String(b.ch), d: numD(b.ch), ref: b.name, cv: 1, diff: big.has(b.name) ? 3 : 4 });
   });
   return out;
 }
 const ALL = D.questions.concat(canonQs()).filter((q) => q.book in bookIdx);
 const byId = {};
 ALL.forEach((q) => { q.sec = B.books[bookIdx[q.book]].sec; byId[q.id] = q; });
+// Chapter-and-verse questions never appear at the Beginner or Easy settings.
+const cvOff = (q) => q.cv && S.level < 2;
 const elig = (q) => LEVELS[S.level].d.includes(q.diff);
 
 function pick(n, f = {}) {
   const c = ALL.filter((q) =>
     (!f.books || (f.books.has(q.book) && !(f.books.size === 1 && q.a === q.book))) && (!f.secs || f.secs.has(q.sec)) &&
-    (f.diffs ? f.diffs.includes(q.diff) : elig(q)) && !(f.exclude && f.exclude.has(q.id)) && !(f.noGen && q.gen));
+    (f.diffs ? f.diffs.includes(q.diff) : elig(q)) && !cvOff(q) && !(f.exclude && f.exclude.has(q.id)) && !(f.noGen && q.gen));
   const w = c.map((q) => { const r = S.q[q.id]; let x = !r ? 3 : r.l ? 1 / (r.box || 1) : 4; if (q.gen) x *= 0.3; return x; });
   const out = [];
   let total = w.reduce((a, b) => a + b, 0);
@@ -104,7 +106,7 @@ function record(q, correct) {
   S.days[t] = (S.days[t] || 0) + 1;
   save();
 }
-const dueList = () => { const t = dayNum(); return Object.keys(S.q).filter((id) => byId[id] && S.q[id].box >= 1 && S.q[id].due <= t); };
+const dueList = () => { const t = dayNum(); return Object.keys(S.q).filter((id) => byId[id] && !cvOff(byId[id]) && S.q[id].box >= 1 && S.q[id].due <= t); };
 
 /* ---------- navigation ---------- */
 let navTok = 0, keyFn = null, timers = [], xp0 = 0;
@@ -245,7 +247,7 @@ function stage(title, onClose) {
 function summary(host, o) {
   setKeys(null);
   const m = /^(\d+) \/ (\d+)$/.exec(String(o.big));
-  const good = m ? +m[1] / +m[2] >= 0.7 : o.good !== false;
+  const good = o.good != null ? !!o.good : m ? +m[1] / +m[2] >= 0.7 : true;
   const gained = S.xp - xp0;
   if (good) { sfx.win(); confetti(); }
   host.replaceChildren(h('div', { class: 'sum' }, mascot(good ? 'happy' : 'sad', 120),
@@ -314,7 +316,9 @@ function askQ(host, q, o = {}) {
   return new Promise((resolve) => {
     const typed = S.recall && !o.forceMC;
     const tok = navTok;
-    let done = false, tId = null, bar = null, body;
+    let done = false, tId = null, bar = null, clk = null, body;
+    const t0 = performance.now();
+    const secsLeft = () => Math.max(0, Math.min(o.timer, Math.ceil(o.timer - (performance.now() - t0) / 1000)));
     const flagBtn = () => h('button', { class: 'flagbtn' + (S.flags[q.id] ? ' on' : ''), 'aria-label': 'Flag this question', title: 'Flag this question', onclick: (e) => { if (S.flags[q.id]) delete S.flags[q.id]; else S.flags[q.id] = 1; save(); e.currentTarget.classList.toggle('on', !!S.flags[q.id]); } }, icon('flag', 20));
     const wrap = h('div', { class: 'qwrap' });
     const sheet = (correct, title, showAns, buttons) => {
@@ -354,12 +358,15 @@ function askQ(host, q, o = {}) {
         if (done) return; done = true; clearTimeout(tId);
         if (bar) { bar.firstChild.style.transitionDuration = '0s'; bar.firstChild.style.width = getComputedStyle(bar.firstChild).width; }
         const correct = i != null && opts[i] === q.a;
+        const pts = o.clock && correct ? 100 + 100 * secsLeft() : 0;
+        if (clk) clk.textContent = timeout ? 0 : secsLeft();
         btns.forEach((b, j) => { b.disabled = true; if (opts[j] === q.a) b.classList.add('right'); else if (j === i) b.classList.add('wrong'); else b.classList.add('dim'); });
         react(correct);
         if (!o.noRecord) record(q, correct);
-        const res = { correct, timeout: !!timeout };
+        const res = { correct, timeout: !!timeout, pts };
+        if (o.onAnswer) o.onAnswer(res);
         const next = () => { setKeys(null); resolve(res); };
-        sheet(correct, correct ? cheer() : timeout ? 'Out of time' : 'Not quite', !correct, h('button', { class: 'btn ' + (correct ? 'good' : 'bad'), onclick: next }, nextLabel));
+        sheet(correct, correct ? (o.clock ? `+${pts.toLocaleString()} points` : cheer()) : timeout ? 'Out of time' : 'Not quite', !correct, h('button', { class: 'btn ' + (correct ? 'good' : 'bad'), onclick: next }, nextLabel));
         setKeys((e) => { if (e.key === 'Enter' || e.key === ' ') next(); else return false; });
       };
       body = h('div', { class: 'opts' }, btns);
@@ -369,11 +376,16 @@ function askQ(host, q, o = {}) {
         bar.firstChild.style.transitionDuration = o.timer + 's';
         later(() => (bar.firstChild.style.width = '0%'), 40);
         tId = later(() => { if (tok === navTok) choose(null, true); }, o.timer * 1000);
+        if (o.clock) {
+          clk = h('b', { class: 'clk' }, o.timer);
+          const tick = () => { if (done || tok !== navTok) return; clk.textContent = secsLeft(); later(tick, 100); };
+          later(tick, 100);
+        }
       }
     }
     wrap.append(h('div', { class: 'qcard' },
       h('div', { class: 'qmeta' }, chip(q.sec), h('span', { class: 'pips', title: 'Difficulty ' + q.diff + ' of 4' }, [1, 2, 3, 4].map((i) => h('i', { class: i <= q.diff ? 'on' : '' }))), o.tag ? h('span', { class: 'tag' }, o.tag) : null),
-      bar, h('h2', { class: 'qtext' }, q.q), body));
+      clk ? h('div', { class: 'clkrow' }, bar, clk) : bar, h('h2', { class: 'qtext' }, q.q), body));
     host.replaceChildren(wrap);
   });
 }
@@ -384,8 +396,8 @@ const MODES = [
   ['board', 'The Board', 'Stakes and wagers', 'board', 1],
   ['gauntlet', 'Gauntlet', 'One miss and out', 'bolt', 0],
   ['circuit', 'Circuit', 'Spin the canon', 'wheel', 3],
-  ['fourfold', 'Fourfold', 'Four hidden groups', 'four', 6],
-  ['namesake', 'Namesake', 'Guess the word', 'letters', 7],
+  ['fourfold', 'Fourfold', 'Unlimited puzzles', 'four', 6],
+  ['namesake', 'Namesake', 'Unlimited words', 'letters', 7],
   ['inorder', 'In Order', 'Sort the sequence', 'order', 4],
   ['review', 'Review', 'Misses come back', 'review', 2],
 ];
@@ -398,18 +410,28 @@ function rank() {
 const GOAL = 20;
 VIEWS.home = () => {
   const t = dateKey(); const d = S.daily[t]; const lv = rank(); const n = S.days[t] || 0;
+  const tri = triDay(t); const ff = tri.ff; const ns = tri.ns;
+  const run = S.dailyRun && S.dailyRun.t === t && S.dailyRun.at > 0;
   let nextU = B.units.findIndex((u) => { const qs = unitQs(u); return qs.length && mastery(qs) / qs.length < 0.8; });
   if (nextU < 0) nextU = 0;
+  const three = [
+    ['daily', undefined, 'Daily Seven', 'sun', 'seven', !!d, d ? (d.p ? sum(d.p).toLocaleString() + ' pts' : d.r.filter(Boolean).length + ' of 7') : run ? 'Resume' : 'Play'],
+    ['fourfold', 'daily', 'Fourfold', 'four', 'four', !!(ff && ff.over), ff && ff.over ? (ff.won ? (ff.lives === 4 ? 'Perfect' : 'Solved') : 'Missed') : ff ? 'Resume' : 'Play'],
+    ['namesake', 'daily', 'Namesake', 'letters', 'name', !!(ns && ns.over), ns && ns.over ? (ns.won ? ns.g.length + ' of 6' : 'Missed') : ns ? 'Resume' : 'Play'],
+  ];
+  const doneN = three.filter((x) => x[5]).length;
   add(
+    h('div', { class: 'trihead' }, h('h3', {}, 'The Trinity'), h('span', {}, doneN === 3 ? 'All three done today' : `${dayLabel()} · ${doneN} of 3 done`)),
+    h('div', { class: 'tri' }, three.map(([view, arg, name, ic, cls, done, label]) => h('button', { class: 'tcard ' + cls + (done ? ' done' : ''), onclick: () => go(view, arg) },
+      done ? h('span', { class: 'tick' }, icon('check', 16)) : null, h('span', { class: 'ti' }, icon(ic, 30)), h('b', {}, name), h('span', { class: 'tgo' }, label)))),
+    doneN ? h('button', { class: 'sharebar', onclick: (e) => sendShare(shareAll(), e.currentTarget) }, doneN === 3 ? 'Share today’s results' : 'Share what you’ve done so far') : h('p', { class: 'trinote' }, 'The same three for everyone, once a day.'),
     h('div', { class: 'hero' }, mascot(n >= GOAL ? 'happy' : 'idle', 96),
       h('div', { class: 'herotext' }, h('div', { class: 'lvl' }, 'Level ' + lv.l), h('h1', {}, lv.title),
         h('div', { class: 'meter' }, h('i', { style: `width:${Math.max(3, lv.f * 100)}%` })), h('small', {}, `${lv.left} points to level ${lv.l + 1}`))),
     h('div', { class: 'goal' }, h('b', {}, n >= GOAL ? 'Daily goal met' : 'Daily goal'), h('div', { class: 'meter gold' }, h('i', { style: `width:${Math.min(100, (n / GOAL) * 100)}%` })), h('span', {}, `${n}/${GOAL}`)),
-    h('button', { class: 'banner daily', onclick: () => go('daily') }, h('span', { class: 'bi' }, icon('sun', 30)),
-      h('div', {}, h('b', {}, 'Daily Seven'), h('span', {}, d ? `You got ${d.r.filter(Boolean).length} of 7 today` : 'Today’s seven are waiting')), h('span', { class: 'go' }, d ? 'VIEW' : 'PLAY')),
+    h('h3', { class: 'sect' }, 'Additional Games'),
     h('button', { class: 'banner road', onclick: () => go('lesson', nextU) }, h('span', { class: 'bi' }, icon('road', 30)),
       h('div', {}, h('b', {}, 'The Road'), h('span', {}, 'Next stop: ' + B.units[nextU].name)), h('span', { class: 'go' }, 'GO')),
-    h('h3', { class: 'sect' }, 'Games'),
     h('div', { class: 'modes' }, MODES.map(([id, name, desc, ic, sec]) => h('button', { class: 'mode', style: '--c:' + SEC[sec].color, onclick: () => go(id) }, h('span', { class: 'mi' }, icon(ic, 30)), h('b', {}, name), h('em', {}, modeNote(id) || desc)))),
     h('button', { class: 'setpill', onclick: openSettings }, icon('gear', 18), `${LEVELS[S.level].name} · ${S.recall ? 'Fill in the Blank' : 'Multiple Choice'}`),
     h('p', { class: 'foot' }, `${D.questions.length} questions · ${D.groups.length} group sets · ${D.words.length} words · ${D.sequences.length} sequences`));
@@ -535,9 +557,30 @@ VIEWS.review = () => {
       !Object.keys(S.q).length ? h('p', { class: 'hint', style: 'margin-top:12px' }, 'Play anything and the questions you answer will start showing up here.') : null));
 };
 
+/* ---------- the daily three: shared helpers ---------- */
+const triDay = (t) => { S.tri = S.tri || {}; return (S.tri[t] = S.tri[t] || {}); };
+const dayLabel = () => new Date().toLocaleDateString(undefined, { month: 'short', day: 'numeric' });
+const sum = (a) => (a || []).reduce((x, y) => x + y, 0);
+const SQ = { ok: '\u{1F7E9}', no: '\u{1F7E5}', y: '\u{1F7E8}', b: '⬛', g4: ['\u{1F7E6}', '\u{1F7E9}', '\u{1F7E8}', '\u{1F7EA}'] };
+const shareSeven = (d) => `Canon Daily Seven · ${dayLabel()}\n${d.p ? sum(d.p).toLocaleString() + ' points · ' : ''}${d.r.filter(Boolean).length}/7\n${d.r.map((m) => (m ? SQ.ok : SQ.no)).join('')}`;
+const shareFour = (f) => `Canon Fourfold · ${dayLabel()}\n${f.won ? (f.lives === 4 ? 'Solved, no mistakes' : `Solved, ${4 - f.lives} mistake${f.lives === 3 ? '' : 's'}`) : 'Not solved'}\n${f.rows.map((r) => r.map((g) => SQ.g4[g]).join('')).join('\n')}`;
+const shareName = (n) => `Canon Namesake · ${dayLabel()}\n${n.won ? n.g.length : 'X'}/6\n${n.g.map((g) => nsScore(g, dailyWord().w).map((c) => (c === 'g' ? SQ.ok : c === 'y' ? SQ.y : SQ.b)).join('')).join('\n')}`;
+function shareAll() {
+  const t = dateKey(); const tri = triDay(t); const out = [];
+  if (S.daily[t]) out.push(shareSeven(S.daily[t]));
+  if (tri.ff && tri.ff.over) out.push(shareFour(tri.ff));
+  if (tri.ns && tri.ns.over) out.push(shareName(tri.ns));
+  return out.join('\n\n');
+}
+function sendShare(text, btn) {
+  const copied = () => { const old = btn.textContent; btn.textContent = 'Copied'; later(() => (btn.textContent = old), 1600); };
+  if (navigator.share && matchMedia('(pointer:coarse)').matches) navigator.share({ text }).catch(() => {});
+  else if (navigator.clipboard) navigator.clipboard.writeText(text).then(copied, () => {});
+}
+
 /* ---------- daily seven ---------- */
-VIEWS.daily = () => {
-  const t = dateKey();
+const DAILY_SECS = 15;
+function dailyQs(t) {
   // The same seven for everyone, whatever their settings: one beginner, four easy, one medium, one hard.
   const plan = [1, 2, 2, 2, 2, 3, 4];
   const r = rng(hash('daily:' + t));
@@ -551,16 +594,45 @@ VIEWS.daily = () => {
     const q = c[Math.floor(r() * c.length)];
     qs.push(q); usedSec.add(q.sec); if (usedSec.size === 8) usedSec.clear();
   }
-  const share = (marks) => `Canon Daily Seven ${t}\n${marks.filter(Boolean).length}/7\n${marks.map((m) => (m ? '\u{1F7E9}' : '\u{1F7E5}')).join('')}`;
-  const copy = (marks, btn) => navigator.clipboard && navigator.clipboard.writeText(share(marks)).then(() => (btn.textContent = 'Copied'));
-  const actions = (marks) => [['Home', () => go('home')], ['Copy result', (e) => copy(marks, e.target)], ['Free play', () => go('free')]];
-  const d = S.daily[t];
-  if (d) {
-    const st = stage('Daily Seven');
-    return summary(st.host, { title: 'Today’s seven', big: `${d.r.filter(Boolean).length} / 7`, marks: d.r, lines: ['A new set arrives tomorrow. Everything else is unlimited.'], actions: actions(d.r) });
-  }
-  if (qs.length < 7) { stage('Daily Seven').host.append(h('p', {}, 'Not enough questions loaded.')); return; }
-  runSet('Daily Seven', qs, { done: (marks) => { S.daily[t] = { r: marks.map((m) => (m ? 1 : 0)), l: S.level }; save(); return { lines: ['A new set arrives tomorrow.'], actions: actions(marks) }; } });
+  return qs;
+}
+VIEWS.daily = () => {
+  const t = dateKey();
+  const qs = dailyQs(t);
+  const st = stage('Daily Seven');
+  const result = (d) => {
+    const c = d.r.filter(Boolean).length;
+    summary(st.host, { title: 'Today’s seven', big: d.p ? sum(d.p).toLocaleString() : `${c} / 7`, good: c >= 5, marks: d.r,
+      lines: [d.p ? `${c} of 7 right. ${d.p.map((x) => x.toLocaleString()).join(' · ')}` : null, 'A new seven arrives tomorrow, the same for everyone.'].filter(Boolean),
+      actions: [['Share score', (e) => sendShare(shareSeven(d), e.currentTarget)], ['Home', () => go('home')]] });
+  };
+  if (S.daily[t]) return result(S.daily[t]);
+  if (qs.length < 7) { st.host.append(h('p', {}, 'Not enough questions loaded.')); return; }
+  let run = S.dailyRun && S.dailyRun.t === t ? S.dailyRun : null;
+  const finish = () => { S.daily[t] = { r: run.r, p: run.p, l: S.level }; delete S.dailyRun; save(); st.setProg(1); st.status.textContent = ''; result(S.daily[t]); };
+  const play = async () => {
+    const tok = ++navTok;
+    if (!run) run = S.dailyRun = { t, r: [], p: [], at: 0 };
+    // A question that was on screen when the player left counts as a miss.
+    while (run.r.length < run.at) { run.r.push(0); run.p.push(0); }
+    for (let i = run.r.length; i < 7; i++) {
+      run.at = i + 1; save();
+      st.setProg(i / 7);
+      const tally = () => st.status.replaceChildren(h('b', {}, sum(run.p).toLocaleString()), ' pts');
+      tally();
+      await askQ(st.host, qs[i], { forceMC: true, timer: DAILY_SECS, clock: true, nextLabel: i === 6 ? 'Finish' : 'Continue',
+        onAnswer: (r) => { run.r.push(r.correct ? 1 : 0); run.p.push(r.pts); save(); tally(); } });
+      if (tok !== navTok) return;
+    }
+    finish();
+  };
+  const resumed = run && run.at > 0;
+  st.host.replaceChildren(h('div', { class: 'sum intro' }, mascot('happy', 110),
+    h('h2', {}, resumed ? 'Pick up where you left off' : 'Seven questions, on the clock'),
+    h('p', {}, `Each one counts down from ${DAILY_SECS}. A right answer is worth 100 points, plus 100 for every second still on the clock.`),
+    h('p', {}, 'Everyone gets the same seven today, always multiple choice. Leaving a question counts as a miss.'),
+    resumed ? h('p', {}, `${Math.min(run.at, 7)} of 7 done · ${sum(run.p).toLocaleString()} points so far`) : null,
+    h('div', { class: 'sumbtns' }, h('button', { class: 'btn primary', onclick: play }, resumed ? (run.at >= 7 ? 'See result' : 'Resume') : 'Start'), h('button', { class: 'btn', onclick: () => go('home') }, 'Not now'))));
 };
 
 /* ---------- the board ---------- */
@@ -707,104 +779,128 @@ VIEWS.circuit = () => {
 };
 
 /* ---------- fourfold ---------- */
-function makeGroups() {
+function makeGroups(r) {
+  // With a seeded generator (the daily puzzle) the draw ignores the player's settings so everyone gets the same one.
+  const sh = (a) => shuffle(a, r || Math.random);
   const ds = LEVELS[S.level].d;
-  let pool = D.groups.filter((g) => ds.includes(g.diff));
+  let pool = r ? D.groups.filter((g) => g.diff <= 3).sort((a, b) => (a.id < b.id ? -1 : 1)) : D.groups.filter((g) => ds.includes(g.diff));
   if (pool.length < 12) pool = D.groups;
   for (let t = 0; t < 400; t++) {
-    const gs = shuffle(pool).slice(0, 4);
+    const gs = sh(pool).slice(0, 4);
     if (gs.length < 4) return null;
     const sets = gs.map((g) => new Set(g.items.map(norm)));
     let ok = true;
     for (let i = 0; i < 4 && ok; i++) for (let j = i + 1; j < 4 && ok; j++) for (const x of sets[i]) for (const y of sets[j]) if (x === y || x.startsWith(y + ' ') || y.startsWith(x + ' ')) ok = false;
-    if (ok) return gs.map((g, i) => ({ title: g.title, items: shuffle(g.items).slice(0, 4), color: SEC[[5, 3, 1, 6][i]].color }));
+    if (ok) return gs.map((g, i) => ({ title: g.title, items: sh(g.items).slice(0, 4), color: SEC[[5, 3, 1, 6][i]].color }));
   }
   return null;
 }
-VIEWS.fourfold = () => {
-  const st = stage('Fourfold');
-  const gs = makeGroups();
+VIEWS.fourfold = (mode) => {
+  const daily = mode === 'daily';
+  const st = stage(daily ? 'Daily Fourfold' : 'Fourfold');
+  const r = daily ? rng(hash('fourfold:' + dateKey())) : null;
+  const gs = makeGroups(r);
   if (!gs) { st.host.append(h('p', {}, 'No group sets loaded.')); return; }
-  let tiles = shuffle(gs.flatMap((g, gi) => g.items.map((t) => ({ t, gi }))));
-  const sel = new Set(); const solved = []; let lives = 4, over = false, note = 'Find four groups of four.';
-  const tried = new Set();
+  const day = daily ? triDay(dateKey()) : null;
+  // The daily puzzle keeps its state, so leaving and coming back changes nothing.
+  const F = (day && day.ff) || { rows: [], solved: [], lives: 4, tried: [], over: false, won: false };
+  let tiles = shuffle(gs.flatMap((g, gi) => g.items.map((t) => ({ t, gi }))), r || Math.random).filter((x) => !F.solved.includes(x.gi));
+  const sel = new Set(); let note = F.over ? (F.won ? 'Solved. A new one arrives tomorrow.' : 'Here is how they sort. A new one arrives tomorrow.') : daily ? 'Today’s puzzle, the same for everyone.' : 'Find four groups of four.';
+  const keep = () => { if (day) { day.ff = F; save(); } };
   const draw = (shake) => {
-    st.status.replaceChildren('Mistakes left', h('span', { class: 'lives' }, [0, 1, 2, 3].map((i) => h('i', { class: i < lives ? '' : 'gone' }))));
+    st.status.replaceChildren('Mistakes left', h('span', { class: 'lives' }, [0, 1, 2, 3].map((i) => h('i', { class: i < F.lives ? '' : 'gone' }))));
     st.host.replaceChildren(
-      solved.map((gi) => h('div', { class: 'solved', style: '--c:' + gs[gi].color }, h('b', {}, gs[gi].title), h('span', {}, gs[gi].items.join(', ')))),
-      h('div', { class: 'grid4' }, tiles.map((x) => h('button', { class: 'tile' + (sel.has(x) ? ' sel' : '') + (shake && sel.has(x) ? ' shake' : ''), onclick: () => { if (over) return; if (sel.has(x)) sel.delete(x); else if (sel.size < 4) sel.add(x); note = ''; draw(); } }, x.t))),
+      F.solved.map((gi) => h('div', { class: 'solved', style: '--c:' + gs[gi].color }, h('b', {}, gs[gi].title), h('span', {}, gs[gi].items.join(', ')))),
+      h('div', { class: 'grid4' }, tiles.map((x) => h('button', { class: 'tile' + (sel.has(x) ? ' sel' : '') + (shake && sel.has(x) ? ' shake' : ''), onclick: () => { if (F.over) return; if (sel.has(x)) sel.delete(x); else if (sel.size < 4) sel.add(x); note = ''; draw(); } }, x.t))),
       h('div', { class: 'msg' }, note),
-      over ? h('div', { class: 'row', style: 'justify-content:center' }, h('button', { class: 'btn primary', onclick: () => go('fourfold') }, 'New puzzle'), h('button', { class: 'btn', onclick: () => go('home') }, 'Home'))
+      F.over ? h('div', { class: 'row', style: 'justify-content:center' },
+        daily ? h('button', { class: 'btn primary', onclick: (e) => sendShare(shareFour(F), e.currentTarget) }, 'Share result') : null,
+        h('button', { class: 'btn' + (daily ? '' : ' primary'), onclick: () => go('fourfold') }, daily ? 'Play more' : 'New puzzle'), h('button', { class: 'btn', onclick: () => go('home') }, 'Home'))
         : h('div', { class: 'row', style: 'justify-content:center' },
           h('button', { class: 'btn', onclick: () => { tiles = shuffle(tiles); draw(); } }, 'Shuffle'),
           h('button', { class: 'btn', disabled: !sel.size, onclick: () => { sel.clear(); draw(); } }, 'Clear'),
           h('button', { class: 'btn primary', disabled: sel.size !== 4, onclick: submit }, 'Submit')));
   };
-  const finish = (won) => { over = true; bump('ffPlayed'); if (won) { bump('ffWon'); S.xp += 40; save(); } };
+  const finish = (won) => { F.over = true; F.won = won; bump('ffPlayed'); if (won) { bump('ffWon'); S.xp += 40; save(); sfx.win(); confetti(); } };
   const submit = () => {
     const picks = [...sel]; const counts = [0, 0, 0, 0];
     picks.forEach((x) => counts[x.gi]++);
     const key = picks.map((x) => x.t).sort().join('|');
     const gi = counts.indexOf(4);
+    if (gi < 0 && F.tried.includes(key)) { note = 'Already tried that set.'; return draw(true); }
+    F.rows.push(picks.map((x) => x.gi));
     if (gi >= 0) {
-      solved.push(gi); tiles = tiles.filter((x) => x.gi !== gi); sel.clear();
-      note = tiles.length ? 'Yes.' : `Solved with ${4 - lives} mistake${lives === 3 ? '' : 's'}.`;
+      F.solved.push(gi); tiles = tiles.filter((x) => x.gi !== gi); sel.clear();
+      note = tiles.length ? 'Yes.' : `Solved with ${4 - F.lives} mistake${F.lives === 3 ? '' : 's'}.`;
       if (!tiles.length) finish(true);
-      return draw();
+      keep(); return draw();
     }
-    if (tried.has(key)) { note = 'Already tried that set.'; return draw(true); }
-    tried.add(key); lives--;
+    F.tried.push(key); F.lives--;
     note = Math.max(...counts) === 3 ? 'One away.' : 'Not a group.';
-    if (!lives) { [0, 1, 2, 3].forEach((g) => { if (!solved.includes(g)) solved.push(g); }); tiles = []; sel.clear(); note = 'Out of mistakes. Here is how they sort.'; finish(false); return draw(); }
-    draw(true);
+    if (!F.lives) { [0, 1, 2, 3].forEach((g) => { if (!F.solved.includes(g)) F.solved.push(g); }); tiles = []; sel.clear(); note = 'Out of mistakes. Here is how they sort.'; finish(false); keep(); return draw(); }
+    keep(); draw(true);
   };
   draw();
 };
 
 /* ---------- namesake ---------- */
-VIEWS.namesake = () => {
-  const st = stage('Namesake');
+function nsScore(g, word) {
+  const L = word.length; const res = Array(L).fill('b'); const left = {};
+  for (let i = 0; i < L; i++) if (g[i] === word[i]) res[i] = 'g'; else left[word[i]] = (left[word[i]] || 0) + 1;
+  for (let i = 0; i < L; i++) if (res[i] !== 'g' && left[g[i]]) { res[i] = 'y'; left[g[i]]--; }
+  return res;
+}
+// One word a day, the same for everyone; every word is used once before any comes round again.
+function dailyWord() {
+  const ws = D.words.slice().sort((a, b) => (a.w < b.w ? -1 : 1));
+  const n = dayNum();
+  return shuffle(ws, rng(hash('namesake:' + Math.floor(n / ws.length))))[n % ws.length];
+}
+VIEWS.namesake = (mode) => {
+  const daily = mode === 'daily';
+  const st = stage(daily ? 'Daily Namesake' : 'Namesake');
   if (!D.words.length) { st.host.append(h('p', {}, 'No words loaded.')); return; }
   const seenW = (S.best.nsSeen = S.best.nsSeen || []);
   let pool = D.words.filter((w) => !seenW.includes(w.w));
   if (!pool.length) { seenW.length = 0; pool = D.words; }
-  const W = rand(pool); const word = W.w; const L = word.length; const MAX = 6;
-  const guesses = []; let cur = '', over = false, won = false, note = '';
-  const score = (g) => {
-    const res = Array(L).fill('b'); const left = {};
-    for (let i = 0; i < L; i++) if (g[i] === word[i]) res[i] = 'g'; else left[word[i]] = (left[word[i]] || 0) + 1;
-    for (let i = 0; i < L; i++) if (res[i] !== 'g' && left[g[i]]) { res[i] = 'y'; left[g[i]]--; }
-    return res;
-  };
+  const W = daily ? dailyWord() : rand(pool); const word = W.w; const L = word.length; const MAX = 6;
+  const day = daily ? triDay(dateKey()) : null;
+  const N = (day && day.ns) || { g: [], over: false, won: false };
+  const guesses = N.g; let cur = '', note = '';
+  const score = (g) => nsScore(g, word);
   const keyState = () => { const k = {}; guesses.forEach((g) => score(g).forEach((r, i) => { const c = g[i]; if (r === 'g' || (r === 'y' && k[c] !== 'g') || (r === 'b' && !k[c])) k[c] = r; })); return k; };
   const press = (k) => {
-    if (over) return;
+    if (N.over) return;
     if (k === 'ENTER') {
       if (cur.length !== L) { note = `${L} letters.`; return draw(); }
       guesses.push(cur); note = '';
-      if (cur === word) { over = won = true; } else if (guesses.length === MAX) over = true;
+      if (cur === word) { N.over = N.won = true; } else if (guesses.length === MAX) N.over = true;
       cur = '';
-      if (over) { seenW.push(word); bump('nsPlayed'); if (won) { bump('nsWon'); S.xp += 10 * (MAX + 1 - guesses.length); } save(); }
+      if (N.over) { if (!seenW.includes(word)) seenW.push(word); bump('nsPlayed'); if (N.won) { bump('nsWon'); S.xp += 10 * (MAX + 1 - guesses.length); sfx.win(); confetti(); } }
+      if (day) day.ns = N;
+      save();
     } else if (k === 'DEL') cur = cur.slice(0, -1);
     else if (cur.length < L) cur += k;
     draw();
   };
   const draw = () => {
     const ks = keyState();
-    const open = (i) => over || i === 0 || guesses.length >= i * 2;
+    const open = (i) => N.over || i === 0 || guesses.length >= i * 2;
     st.status.textContent = `${L} letters · ${guesses.length} of ${MAX}`;
     st.host.replaceChildren(
       h('ul', { class: 'clues' }, W.clues.map((c, i) => h('li', { class: open(i) ? '' : 'lock' }, open(i) ? c : `Another clue after guess ${i * 2}`))),
-      h('div', { class: 'wrows' }, Array.from({ length: MAX }, (_, r) => {
-        const g = guesses[r]; const res = g ? score(g) : null; const text = g || (r === guesses.length && !over ? cur : '');
+      h('div', { class: 'wrows', style: '--n:' + L }, Array.from({ length: MAX }, (_, r) => {
+        const g = guesses[r]; const res = g ? score(g) : null; const text = g || (r === guesses.length && !N.over ? cur : '');
         return h('div', { class: 'wrow' }, Array.from({ length: L }, (_, i) => h('i', { class: res ? res[i] : text[i] ? 'cur' : '' }, text[i] || '')));
       })),
-      h('div', { class: 'msg' }, over ? (won ? `Yes: ${word}.` : `It was ${word}.`) + (W.ref ? ' ' + W.ref : '') : note),
-      over ? h('div', { class: 'row', style: 'justify-content:center' }, h('button', { class: 'btn primary', onclick: () => go('namesake') }, 'Next word'), h('button', { class: 'btn', onclick: () => go('home') }, 'Home'))
+      h('div', { class: 'msg' }, N.over ? (N.won ? `Yes: ${word}.` : `It was ${word}.`) + (W.ref ? ' ' + W.ref : '') + (daily ? ' A new word arrives tomorrow.' : '') : note || (daily && !guesses.length ? 'Today’s word, the same for everyone.' : '')),
+      N.over ? h('div', { class: 'row', style: 'justify-content:center' },
+        daily ? h('button', { class: 'btn primary', onclick: (e) => sendShare(shareName(N), e.currentTarget) }, 'Share result') : null,
+        h('button', { class: 'btn' + (daily ? '' : ' primary'), onclick: () => go('namesake') }, daily ? 'Play more' : 'Next word'), h('button', { class: 'btn', onclick: () => go('home') }, 'Home'))
         : h('div', { class: 'kb' }, ['QWERTYUIOP', 'ASDFGHJKL', '>ZXCVBNM<'].map((row) => h('div', {}, [...row].map((c) => c === '>' ? h('button', { class: 'wide', onclick: () => press('ENTER') }, 'ENTER') : c === '<' ? h('button', { class: 'wide', onclick: () => press('DEL') }, 'DEL') : h('button', { class: ks[c] || '', onclick: () => press(c) }, c))))));
   };
   setKeys((e) => {
-    if (over) { if (e.key === 'Enter') go('namesake'); else return false; return; }
+    if (N.over) { if (e.key === 'Enter' && !daily) go('namesake'); else return false; return; }
     if (e.key === 'Enter') press('ENTER'); else if (e.key === 'Backspace') press('DEL'); else if (/^[a-zA-Z]$/.test(e.key)) press(e.key.toUpperCase()); else return false;
   });
   draw();
