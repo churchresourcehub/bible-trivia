@@ -1,0 +1,326 @@
+[
+  {
+    "id": "lev-037",
+    "q": "Which brother of Moses was anointed to serve as priest?",
+    "a": "Aaron",
+    "d": ["Joshua", "Caleb", "Samuel"],
+    "ref": "Leviticus 8:12",
+    "book": "Leviticus",
+    "cat": "people",
+    "diff": 1
+  },
+  {
+    "id": "lev-038",
+    "q": "Complete the command: \"You shall love your neighbor as\" what?",
+    "a": "Yourself",
+    "d": ["Your brother", "Your family", "Your friend"],
+    "ref": "Leviticus 19:18",
+    "book": "Leviticus",
+    "cat": "sayings",
+    "diff": 1
+  },
+  {
+    "id": "lev-039",
+    "q": "To which leader did the LORD speak from the tent of meeting to give Israel the laws of Leviticus?",
+    "a": "Moses",
+    "d": ["Joshua", "Abraham", "Samuel"],
+    "ref": "Leviticus 1:1",
+    "book": "Leviticus",
+    "cat": "people",
+    "diff": 1
+  },
+  {
+    "id": "num-061",
+    "q": "How many men did Moses send to spy out the land?",
+    "a": "Twelve",
+    "d": ["Two", "Seven", "Forty"],
+    "ref": "Numbers 13:2-16",
+    "book": "Numbers",
+    "cat": "numbers",
+    "diff": 1,
+    "note": "One man was sent from each ancestral tribe."
+  },
+  {
+    "id": "num-062",
+    "q": "What fruit did the spies carry back in a single cluster on a pole between two men?",
+    "a": "Grapes",
+    "d": ["Olives", "Dates", "Apples"],
+    "ref": "Numbers 13:23",
+    "book": "Numbers",
+    "cat": "objects",
+    "diff": 1
+  },
+  {
+    "id": "num-063",
+    "q": "When the Israelites complained in the wilderness, to which country did they say they wanted to go back?",
+    "a": "Egypt",
+    "d": ["Babylon", "Assyria", "Moab"],
+    "ref": "Numbers 14:3-4",
+    "book": "Numbers",
+    "cat": "places",
+    "diff": 1
+  },
+  {
+    "id": "num-064",
+    "q": "What was the name of the food that Israel gathered from the ground in the wilderness and baked into cakes?",
+    "a": "Manna",
+    "d": ["Barley", "Lentils", "Honeycomb"],
+    "ref": "Numbers 11:6-9",
+    "book": "Numbers",
+    "cat": "objects",
+    "diff": 1
+  },
+  {
+    "id": "num-065",
+    "q": "Who was the sister of Moses?",
+    "a": "Miriam",
+    "d": ["Zipporah", "Deborah", "Rachel"],
+    "ref": "Numbers 26:59",
+    "book": "Numbers",
+    "cat": "people",
+    "diff": 1,
+    "note": "Zipporah was the wife of Moses."
+  },
+  {
+    "id": "deu-049",
+    "q": "Complete the commandment: \"Honor your father and your\" what?",
+    "a": "Mother",
+    "d": ["Elders", "Teachers", "Kindred"],
+    "ref": "Deuteronomy 5:16",
+    "book": "Deuteronomy",
+    "cat": "sayings",
+    "diff": 1
+  },
+  {
+    "id": "deu-050",
+    "q": "Complete the commandment: \"You shall have no other\" what \"before me\"?",
+    "a": "Gods",
+    "d": ["Kings", "Lords", "Masters"],
+    "ref": "Deuteronomy 5:7",
+    "book": "Deuteronomy",
+    "cat": "sayings",
+    "diff": 1
+  },
+  {
+    "id": "deu-051",
+    "q": "How many commandments did the LORD write on the stone tablets?",
+    "a": "Ten",
+    "d": ["Seven", "Twelve", "Five"],
+    "ref": "Deuteronomy 4:13",
+    "book": "Deuteronomy",
+    "cat": "numbers",
+    "diff": 1
+  },
+  {
+    "id": "deu-052",
+    "q": "The LORD swore to give the land to Abraham, to Isaac, and to which other ancestor?",
+    "a": "Jacob",
+    "d": ["Joseph", "Esau", "Ishmael"],
+    "ref": "Deuteronomy 34:4",
+    "book": "Deuteronomy",
+    "cat": "people",
+    "diff": 1
+  },
+  {
+    "id": "deu-053",
+    "q": "Which leader of Israel saw the whole promised land from a mountaintop but died without entering it?",
+    "a": "Moses",
+    "d": ["Joshua", "Caleb", "Abraham"],
+    "ref": "Deuteronomy 34:1-5",
+    "book": "Deuteronomy",
+    "cat": "people",
+    "diff": 1
+  },
+  {
+    "id": "jos-053",
+    "q": "Complete the LORD's words to Joshua: \"Be strong and\" what?",
+    "a": "Courageous",
+    "d": ["Faithful", "Watchful", "Humble"],
+    "ref": "Joshua 1:9",
+    "book": "Joshua",
+    "cat": "sayings",
+    "diff": 1
+  },
+  {
+    "id": "jos-054",
+    "q": "Which woman of Jericho hid the Israelite spies in her house?",
+    "a": "Rahab",
+    "d": ["Delilah", "Deborah", "Ruth"],
+    "ref": "Joshua 2:1-6",
+    "book": "Joshua",
+    "cat": "people",
+    "diff": 1
+  },
+  {
+    "id": "jos-055",
+    "q": "Which river did Israel cross on dry ground to enter the promised land?",
+    "a": "Jordan",
+    "d": ["Nile", "Euphrates", "Tigris"],
+    "ref": "Joshua 3:17",
+    "book": "Joshua",
+    "cat": "places",
+    "diff": 1
+  },
+  {
+    "id": "jos-056",
+    "q": "Joshua had twelve stones set up as a memorial, one for each of Israel's what?",
+    "a": "Tribes",
+    "d": ["Elders", "Priests", "Judges"],
+    "ref": "Joshua 4:8",
+    "book": "Joshua",
+    "cat": "objects",
+    "diff": 1
+  },
+  {
+    "id": "jos-057",
+    "q": "What was the first city Israel captured in the promised land?",
+    "a": "Jericho",
+    "d": ["Ai", "Hebron", "Jerusalem"],
+    "ref": "Joshua 6:1-2",
+    "book": "Joshua",
+    "cat": "places",
+    "diff": 1
+  },
+  {
+    "id": "jos-058",
+    "q": "On the seventh day at Jericho, what did Joshua tell all the people to do at the signal?",
+    "a": "Shout",
+    "d": ["Kneel", "Sing", "Pray"],
+    "ref": "Joshua 6:16",
+    "book": "Joshua",
+    "cat": "events",
+    "diff": 1
+  },
+  {
+    "id": "jos-059",
+    "q": "What fell down flat at Jericho, letting Israel charge straight into the city?",
+    "a": "The city wall",
+    "d": ["The city gate", "The watchtower", "The king's palace"],
+    "ref": "Joshua 6:20",
+    "book": "Joshua",
+    "cat": "events",
+    "diff": 1
+  },
+  {
+    "id": "jos-060",
+    "q": "Joshua commanded the moon to stop and what else to stand still?",
+    "a": "The sun",
+    "d": ["The stars", "The clouds", "The sea"],
+    "ref": "Joshua 10:12-13",
+    "book": "Joshua",
+    "cat": "events",
+    "diff": 1
+  },
+  {
+    "id": "jdg-061",
+    "q": "What was cut off to take away Samson's strength?",
+    "a": "His hair",
+    "d": ["His beard", "His belt", "His cloak"],
+    "ref": "Judges 16:17-19",
+    "book": "Judges",
+    "cat": "events",
+    "diff": 1
+  },
+  {
+    "id": "jdg-062",
+    "q": "Which animal did Samson tear apart with his bare hands?",
+    "a": "Lion",
+    "d": ["Bear", "Wolf", "Leopard"],
+    "ref": "Judges 14:5-6",
+    "book": "Judges",
+    "cat": "objects",
+    "diff": 1
+  },
+  {
+    "id": "jdg-063",
+    "q": "What did Samson push against to bring the building down on himself and the Philistines?",
+    "a": "The pillars",
+    "d": ["The doors", "The altar", "The idol"],
+    "ref": "Judges 16:29-30",
+    "book": "Judges",
+    "cat": "events",
+    "diff": 1
+  },
+  {
+    "id": "jdg-064",
+    "q": "A judge asked God for a sign with a fleece of wool. What wet the fleece while the ground stayed dry?",
+    "a": "Dew",
+    "d": ["Rain", "Frost", "Oil"],
+    "ref": "Judges 6:36-38",
+    "book": "Judges",
+    "cat": "objects",
+    "diff": 1,
+    "note": "The next night the sign was reversed: the fleece was dry and the ground was wet."
+  },
+  {
+    "id": "jdg-065",
+    "q": "Samson struck down Philistines with the jawbone of which animal?",
+    "a": "Donkey",
+    "d": ["Lion", "Ox", "Camel"],
+    "ref": "Judges 15:15",
+    "book": "Judges",
+    "cat": "objects",
+    "diff": 1
+  },
+  {
+    "id": "jdg-066",
+    "q": "What instruments did Gideon's men blow as they surrounded the Midianite camp at night?",
+    "a": "Trumpets",
+    "d": ["Flutes", "Cymbals", "Drums"],
+    "ref": "Judges 7:19-20",
+    "book": "Judges",
+    "cat": "objects",
+    "diff": 1
+  },
+  {
+    "id": "rut-025",
+    "q": "Who was Ruth's mother-in-law?",
+    "a": "Naomi",
+    "d": ["Orpah", "Hannah", "Rachel"],
+    "ref": "Ruth 1:22",
+    "book": "Ruth",
+    "cat": "people",
+    "diff": 1
+  },
+  {
+    "id": "rut-026",
+    "q": "Whom did Ruth marry after her first husband died?",
+    "a": "Boaz",
+    "d": ["Jesse", "Obed", "Elimelech"],
+    "ref": "Ruth 4:13",
+    "book": "Ruth",
+    "cat": "people",
+    "diff": 1
+  },
+  {
+    "id": "rut-027",
+    "q": "Ruth was a woman from which country?",
+    "a": "Moab",
+    "d": ["Egypt", "Edom", "Midian"],
+    "ref": "Ruth 1:4",
+    "book": "Ruth",
+    "cat": "places",
+    "diff": 1
+  },
+  {
+    "id": "rut-028",
+    "q": "In which town of Judah did Ruth come to live?",
+    "a": "Bethlehem",
+    "d": ["Jerusalem", "Hebron", "Jericho"],
+    "ref": "Ruth 1:19",
+    "book": "Ruth",
+    "cat": "places",
+    "diff": 1
+  },
+  {
+    "id": "rut-029",
+    "q": "Ruth was the great-grandmother of which king of Israel?",
+    "a": "David",
+    "d": ["Saul", "Solomon", "Josiah"],
+    "ref": "Ruth 4:17",
+    "book": "Ruth",
+    "cat": "people",
+    "diff": 1,
+    "note": "Her son Obed was the father of Jesse, the father of David."
+  }
+]

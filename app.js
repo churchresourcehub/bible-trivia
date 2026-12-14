@@ -35,14 +35,16 @@ function hash(s) { let x = 2166136261; for (let i = 0; i < s.length; i++) { x ^=
 /* ---------- state ---------- */
 const KEY = 'berean-v1';
 const LEVELS = [
-  { name: 'Beginner', d: [1, 2], hint: 'The well-known stories. Good for sharing with anyone.' },
-  { name: 'Easy', d: [2, 3], hint: 'What a steady Bible reader knows, with some reach.' },
-  { name: 'Medium', d: [2, 3, 4], hint: 'No giveaways. Seminary-level recall and the details behind it.' },
-  { name: 'Hard', d: [3, 4], hint: 'Only the hard half: minor figures, exact numbers, which chapter.' },
+  { name: 'Beginner', d: [1, 2], hint: 'The stories everyone has heard. Good for sharing with anyone.' },
+  { name: 'Easy', d: [2, 3], hint: 'What a regular churchgoer and Bible reader knows.' },
+  { name: 'Medium', d: [3, 4], hint: 'A steady reader’s knowledge, with some reach.' },
+  { name: 'Hard', d: [4, 5], hint: 'No giveaways. Seminary-level recall and the details behind it.' },
+  { name: 'Expert', d: [5], hint: 'Only the hardest: minor figures, exact numbers, which chapter.' },
 ];
 const blank = () => ({ v: 1, level: 2, recall: false, xp: 0, n: 0, c: 0, streak: 0, lastDay: null, q: {}, days: {}, best: {}, daily: {}, flags: {} });
 let S = blank();
 try { Object.assign(S, JSON.parse(localStorage.getItem(KEY) || '{}')); } catch (e) { /* fresh start */ }
+if (!LEVELS[S.level]) S.level = 2;
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { /* storage unavailable */ } };
 
 /* ---------- question pool ---------- */
@@ -58,11 +60,11 @@ function canonQs() {
   const big = new Set(['Genesis', 'Psalms', 'Isaiah', 'Matthew', 'John', 'Acts', 'Revelation']);
   bs.forEach((b, i) => {
     const near = (skip) => { const p = []; for (let j = Math.max(0, i - 5); j <= Math.min(65, i + 5); j++) if (!skip.includes(j)) p.push(bs[j].name); return shuffle(p).slice(0, 3); };
-    const diff = b.sec === 0 || b.sec === 5 ? 1 : b.sec === 4 || b.sec === 7 ? 3 : 2;
+    const diff = b.sec === 0 || b.sec === 5 ? 2 : b.sec === 4 || b.sec === 7 ? 4 : 3;
     const base = { ref: 'Canon order', book: b.name, cat: 'structure', gen: 1 };
     if (i < 65) out.push({ ...base, id: 'bk-next-' + i, q: `Which book comes immediately after ${b.name}?`, a: bs[i + 1].name, d: near([i, i + 1]), diff });
     if (i > 0) out.push({ ...base, id: 'bk-prev-' + i, q: `Which book comes immediately before ${b.name}?`, a: bs[i - 1].name, d: near([i, i - 1]), diff });
-    out.push({ ...base, id: 'bk-ch-' + i, q: `How many chapters does ${b.name} have?`, a: String(b.ch), d: numD(b.ch), ref: b.name, cv: 1, diff: big.has(b.name) ? 3 : 4 });
+    out.push({ ...base, id: 'bk-ch-' + i, q: `How many chapters does ${b.name} have?`, a: String(b.ch), d: numD(b.ch), ref: b.name, cv: 1, diff: big.has(b.name) ? 4 : 5 });
   });
   return out;
 }
@@ -358,7 +360,7 @@ function askQ(host, q, o = {}) {
         if (done) return; done = true; clearTimeout(tId);
         if (bar) { bar.firstChild.style.transitionDuration = '0s'; bar.firstChild.style.width = getComputedStyle(bar.firstChild).width; }
         const correct = i != null && opts[i] === q.a;
-        const pts = o.clock && correct ? 100 + 100 * secsLeft() : 0;
+        const pts = o.clock && correct ? (o.base || 100) * (1 + secsLeft()) : 0;
         if (clk) clk.textContent = timeout ? 0 : secsLeft();
         btns.forEach((b, j) => { b.disabled = true; if (opts[j] === q.a) b.classList.add('right'); else if (j === i) b.classList.add('wrong'); else b.classList.add('dim'); });
         react(correct);
@@ -384,7 +386,7 @@ function askQ(host, q, o = {}) {
       }
     }
     wrap.append(h('div', { class: 'qcard' },
-      h('div', { class: 'qmeta' }, chip(q.sec), h('span', { class: 'pips', title: 'Difficulty ' + q.diff + ' of 4' }, [1, 2, 3, 4].map((i) => h('i', { class: i <= q.diff ? 'on' : '' }))), o.tag ? h('span', { class: 'tag' }, o.tag) : null),
+      h('div', { class: 'qmeta' }, chip(q.sec), h('span', { class: 'pips', title: 'Difficulty ' + q.diff + ' of 5' }, [1, 2, 3, 4, 5].map((i) => h('i', { class: i <= q.diff ? 'on' : '' }))), o.tag ? h('span', { class: 'tag' }, o.tag) : null),
       clk ? h('div', { class: 'clkrow' }, bar, clk) : bar, h('h2', { class: 'qtext' }, q.q), body));
     host.replaceChildren(wrap);
   });
@@ -427,7 +429,7 @@ VIEWS.ranks = () => {
           i === cur && to ? h('div', { class: 'meter gold' }, h('i', { style: `width:${Math.max(3, f * 100)}%` })) : null),
         i === cur ? h('span', { class: 'here' }, 'YOU') : i > cur ? h('span', { class: 'need' }, (from - S.xp).toLocaleString() + ' to go') : null);
     })),
-    h('p', { class: 'hint', style: 'text-align:center;margin-top:14px' }, 'A right answer earns 5 points for a beginner question, 10 for easy, 15 for medium and 20 for hard. Games add bonuses.'));
+    h('p', { class: 'hint', style: 'text-align:center;margin-top:14px' }, 'A right answer earns 5 points for a beginner question, 10 for easy, 15 for medium, 20 for hard and 25 for expert. Games add bonuses.'));
 };
 VIEWS.home = () => {
   const t = dateKey(); const d = S.daily[t]; const lv = rank(); const n = S.days[t] || 0;
@@ -446,7 +448,7 @@ VIEWS.home = () => {
     h('div', { class: 'tri' }, three.map(([view, arg, name, ic, cls, done, label]) => h('button', { class: 'tcard ' + cls + (done ? ' done' : ''), onclick: () => go(view, arg) },
       done ? h('span', { class: 'tick' }, icon('check', 16)) : null, h('span', { class: 'ti' }, icon(ic, 30)), h('b', {}, name), h('span', { class: 'tgo' }, label)))),
     h('div', { class: 'office' }, h('div', {}, h('small', {}, doneN === 3 ? 'Today’s score' : doneN ? `Today’s score so far` : 'Today’s score'), h('b', {}, office.total.toLocaleString())),
-      doneN ? h('button', { class: 'btn', onclick: (e) => sendShare(shareAll(), e.currentTarget) }, 'Share') : h('span', {}, 'The same three for everyone, once a day. Best possible: 19,200.')),
+      doneN ? h('button', { class: 'btn', onclick: (e) => sendShare(shareAll(), e.currentTarget) }, 'Share') : h('span', {}, 'The same three for everyone, once a day. Best possible: 23,040.')),
     h('button', { class: 'hero', 'aria-label': 'See all ranks', onclick: () => go('ranks') }, mascot(n >= GOAL ? 'happy' : 'idle', 96),
       h('div', { class: 'herotext' }, h('div', { class: 'lvl' }, 'Level ' + lv.l), h('h1', {}, lv.title),
         h('div', { class: 'meter' }, h('i', { style: `width:${Math.max(3, lv.f * 100)}%` })), h('small', {}, `${lv.left} points to level ${lv.l + 1} · see all ranks`))),
@@ -492,7 +494,7 @@ async function runFree(f) {
   for (;;) {
     let [q] = pick(1, { ...f, exclude: seen });
     if (!q) { seen.clear(); [q] = pick(1, f); }
-    if (!q) [q] = pick(1, { ...f, diffs: [1, 2, 3, 4] });
+    if (!q) [q] = pick(1, { ...f, diffs: [1, 2, 3, 4, 5] });
     if (!q) { st.host.replaceChildren(h('p', {}, 'No questions here yet.')); return; }
     seen.add(q.id);
     st.status.replaceChildren(h('b', {}, c), ' of ' + n, run > 1 ? ` · run ${run}` : '');
@@ -554,7 +556,7 @@ VIEWS.road = () => {
 VIEWS.lesson = (i) => {
   const u = B.units[i]; const f = { books: new Set(u.books), noGen: true };
   let qs = pick(8, f);
-  if (qs.length < 8) qs = qs.concat(pick(8 - qs.length, { ...f, diffs: [1, 2, 3, 4], exclude: new Set(qs.map((q) => q.id)) }));
+  if (qs.length < 8) qs = qs.concat(pick(8 - qs.length, { ...f, diffs: [1, 2, 3, 4, 5], exclude: new Set(qs.map((q) => q.id)) }));
   if (!qs.length) return go('road');
   qs.sort((a, b) => a.diff - b.diff);
   runSet(u.name, qs, { back: 'road', done: () => { const all = unitQs(u); return { lines: [`You now hold ${mastery(all)} of ${all.length} in ${u.name}.`], actions: [['Another eight', () => go('lesson', i)], i < B.units.length - 1 ? ['Next stop', () => go('lesson', i + 1)] : null, ['The Road', () => go('road')]].filter(Boolean) }; } });
@@ -616,6 +618,9 @@ function sendShare(text, btn) {
 
 /* ---------- daily seven ---------- */
 const DAILY_SECS = 15;
+// A harder question is worth more: its weight is paid for the right answer and again for each second left.
+const DAILY_W = { 1: 100, 2: 120, 3: 150, 4: 200, 5: 200 };
+const DAILY_NAME = { 1: 'Beginner', 2: 'Easy', 3: 'Medium', 4: 'Hard', 5: 'Expert' };
 // To wipe a day's Daily Seven for everyone and deal a fresh seven, add that date here with a number (raise the
 // number to reset the same day again). Results saved under an older number are thrown away on the next open.
 const DAILY_RESET = { '2026-12-14': 2 };
@@ -627,8 +632,9 @@ const dailyVer = (t) => DAILY_RESET[t] || 0;
   if (changed) save();
 })();
 function dailyQs(t) {
-  // The same seven for everyone, whatever their settings: one beginner, four easy, one medium, one hard.
-  const plan = [1, 2, 2, 2, 2, 3, 4];
+  // The same seven for everyone, whatever their settings: two beginner, two easy, two medium, one hard
+  // (question levels 1, 2, 3 and 4 of 5; no expert question).
+  const plan = [1, 1, 2, 2, 3, 3, 4];
   const r = rng(hash('daily:' + t + (dailyVer(t) ? ':' + dailyVer(t) : '')));
   const pool = D.questions.slice().sort((a, b) => (a.id < b.id ? -1 : 1));
   const qs = []; const usedSec = new Set();
@@ -666,7 +672,7 @@ VIEWS.daily = () => {
       st.setProg(i / 7);
       const tally = () => st.status.replaceChildren(h('b', {}, sum(run.p).toLocaleString()), ' pts');
       tally();
-      await askQ(st.host, qs[i], { forceMC: true, timer: DAILY_SECS, clock: true, nextLabel: i === 6 ? 'Finish' : 'Continue',
+      await askQ(st.host, qs[i], { forceMC: true, timer: DAILY_SECS, clock: true, base: DAILY_W[qs[i].diff], tag: `${DAILY_NAME[qs[i].diff]} · ${DAILY_W[qs[i].diff]}`, nextLabel: i === 6 ? 'Finish' : 'Continue',
         onAnswer: (r) => { run.r.push(r.correct ? 1 : 0); run.p.push(r.pts); save(); tally(); } });
       if (tok !== navTok) return;
     }
@@ -675,7 +681,8 @@ VIEWS.daily = () => {
   const resumed = run && run.at > 0;
   st.host.replaceChildren(h('div', { class: 'sum intro' }, mascot('happy', 110),
     h('h2', {}, resumed ? 'Pick up where you left off' : 'Seven questions, on the clock'),
-    h('p', {}, `Each one counts down from ${DAILY_SECS}. A right answer is worth 100 points, plus 100 for every second still on the clock.`),
+    h('p', {}, `Each one counts down from ${DAILY_SECS}. A right answer earns the question’s value, and the same again for every second still on the clock.`),
+    h('p', {}, 'Two beginner questions worth 100 each, two easy at 120, two medium at 150 and one hard at 200.'),
     h('p', {}, 'Everyone gets the same seven today, always multiple choice. Leaving a question counts as a miss.'),
     resumed ? h('p', {}, `${Math.min(run.at, 7)} of 7 done · ${sum(run.p).toLocaleString()} points so far`) : null,
     h('div', { class: 'sumbtns' }, h('button', { class: 'btn primary', onclick: play }, resumed ? (run.at >= 7 ? 'See result' : 'Resume') : 'Start'), h('button', { class: 'btn', onclick: () => go('home') }, 'Not now'))));
@@ -693,12 +700,12 @@ function wagerUI(host, o) {
 VIEWS.board = async () => {
   const st = stage('The Board');
   const tok = ++navTok;
-  const rowD = [[1, 1, 2, 2, 2], [2, 2, 2, 3, 3], [2, 2, 3, 3, 4], [3, 3, 3, 4, 4]][S.level];
+  const rowD = [[1, 1, 1, 2, 2], [2, 2, 2, 3, 3], [3, 3, 3, 4, 4], [4, 4, 4, 5, 5], [5, 5, 5, 5, 5]][S.level];
   const secs = shuffle(SEC.map((_, i) => i)).slice(0, 5);
   const used = new Set();
   const cells = secs.map((sec) => rowD.map((d, r) => {
     const f = { secs: new Set([sec]), exclude: used, noGen: true };
-    const q = pick(1, { ...f, diffs: [d] })[0] || pick(1, f)[0] || pick(1, { ...f, diffs: [1, 2, 3, 4] })[0];
+    const q = pick(1, { ...f, diffs: [d] })[0] || pick(1, f)[0] || pick(1, { ...f, diffs: [1, 2, 3, 4, 5] })[0];
     if (q) used.add(q.id);
     return { q, val: (r + 1) * 100, state: q ? 0 : 3 };
   }));
@@ -791,7 +798,7 @@ VIEWS.circuit = () => {
   const ask = async (sec) => {
     drawSeals(false);
     const f = { secs: new Set([sec]), exclude: used };
-    const q = pick(1, f)[0] || pick(1, { secs: f.secs })[0] || pick(1, { secs: f.secs, diffs: [1, 2, 3, 4] })[0];
+    const q = pick(1, f)[0] || pick(1, { secs: f.secs })[0] || pick(1, { secs: f.secs, diffs: [1, 2, 3, 4, 5] })[0];
     if (!q) { prog[sec] = 2; busy = false; return drawSeals(false); }
     used.add(q.id);
     table.style.display = 'none';
@@ -829,7 +836,7 @@ function makeGroups(r) {
   // With a seeded generator (the daily puzzle) the draw ignores the player's settings so everyone gets the same one.
   const sh = (a) => shuffle(a, r || Math.random);
   const ds = LEVELS[S.level].d;
-  let pool = r ? D.groups.filter((g) => g.diff <= 3).sort((a, b) => (a.id < b.id ? -1 : 1)) : D.groups.filter((g) => ds.includes(g.diff));
+  let pool = r ? D.groups.filter((g) => g.diff <= 4).sort((a, b) => (a.id < b.id ? -1 : 1)) : D.groups.filter((g) => ds.includes(g.diff));
   if (pool.length < 12) pool = D.groups;
   for (let t = 0; t < 400; t++) {
     const gs = sh(pool).slice(0, 4);

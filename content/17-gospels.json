@@ -11,7 +11,7 @@
   "ref": "Matthew 1:2",
   "book": "Matthew",
   "cat": "people",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "mat-044",
@@ -25,7 +25,7 @@
   "ref": "Matthew 1:3",
   "book": "Matthew",
   "cat": "people",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "mat-045",
@@ -39,7 +39,7 @@
   "ref": "Matthew 1:12",
   "book": "Matthew",
   "cat": "people",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "mat-046",
@@ -53,7 +53,7 @@
   "ref": "Matthew 1:16",
   "book": "Matthew",
   "cat": "people",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "mat-047",
@@ -81,7 +81,7 @@
   "ref": "Matthew 2:16",
   "book": "Matthew",
   "cat": "numbers",
-  "diff": 3,
+  "diff": 4,
   "note": "The age was reckoned from the time Herod had learned from the wise men."
  },
  {
@@ -96,7 +96,7 @@
   "ref": "Matthew 3:4",
   "book": "Matthew",
   "cat": "objects",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "mat-050",
@@ -110,7 +110,7 @@
   "ref": "Matthew 3:7",
   "book": "Matthew",
   "cat": "sayings",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "mat-051",
@@ -138,7 +138,7 @@
   "ref": "Matthew 4:15",
   "book": "Matthew",
   "cat": "places",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "mat-053",
@@ -152,7 +152,7 @@
   "ref": "Matthew 4:24",
   "book": "Matthew",
   "cat": "places",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "mat-054",
@@ -180,7 +180,7 @@
   "ref": "Matthew 5:21",
   "book": "Matthew",
   "cat": "law-worship",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "mat-056",
@@ -194,7 +194,7 @@
   "ref": "Matthew 6:9-13",
   "book": "Matthew",
   "cat": "structure",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "mat-057",
@@ -208,7 +208,7 @@
   "ref": "Matthew 6:10",
   "book": "Matthew",
   "cat": "sayings",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "mat-058",
@@ -222,7 +222,7 @@
   "ref": "Matthew 8:14-15",
   "book": "Matthew",
   "cat": "people",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "mat-059",
@@ -236,7 +236,7 @@
   "ref": "Matthew 9:13",
   "book": "Matthew",
   "cat": "sayings",
-  "diff": 4,
+  "diff": 5,
   "note": "It is quoted again at Matthew 12:7 in the dispute about plucking grain on the sabbath."
  },
  {
@@ -251,7 +251,7 @@
   "ref": "Matthew 9:20",
   "book": "Matthew",
   "cat": "numbers",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "mat-061",
@@ -265,7 +265,7 @@
   "ref": "Matthew 12:39",
   "book": "Matthew",
   "cat": "people",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "mat-062",
@@ -279,7 +279,7 @@
   "ref": "Matthew 13:33",
   "book": "Matthew",
   "cat": "numbers",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "mat-063",
@@ -293,7 +293,7 @@
   "ref": "Matthew 14:6",
   "book": "Matthew",
   "cat": "events",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "mat-064",
@@ -307,7 +307,7 @@
   "ref": "Matthew 14:34",
   "book": "Matthew",
   "cat": "places",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "mat-065",
@@ -321,7 +321,7 @@
   "ref": "Matthew 16:6",
   "book": "Matthew",
   "cat": "people",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "mat-066",
@@ -335,7 +335,7 @@
   "ref": "Matthew 16:14",
   "book": "Matthew",
   "cat": "people",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "mat-067",
@@ -349,7 +349,7 @@
   "ref": "Matthew 17:3",
   "book": "Matthew",
   "cat": "people",
-  "diff": 1
+  "diff": 2
  },
  {
   "id": "mat-068",
@@ -363,7 +363,7 @@
   "ref": "Matthew 17:24",
   "book": "Matthew",
   "cat": "places",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "mat-069",
@@ -377,7 +377,7 @@
   "ref": "Matthew 18:28",
   "book": "Matthew",
   "cat": "numbers",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "mat-070",
@@ -391,7 +391,7 @@
   "ref": "Matthew 20:1-16",
   "book": "Matthew",
   "cat": "structure",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "mat-071",
@@ -405,7 +405,7 @@
   "ref": "Matthew 21:17",
   "book": "Matthew",
   "cat": "places",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "mat-072",
@@ -419,7 +419,7 @@
   "ref": "Matthew 22:11-13",
   "book": "Matthew",
   "cat": "objects",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "mat-073",
@@ -433,7 +433,7 @@
   "ref": "Matthew 22:25",
   "book": "Matthew",
   "cat": "numbers",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "mat-074",
@@ -447,7 +447,7 @@
   "ref": "Matthew 23:2",
   "book": "Matthew",
   "cat": "sayings",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "mat-075",
@@ -461,7 +461,7 @@
   "ref": "Matthew 23:37",
   "book": "Matthew",
   "cat": "objects",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "mat-076",
@@ -475,7 +475,7 @@
   "ref": "Matthew 24:15",
   "book": "Matthew",
   "cat": "people",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "mat-077",
@@ -503,7 +503,7 @@
   "ref": "Matthew 26:53",
   "book": "Matthew",
   "cat": "numbers",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "mat-079",
@@ -517,7 +517,7 @@
   "ref": "Matthew 26:73",
   "book": "Matthew",
   "cat": "events",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "mat-080",
@@ -531,7 +531,7 @@
   "ref": "Matthew 27:20-21",
   "book": "Matthew",
   "cat": "people",
-  "diff": 1
+  "diff": 2
  },
  {
   "id": "mat-081",
@@ -545,7 +545,7 @@
   "ref": "Matthew 27:28",
   "book": "Matthew",
   "cat": "objects",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "mat-082",
@@ -559,7 +559,7 @@
   "ref": "Matthew 27:33",
   "book": "Matthew",
   "cat": "places",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "mat-083",
@@ -573,7 +573,7 @@
   "ref": "Matthew 27:34",
   "book": "Matthew",
   "cat": "objects",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "mat-084",
@@ -587,7 +587,7 @@
   "ref": "Matthew 27:57",
   "book": "Matthew",
   "cat": "places",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "mrk-033",
@@ -601,7 +601,7 @@
   "ref": "Mark 1:7",
   "book": "Mark",
   "cat": "sayings",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "mrk-034",
@@ -629,7 +629,7 @@
   "ref": "Mark 1:13",
   "book": "Mark",
   "cat": "objects",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "mrk-036",
@@ -643,7 +643,7 @@
   "ref": "Mark 1:20",
   "book": "Mark",
   "cat": "people",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "mrk-037",
@@ -657,7 +657,7 @@
   "ref": "Mark 2:5",
   "book": "Mark",
   "cat": "sayings",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "mrk-038",
@@ -671,7 +671,7 @@
   "ref": "Mark 3:6",
   "book": "Mark",
   "cat": "people",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "mrk-039",
@@ -685,7 +685,7 @@
   "ref": "Mark 4:8",
   "book": "Mark",
   "cat": "numbers",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "mrk-040",
@@ -699,7 +699,7 @@
   "ref": "Mark 4:31",
   "book": "Mark",
   "cat": "objects",
-  "diff": 1
+  "diff": 2
  },
  {
   "id": "mrk-041",
@@ -713,7 +713,7 @@
   "ref": "Mark 4:39",
   "book": "Mark",
   "cat": "sayings",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "mrk-042",
@@ -727,7 +727,7 @@
   "ref": "Mark 5:26",
   "book": "Mark",
   "cat": "people",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "mrk-043",
@@ -741,7 +741,7 @@
   "ref": "Mark 6:3",
   "book": "Mark",
   "cat": "people",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "mrk-044",
@@ -755,7 +755,7 @@
   "ref": "Mark 6:40",
   "book": "Mark",
   "cat": "numbers",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "mrk-045",
@@ -769,7 +769,7 @@
   "ref": "Mark 6:45",
   "book": "Mark",
   "cat": "places",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "mrk-046",
@@ -783,7 +783,7 @@
   "ref": "Mark 7:26",
   "book": "Mark",
   "cat": "people",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "mrk-047",
@@ -797,7 +797,7 @@
   "ref": "Mark 8:10",
   "book": "Mark",
   "cat": "places",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "mrk-048",
@@ -811,7 +811,7 @@
   "ref": "Mark 8:15",
   "book": "Mark",
   "cat": "people",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "mrk-049",
@@ -825,7 +825,7 @@
   "ref": "Mark 9:2-8",
   "book": "Mark",
   "cat": "structure",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "mrk-050",
@@ -839,7 +839,7 @@
   "ref": "Mark 9:24",
   "book": "Mark",
   "cat": "sayings",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "mrk-051",
@@ -853,7 +853,7 @@
   "ref": "Mark 10:21",
   "book": "Mark",
   "cat": "sayings",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "mrk-052",
@@ -867,7 +867,7 @@
   "ref": "Mark 10:50",
   "book": "Mark",
   "cat": "objects",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "mrk-053",
@@ -881,7 +881,7 @@
   "ref": "Mark 12:26",
   "book": "Mark",
   "cat": "structure",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "mrk-054",
@@ -895,7 +895,7 @@
   "ref": "Mark 12:29",
   "book": "Mark",
   "cat": "law-worship",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "mrk-055",
@@ -909,7 +909,7 @@
   "ref": "Mark 13:3",
   "book": "Mark",
   "cat": "places",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "mrk-056",
@@ -923,7 +923,7 @@
   "ref": "Mark 14:1",
   "book": "Mark",
   "cat": "numbers",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "mrk-057",
@@ -937,7 +937,7 @@
   "ref": "Mark 14:36",
   "book": "Mark",
   "cat": "sayings",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "mrk-058",
@@ -951,7 +951,7 @@
   "ref": "Mark 14:62",
   "book": "Mark",
   "cat": "sayings",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "mrk-059",
@@ -965,7 +965,7 @@
   "ref": "Mark 15:7",
   "book": "Mark",
   "cat": "events",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "mrk-060",
@@ -979,7 +979,7 @@
   "ref": "Mark 15:35",
   "book": "Mark",
   "cat": "people",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "mrk-061",
@@ -993,7 +993,7 @@
   "ref": "Mark 15:38",
   "book": "Mark",
   "cat": "objects",
-  "diff": 1
+  "diff": 2
  },
  {
   "id": "mrk-062",
@@ -1007,7 +1007,7 @@
   "ref": "Mark 15:44-45",
   "book": "Mark",
   "cat": "people",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "mrk-063",
@@ -1021,7 +1021,7 @@
   "ref": "Mark 16:7",
   "book": "Mark",
   "cat": "people",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "mrk-064",
@@ -1035,7 +1035,7 @@
   "ref": "Mark 16:8",
   "book": "Mark",
   "cat": "structure",
-  "diff": 1,
+  "diff": 2,
   "note": "Mark has sixteen chapters; Matthew has twenty-eight, Luke twenty-four and John twenty-one."
  },
  {
@@ -1050,7 +1050,7 @@
   "ref": "Luke 1:20",
   "book": "Luke",
   "cat": "events",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "luk-046",
@@ -1064,7 +1064,7 @@
   "ref": "Luke 1:46",
   "book": "Luke",
   "cat": "sayings",
-  "diff": 1
+  "diff": 2
  },
  {
   "id": "luk-047",
@@ -1078,7 +1078,7 @@
   "ref": "Luke 1:59",
   "book": "Luke",
   "cat": "people",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "luk-048",
@@ -1092,7 +1092,7 @@
   "ref": "Luke 2:1",
   "book": "Luke",
   "cat": "people",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "luk-049",
@@ -1134,7 +1134,7 @@
   "ref": "Luke 2:21",
   "book": "Luke",
   "cat": "law-worship",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "luk-052",
@@ -1148,7 +1148,7 @@
   "ref": "Luke 2:25-28",
   "book": "Luke",
   "cat": "people",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "luk-053",
@@ -1162,7 +1162,7 @@
   "ref": "Luke 2:36",
   "book": "Luke",
   "cat": "people",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "luk-054",
@@ -1176,7 +1176,7 @@
   "ref": "Luke 3:1",
   "book": "Luke",
   "cat": "people",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "luk-055",
@@ -1190,7 +1190,7 @@
   "ref": "Luke 3:14",
   "book": "Luke",
   "cat": "people",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "luk-056",
@@ -1204,7 +1204,7 @@
   "ref": "Luke 3:23-38",
   "book": "Luke",
   "cat": "structure",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "luk-057",
@@ -1218,7 +1218,7 @@
   "ref": "Luke 3:23",
   "book": "Luke",
   "cat": "people",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "luk-058",
@@ -1232,7 +1232,7 @@
   "ref": "Luke 3:31",
   "book": "Luke",
   "cat": "people",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "luk-059",
@@ -1246,7 +1246,7 @@
   "ref": "Luke 4:17",
   "book": "Luke",
   "cat": "people",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "luk-060",
@@ -1260,7 +1260,7 @@
   "ref": "Luke 4:26",
   "book": "Luke",
   "cat": "places",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "luk-061",
@@ -1274,7 +1274,7 @@
   "ref": "Luke 6:15",
   "book": "Luke",
   "cat": "people",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "luk-062",
@@ -1288,7 +1288,7 @@
   "ref": "Luke 7:40",
   "book": "Luke",
   "cat": "people",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "luk-063",
@@ -1302,7 +1302,7 @@
   "ref": "Luke 8:2",
   "book": "Luke",
   "cat": "numbers",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "luk-064",
@@ -1316,7 +1316,7 @@
   "ref": "Luke 8:3",
   "book": "Luke",
   "cat": "people",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "luk-065",
@@ -1330,7 +1330,7 @@
   "ref": "Luke 9:28",
   "book": "Luke",
   "cat": "numbers",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "luk-066",
@@ -1344,7 +1344,7 @@
   "ref": "Luke 9:62",
   "book": "Luke",
   "cat": "objects",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "luk-067",
@@ -1358,7 +1358,7 @@
   "ref": "Luke 10:32",
   "book": "Luke",
   "cat": "people",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "luk-068",
@@ -1372,7 +1372,7 @@
   "ref": "Luke 10:39",
   "book": "Luke",
   "cat": "people",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "luk-069",
@@ -1386,7 +1386,7 @@
   "ref": "Luke 12:24",
   "book": "Luke",
   "cat": "objects",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "luk-070",
@@ -1400,7 +1400,7 @@
   "ref": "Luke 13:1",
   "book": "Luke",
   "cat": "people",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "luk-071",
@@ -1414,7 +1414,7 @@
   "ref": "Luke 13:11",
   "book": "Luke",
   "cat": "numbers",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "luk-072",
@@ -1428,7 +1428,7 @@
   "ref": "Luke 14:2",
   "book": "Luke",
   "cat": "objects",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "luk-073",
@@ -1442,7 +1442,7 @@
   "ref": "Luke 14:19",
   "book": "Luke",
   "cat": "numbers",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "luk-074",
@@ -1456,7 +1456,7 @@
   "ref": "Luke 14:31",
   "book": "Luke",
   "cat": "numbers",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "luk-075",
@@ -1470,7 +1470,7 @@
   "ref": "Luke 15:8",
   "book": "Luke",
   "cat": "numbers",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "luk-076",
@@ -1498,7 +1498,7 @@
   "ref": "Luke 16:7",
   "book": "Luke",
   "cat": "numbers",
-  "diff": 4,
+  "diff": 5,
   "note": "The bill of a hundred jugs of olive oil is cut to fifty."
  },
  {
@@ -1513,7 +1513,7 @@
   "ref": "Luke 17:32",
   "book": "Luke",
   "cat": "sayings",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "luk-079",
@@ -1527,7 +1527,7 @@
   "ref": "Luke 19:4",
   "book": "Luke",
   "cat": "objects",
-  "diff": 1
+  "diff": 2
  },
  {
   "id": "luk-080",
@@ -1541,7 +1541,7 @@
   "ref": "Luke 19:20",
   "book": "Luke",
   "cat": "objects",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "luk-081",
@@ -1555,7 +1555,7 @@
   "ref": "Luke 19:40",
   "book": "Luke",
   "cat": "sayings",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "luk-082",
@@ -1569,7 +1569,7 @@
   "ref": "Luke 22:41",
   "book": "Luke",
   "cat": "numbers",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "luk-083",
@@ -1583,7 +1583,7 @@
   "ref": "Luke 22:61",
   "book": "Luke",
   "cat": "structure",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "luk-084",
@@ -1597,7 +1597,7 @@
   "ref": "Luke 23:12",
   "book": "Luke",
   "cat": "people",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "luk-085",
@@ -1611,7 +1611,7 @@
   "ref": "Luke 23:28",
   "book": "Luke",
   "cat": "sayings",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "luk-086",
@@ -1625,7 +1625,7 @@
   "ref": "Luke 23:43",
   "book": "Luke",
   "cat": "sayings",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "luk-087",
@@ -1639,7 +1639,7 @@
   "ref": "Luke 24:30-31",
   "book": "Luke",
   "cat": "events",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "luk-088",
@@ -1653,7 +1653,7 @@
   "ref": "Luke 24:53",
   "book": "Luke",
   "cat": "places",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "jhn-043",
@@ -1667,7 +1667,7 @@
   "ref": "John 1:1",
   "book": "John",
   "cat": "structure",
-  "diff": 1
+  "diff": 2
  },
  {
   "id": "jhn-044",
@@ -1681,7 +1681,7 @@
   "ref": "John 1:42",
   "book": "John",
   "cat": "people",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "jhn-045",
@@ -1695,7 +1695,7 @@
   "ref": "John 1:48",
   "book": "John",
   "cat": "objects",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "jhn-046",
@@ -1709,7 +1709,7 @@
   "ref": "John 2:5",
   "book": "John",
   "cat": "sayings",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "jhn-047",
@@ -1737,7 +1737,7 @@
   "ref": "John 2:15",
   "book": "John",
   "cat": "objects",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "jhn-049",
@@ -1751,7 +1751,7 @@
   "ref": "John 3:2",
   "book": "John",
   "cat": "events",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "jhn-050",
@@ -1779,7 +1779,7 @@
   "ref": "John 3:30",
   "book": "John",
   "cat": "sayings",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "jhn-052",
@@ -1793,7 +1793,7 @@
   "ref": "John 4:28",
   "book": "John",
   "cat": "objects",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "jhn-053",
@@ -1807,7 +1807,7 @@
   "ref": "John 4:35",
   "book": "John",
   "cat": "numbers",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "jhn-054",
@@ -1821,7 +1821,7 @@
   "ref": "John 4:40",
   "book": "John",
   "cat": "numbers",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "jhn-055",
@@ -1835,7 +1835,7 @@
   "ref": "John 5:2",
   "book": "John",
   "cat": "numbers",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "jhn-056",
@@ -1849,7 +1849,7 @@
   "ref": "John 6:8-9",
   "book": "John",
   "cat": "people",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "jhn-057",
@@ -1863,7 +1863,7 @@
   "ref": "John 6:9",
   "book": "John",
   "cat": "objects",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "jhn-058",
@@ -1877,7 +1877,7 @@
   "ref": "John 6:68",
   "book": "John",
   "cat": "sayings",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "jhn-059",
@@ -1891,7 +1891,7 @@
   "ref": "John 7:22-23",
   "book": "John",
   "cat": "law-worship",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "jhn-060",
@@ -1905,7 +1905,7 @@
   "ref": "John 8:57",
   "book": "John",
   "cat": "numbers",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "jhn-061",
@@ -1919,7 +1919,7 @@
   "ref": "John 9:20-21",
   "book": "John",
   "cat": "sayings",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "jhn-062",
@@ -1933,7 +1933,7 @@
   "ref": "John 10:12",
   "book": "John",
   "cat": "people",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "jhn-063",
@@ -1947,7 +1947,7 @@
   "ref": "John 11:9",
   "book": "John",
   "cat": "numbers",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "jhn-064",
@@ -1961,7 +1961,7 @@
   "ref": "John 11:24-25",
   "book": "John",
   "cat": "sayings",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "jhn-065",
@@ -1975,7 +1975,7 @@
   "ref": "John 12:6",
   "book": "John",
   "cat": "objects",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "jhn-066",
@@ -1989,7 +1989,7 @@
   "ref": "John 12:10",
   "book": "John",
   "cat": "people",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "jhn-067",
@@ -2003,7 +2003,7 @@
   "ref": "John 12:13",
   "book": "John",
   "cat": "structure",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "jhn-068",
@@ -2017,7 +2017,7 @@
   "ref": "John 12:20-21",
   "book": "John",
   "cat": "people",
-  "diff": 3,
+  "diff": 4,
   "note": "Philip tells Andrew, and the two of them tell Jesus."
  },
  {
@@ -2032,7 +2032,7 @@
   "ref": "John 12:29",
   "book": "John",
   "cat": "events",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "jhn-070",
@@ -2046,7 +2046,7 @@
   "ref": "John 13:30",
   "book": "John",
   "cat": "sayings",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "jhn-071",
@@ -2074,7 +2074,7 @@
   "ref": "John 15:5",
   "book": "John",
   "cat": "sayings",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "jhn-073",
@@ -2088,7 +2088,7 @@
   "ref": "John 18:6",
   "book": "John",
   "cat": "events",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "jhn-074",
@@ -2102,7 +2102,7 @@
   "ref": "John 18:16-17",
   "book": "John",
   "cat": "people",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "jhn-075",
@@ -2116,7 +2116,7 @@
   "ref": "John 19:15",
   "book": "John",
   "cat": "sayings",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "jhn-076",
@@ -2130,7 +2130,7 @@
   "ref": "John 19:26-27",
   "book": "John",
   "cat": "people",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "jhn-077",
@@ -2144,7 +2144,7 @@
   "ref": "John 19:29",
   "book": "John",
   "cat": "objects",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "jhn-078",
@@ -2158,7 +2158,7 @@
   "ref": "John 19:39",
   "book": "John",
   "cat": "numbers",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "jhn-079",
@@ -2172,7 +2172,7 @@
   "ref": "John 20:16",
   "book": "John",
   "cat": "sayings",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "jhn-080",
@@ -2186,7 +2186,7 @@
   "ref": "John 20:22",
   "book": "John",
   "cat": "events",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "jhn-081",
@@ -2214,7 +2214,7 @@
   "ref": "John 20:31",
   "book": "John",
   "cat": "structure",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "jhn-083",
@@ -2228,7 +2228,7 @@
   "ref": "John 21:2",
   "book": "John",
   "cat": "places",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "jhn-084",
@@ -2242,6 +2242,6 @@
   "ref": "John 21:15-17",
   "book": "John",
   "cat": "numbers",
-  "diff": 1
+  "diff": 2
  }
 ]

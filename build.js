@@ -37,11 +37,12 @@ for (const f of fs.readdirSync(dir).filter((f) => /^\d\d-.*\.json$/.test(f)).sor
     if (!ok) continue;
     if (!bookSet.has(q.book)) fail('unknown book ' + q.book);
     if (!cats.has(q.cat)) fail('unknown cat ' + q.cat);
-    if (![1, 2, 3, 4].includes(q.diff)) fail('bad diff');
-    if (!Array.isArray(q.d) || q.d.length !== 3) fail('need exactly 3 distractors');
+    if (![1, 2, 3, 4, 5].includes(q.diff)) fail('bad diff');
+    // Three wrong answers, except where only fewer exist (Old or New Testament).
+    if (!Array.isArray(q.d) || q.d.length < 1 || q.d.length > 3) fail('need 1 to 3 distractors');
     else {
       const set = new Set([q.a, ...q.d].map(norm));
-      if (set.size !== 4) fail('answer and distractors are not four distinct options');
+      if (set.size !== q.d.length + 1) fail('answer and distractors are not distinct');
     }
     const text = [q.q, q.a, ...(q.d || []), q.note || ''].join(' ');
     if (dash.test(text)) {
@@ -56,9 +57,9 @@ for (const f of fs.readdirSync(dir).filter((f) => /^\d\d-.*\.json$/.test(f)).sor
     const cap = (t) => { t = t.trim(); return t.charAt(0).toUpperCase() + t.slice(1); };
     const o = { id: q.id, q: q.q.trim(), a: cap(q.a), d: q.d.map(cap), ref: q.ref.trim(), book: q.book, cat: q.cat, diff: q.diff };
     if (q.note) o.note = q.note.trim();
-    // Questions that ask for a chapter or verse number: never below level 3, and marked so the app
+    // Questions that ask for a chapter or verse number: never below level 4, and marked so the app
     // can keep them out of the Beginner and Easy settings altogether.
-    if (asksRef(o)) { o.cv = 1; if (o.diff < 3) { o.diff = 3; bumped++; } }
+    if (asksRef(o)) { o.cv = 1; if (o.diff < 4) { o.diff = 4; bumped++; } }
     questions.push(o);
   }
 }
@@ -67,7 +68,7 @@ const groups = [];
 for (const g of fs.existsSync(path.join(dir, 'groups.json')) ? read('groups.json') : []) {
   const items = [...new Set((g.items || []).map((s) => String(s).trim()))];
   if (!g.title || items.length < 4) { bad('groups.json', g.id, 'needs a title and 4+ items'); continue; }
-  groups.push({ id: g.id, title: g.title, items, diff: [1, 2, 3, 4].includes(g.diff) ? g.diff : 2 });
+  groups.push({ id: g.id, title: g.title, items, diff: [1, 2, 3, 4, 5].includes(g.diff) ? g.diff : 3 });
 }
 
 const words = [];
@@ -85,7 +86,7 @@ const sequences = [];
 for (const s of fs.existsSync(path.join(dir, 'sequences.json')) ? read('sequences.json') : []) {
   const items = (s.items || []).map((x) => String(x).trim());
   if (!s.title || items.length < 5 || new Set(items).size !== items.length) { bad('sequences.json', s.id, 'needs a title and 5+ distinct items'); continue; }
-  sequences.push({ id: s.id, title: s.title, prompt: s.prompt || 'First to last', items, ref: s.ref || '', diff: [1, 2, 3, 4].includes(s.diff) ? s.diff : 2 });
+  sequences.push({ id: s.id, title: s.title, prompt: s.prompt || 'First to last', items, ref: s.ref || '', diff: [1, 2, 3, 4, 5].includes(s.diff) ? s.diff : 3 });
 }
 
 fs.writeFileSync(path.join(__dirname, 'data.js'),
@@ -106,11 +107,11 @@ for (const q of questions) {
   seenA.set(k, (seenA.get(k) || []).concat(q));
 }
 
-const byDiff = [0, 0, 0, 0, 0];
+const byDiff = [0, 0, 0, 0, 0, 0];
 const byBook = {};
 for (const q of questions) { byDiff[q.diff]++; byBook[q.book] = (byBook[q.book] || 0) + 1; }
-console.log(`questions ${questions.length}  (level 1: ${byDiff[1]}, 2: ${byDiff[2]}, 3: ${byDiff[3]}, 4: ${byDiff[4]})`);
-console.log(`chapter-and-verse questions ${questions.filter((q) => q.cv).length} (${bumped} raised to level 3)`);
+console.log(`questions ${questions.length}  (level 1: ${byDiff[1]}, 2: ${byDiff[2]}, 3: ${byDiff[3]}, 4: ${byDiff[4]}, 5: ${byDiff[5]})`);
+console.log(`chapter-and-verse questions ${questions.filter((q) => q.cv).length} (${bumped} raised to level 4)`);
 console.log(`groups ${groups.length}, words ${words.length}, sequences ${sequences.length}`);
 const thin = B.books.filter((b) => (byBook[b.name] || 0) < 4).map((b) => `${b.name} (${byBook[b.name] || 0})`);
 if (thin.length) console.log('thin books: ' + thin.join(', '));

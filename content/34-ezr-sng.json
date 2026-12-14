@@ -1,0 +1,423 @@
+[
+ {
+  "id": "ezr-025",
+  "q": "In the book of Ezra, from which land of exile did the Jews return to Jerusalem?",
+  "a": "Babylon",
+  "d": [
+   "Egypt",
+   "Assyria",
+   "Edom"
+  ],
+  "ref": "Ezra 2:1",
+  "book": "Ezra",
+  "cat": "places",
+  "diff": 2
+ },
+ {
+  "id": "est-036",
+  "q": "When the king asked Esther what she wanted, to what did she invite him and Haman?",
+  "a": "A banquet",
+  "d": [
+   "A wedding",
+   "A sacrifice",
+   "A royal hunt"
+  ],
+  "ref": "Esther 5:4",
+  "book": "Esther",
+  "cat": "events",
+  "diff": 2
+ },
+ {
+  "id": "est-037",
+  "q": "For whom had Haman prepared the gallows on which he himself was hanged?",
+  "a": "Mordecai",
+  "d": [
+   "Esther",
+   "Ahasuerus",
+   "Nehemiah"
+  ],
+  "ref": "Esther 7:10",
+  "book": "Esther",
+  "cat": "people",
+  "diff": 2
+ },
+ {
+  "id": "est-038",
+  "q": "How much of his kingdom did the king say he would give Esther if she asked for it?",
+  "a": "Half",
+  "d": [
+   "A third",
+   "A tenth",
+   "A quarter"
+  ],
+  "ref": "Esther 5:3",
+  "book": "Esther",
+  "cat": "numbers",
+  "diff": 2
+ },
+ {
+  "id": "est-039",
+  "q": "What did Mordecai put on when he learned of the decree to destroy the Jews?",
+  "a": "Sackcloth and ashes",
+  "d": [
+   "A robe of fine linen",
+   "A priest's linen ephod",
+   "A soldier's coat of mail"
+  ],
+  "ref": "Esther 4:1",
+  "book": "Esther",
+  "cat": "objects",
+  "diff": 2
+ },
+ {
+  "id": "est-040",
+  "q": "What happened to the queen who refused to come before King Ahasuerus at his banquet?",
+  "a": "She was removed as queen",
+  "d": [
+   "She was put to death",
+   "She was sent to prison",
+   "She was sold as a slave"
+  ],
+  "ref": "Esther 1:19",
+  "book": "Esther",
+  "cat": "events",
+  "diff": 2
+ },
+ {
+  "id": "job-043",
+  "q": "Which Old Testament sufferer said, \"I know that my Redeemer lives\"?",
+  "a": "Job",
+  "d": [
+   "David",
+   "Jeremiah",
+   "Isaiah"
+  ],
+  "ref": "Job 19:25",
+  "book": "Job",
+  "cat": "sayings",
+  "diff": 2
+ },
+ {
+  "id": "job-044",
+  "q": "At the end of the book of Job, with whom did the LORD say he was angry because they had not spoken rightly of him?",
+  "a": "Job's friends",
+  "d": [
+   "Job's wife",
+   "Job's sons",
+   "Job's servants"
+  ],
+  "ref": "Job 42:7",
+  "book": "Job",
+  "cat": "people",
+  "diff": 2
+ },
+ {
+  "id": "psa-084",
+  "q": "Complete the line: \"God is our refuge and ___, a very present help in trouble.\"",
+  "a": "strength",
+  "d": [
+   "salvation",
+   "deliverer",
+   "shield"
+  ],
+  "ref": "Psalm 46:1",
+  "book": "Psalms",
+  "cat": "sayings",
+  "diff": 2
+ },
+ {
+  "id": "psa-085",
+  "q": "Complete the line from the psalms: \"we are his people, and the ___ of his pasture.\"",
+  "a": "sheep",
+  "d": [
+   "cattle",
+   "goats",
+   "deer"
+  ],
+  "ref": "Psalm 100:3",
+  "book": "Psalms",
+  "cat": "objects",
+  "diff": 2
+ },
+ {
+  "id": "psa-086",
+  "q": "Complete the line: \"Enter his gates with ___, and his courts with praise.\"",
+  "a": "thanksgiving",
+  "d": [
+   "joyful singing",
+   "gladness",
+   "burnt offerings"
+  ],
+  "ref": "Psalm 100:4",
+  "book": "Psalms",
+  "cat": "law-worship",
+  "diff": 2
+ },
+ {
+  "id": "psa-087",
+  "q": "According to the psalms, God removes our transgressions from us as far as the east is from what?",
+  "a": "The west",
+  "d": [
+   "The north",
+   "The sea",
+   "The sky"
+  ],
+  "ref": "Psalm 103:12",
+  "book": "Psalms",
+  "cat": "sayings",
+  "diff": 2
+ },
+ {
+  "id": "psa-088",
+  "q": "Complete the line: \"The LORD is my light and my ___; whom shall I fear?\"",
+  "a": "salvation",
+  "d": [
+   "protector",
+   "strength",
+   "shield"
+  ],
+  "ref": "Psalm 27:1",
+  "book": "Psalms",
+  "cat": "sayings",
+  "diff": 2
+ },
+ {
+  "id": "psa-089",
+  "q": "Complete the line: \"The ___ is the LORD's and all that is in it.\"",
+  "a": "earth",
+  "d": [
+   "temple",
+   "kingdom",
+   "harvest"
+  ],
+  "ref": "Psalm 24:1",
+  "book": "Psalms",
+  "cat": "objects",
+  "diff": 2
+ },
+ {
+  "id": "psa-090",
+  "q": "Complete the line: \"Unless the LORD builds ___, those who build it labor in vain.\"",
+  "a": "the house",
+  "d": [
+   "the wall",
+   "the city",
+   "the altar"
+  ],
+  "ref": "Psalm 127:1",
+  "book": "Psalms",
+  "cat": "objects",
+  "diff": 2
+ },
+ {
+  "id": "psa-091",
+  "q": "Complete the line: \"How very good and pleasant it is when kindred live together in ___!\"",
+  "a": "unity",
+  "d": [
+   "peace",
+   "plenty",
+   "safety"
+  ],
+  "ref": "Psalm 133:1",
+  "book": "Psalms",
+  "cat": "sayings",
+  "diff": 2
+ },
+ {
+  "id": "psa-092",
+  "q": "According to the psalms, a day in God's courts is better than how many elsewhere?",
+  "a": "A thousand",
+  "d": [
+   "A hundred",
+   "Seventy",
+   "Ten thousand"
+  ],
+  "ref": "Psalm 84:10",
+  "book": "Psalms",
+  "cat": "numbers",
+  "diff": 2
+ },
+ {
+  "id": "psa-093",
+  "q": "Complete the line: \"O sing to the LORD a new ___.\"",
+  "a": "song",
+  "d": [
+   "psalm",
+   "hymn",
+   "praise"
+  ],
+  "ref": "Psalm 96:1",
+  "book": "Psalms",
+  "cat": "objects",
+  "diff": 2
+ },
+ {
+  "id": "psa-094",
+  "q": "According to the psalms, who says in the heart, \"There is no God\"?",
+  "a": "The fool",
+  "d": [
+   "The rich",
+   "The foreigner",
+   "The sluggard"
+  ],
+  "ref": "Psalm 14:1",
+  "book": "Psalms",
+  "cat": "people",
+  "diff": 2
+ },
+ {
+  "id": "psa-095",
+  "q": "According to the psalms, whom will God command \"to guard you in all your ways\"?",
+  "a": "His angels",
+  "d": [
+   "His prophets",
+   "His priests",
+   "His shepherds"
+  ],
+  "ref": "Psalm 91:11",
+  "book": "Psalms",
+  "cat": "people",
+  "diff": 2,
+  "note": "The devil quotes this line to Jesus in the wilderness."
+ },
+ {
+  "id": "psa-096",
+  "q": "Complete the line: \"I praise you, for I am fearfully and wonderfully ___.\"",
+  "a": "made",
+  "d": [
+   "loved",
+   "known",
+   "kept"
+  ],
+  "ref": "Psalm 139:14",
+  "book": "Psalms",
+  "cat": "sayings",
+  "diff": 2
+ },
+ {
+  "id": "psa-097",
+  "q": "Complete the line from the psalms: \"Pray for the peace of ___.\"",
+  "a": "Jerusalem",
+  "d": [
+   "Israel",
+   "Judah",
+   "Bethlehem"
+  ],
+  "ref": "Psalm 122:6",
+  "book": "Psalms",
+  "cat": "places",
+  "diff": 2
+ },
+ {
+  "id": "psa-098",
+  "q": "With what call does the last psalm, and so the whole book of Psalms, end?",
+  "a": "Praise the LORD",
+  "d": [
+   "Fear the LORD",
+   "Wait for the LORD",
+   "Seek the LORD"
+  ],
+  "ref": "Psalm 150:6",
+  "book": "Psalms",
+  "cat": "structure",
+  "diff": 2
+ },
+ {
+  "id": "psa-099",
+  "q": "Complete the line: \"The LORD is my ___, my fortress, and my deliverer.\"",
+  "a": "rock",
+  "d": [
+   "tower",
+   "wall",
+   "anchor"
+  ],
+  "ref": "Psalm 18:2",
+  "book": "Psalms",
+  "cat": "objects",
+  "diff": 2
+ },
+ {
+  "id": "psa-100",
+  "q": "Complete the line: \"Be still, and know that I am ___.\"",
+  "a": "God",
+  "d": [
+   "the LORD",
+   "your shepherd",
+   "with you"
+  ],
+  "ref": "Psalm 46:10",
+  "book": "Psalms",
+  "cat": "sayings",
+  "diff": 1
+ },
+ {
+  "id": "pro-031",
+  "q": "Complete the proverb: \"In all your ways acknowledge him, and he will make straight your ___.\"",
+  "a": "paths",
+  "d": [
+   "steps",
+   "words",
+   "plans"
+  ],
+  "ref": "Proverbs 3:6",
+  "book": "Proverbs",
+  "cat": "sayings",
+  "diff": 2
+ },
+ {
+  "id": "pro-032",
+  "q": "The last chapter of Proverbs ends with a poem in praise of whom?",
+  "a": "A capable wife",
+  "d": [
+   "A wise king",
+   "A faithful friend",
+   "A diligent son"
+  ],
+  "ref": "Proverbs 31:10-31",
+  "book": "Proverbs",
+  "cat": "structure",
+  "diff": 2
+ },
+ {
+  "id": "pro-033",
+  "q": "The book of Proverbs opens, \"The proverbs of ___ son of David, king of Israel.\" Whose name fills the blank?",
+  "a": "Solomon",
+  "d": [
+   "Hezekiah",
+   "Josiah",
+   "Jehoshaphat"
+  ],
+  "ref": "Proverbs 1:1",
+  "book": "Proverbs",
+  "cat": "people",
+  "diff": 1
+ },
+ {
+  "id": "ecc-022",
+  "q": "Complete the line from the poem on times and seasons: \"a time to weep, and a time to ___.\"",
+  "a": "laugh",
+  "d": [
+   "sing",
+   "rest",
+   "rejoice"
+  ],
+  "ref": "Ecclesiastes 3:4",
+  "book": "Ecclesiastes",
+  "cat": "sayings",
+  "diff": 2
+ },
+ {
+  "id": "sng-017",
+  "q": "What is the subject of the poems that make up the Song of Solomon?",
+  "a": "Love between a man and a woman",
+  "d": [
+   "Grief over the fall of Jerusalem",
+   "The search for wisdom under the sun",
+   "Praise for the temple on Mount Zion"
+  ],
+  "ref": "Song of Solomon 1:2-4",
+  "book": "Song of Solomon",
+  "cat": "structure",
+  "diff": 2
+ }
+]

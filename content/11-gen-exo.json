@@ -39,7 +39,7 @@
     "ref": "Genesis 2:11",
     "book": "Genesis",
     "cat": "places",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "gen-084",
@@ -67,7 +67,7 @@
     "ref": "Genesis 3:6",
     "book": "Genesis",
     "cat": "structure",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "gen-086",
@@ -81,7 +81,7 @@
     "ref": "Genesis 3:7",
     "book": "Genesis",
     "cat": "objects",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "gen-087",
@@ -123,7 +123,7 @@
     "ref": "Genesis 4:16",
     "book": "Genesis",
     "cat": "places",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "gen-090",
@@ -137,7 +137,7 @@
     "ref": "Genesis 4:19",
     "book": "Genesis",
     "cat": "people",
-    "diff": 4,
+    "diff": 5,
     "note": "Naamah was the daughter of Zillah."
   },
   {
@@ -152,7 +152,7 @@
     "ref": "Genesis 4:22",
     "book": "Genesis",
     "cat": "people",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "gen-092",
@@ -166,7 +166,7 @@
     "ref": "Genesis 4:25",
     "book": "Genesis",
     "cat": "people",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "gen-093",
@@ -180,7 +180,7 @@
     "ref": "Genesis 5:21-24",
     "book": "Genesis",
     "cat": "people",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "gen-094",
@@ -209,7 +209,7 @@
     "ref": "Genesis 8:4",
     "book": "Genesis",
     "cat": "places",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "gen-096",
@@ -223,7 +223,7 @@
     "ref": "Genesis 8:11",
     "book": "Genesis",
     "cat": "objects",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "gen-097",
@@ -237,7 +237,7 @@
     "ref": "Genesis 10:8",
     "book": "Genesis",
     "cat": "people",
-    "diff": 4
+    "diff": 5
   },
   {
     "id": "gen-098",
@@ -251,7 +251,7 @@
     "ref": "Genesis 10:25",
     "book": "Genesis",
     "cat": "people",
-    "diff": 4,
+    "diff": 5,
     "note": "Peleg was a son of Eber and brother of Joktan."
   },
   {
@@ -266,7 +266,7 @@
     "ref": "Genesis 11:3",
     "book": "Genesis",
     "cat": "objects",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "gen-100",
@@ -294,7 +294,7 @@
     "ref": "Genesis 11:26",
     "book": "Genesis",
     "cat": "people",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "gen-102",
@@ -308,7 +308,7 @@
     "ref": "Genesis 11:27",
     "book": "Genesis",
     "cat": "people",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "gen-103",
@@ -322,7 +322,7 @@
     "ref": "Genesis 11:29",
     "book": "Genesis",
     "cat": "people",
-    "diff": 4,
+    "diff": 5,
     "note": "Milcah was the daughter of Haran."
   },
   {
@@ -337,7 +337,7 @@
     "ref": "Genesis 11:31",
     "book": "Genesis",
     "cat": "places",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "gen-105",
@@ -351,7 +351,7 @@
     "ref": "Genesis 12:10",
     "book": "Genesis",
     "cat": "places",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "gen-106",
@@ -365,7 +365,7 @@
     "ref": "Genesis 14:2",
     "book": "Genesis",
     "cat": "people",
-    "diff": 4,
+    "diff": 5,
     "note": "Birsha was king of Gomorrah."
   },
   {
@@ -380,7 +380,7 @@
     "ref": "Genesis 14:3",
     "book": "Genesis",
     "cat": "places",
-    "diff": 4
+    "diff": 5
   },
   {
     "id": "gen-108",
@@ -394,7 +394,7 @@
     "ref": "Genesis 14:20",
     "book": "Genesis",
     "cat": "numbers",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "gen-109",
@@ -408,7 +408,7 @@
     "ref": "Genesis 15:6",
     "book": "Genesis",
     "cat": "structure",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "gen-110",
@@ -422,7 +422,7 @@
     "ref": "Genesis 15:13",
     "book": "Genesis",
     "cat": "numbers",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "gen-111",
@@ -436,7 +436,7 @@
     "ref": "Genesis 16:15",
     "book": "Genesis",
     "cat": "people",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "gen-112",
@@ -450,7 +450,7 @@
     "ref": "Genesis 16:16",
     "book": "Genesis",
     "cat": "numbers",
-    "diff": 4
+    "diff": 5
   },
   {
     "id": "gen-113",
@@ -464,7 +464,7 @@
     "ref": "Genesis 17:10-11",
     "book": "Genesis",
     "cat": "structure",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "gen-114",
@@ -478,7 +478,7 @@
     "ref": "Genesis 18:10-12",
     "book": "Genesis",
     "cat": "people",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "gen-115",
@@ -492,7 +492,7 @@
     "ref": "Genesis 19:24-25",
     "book": "Genesis",
     "cat": "structure",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "gen-116",
@@ -520,7 +520,7 @@
     "ref": "Genesis 19:38",
     "book": "Genesis",
     "cat": "people",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "gen-118",
@@ -534,7 +534,7 @@
     "ref": "Genesis 21:5",
     "book": "Genesis",
     "cat": "numbers",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "gen-119",
@@ -548,7 +548,7 @@
     "ref": "Genesis 21:21",
     "book": "Genesis",
     "cat": "places",
-    "diff": 4
+    "diff": 5
   },
   {
     "id": "gen-120",
@@ -562,7 +562,7 @@
     "ref": "Genesis 22:14",
     "book": "Genesis",
     "cat": "sayings",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "gen-121",
@@ -576,7 +576,7 @@
     "ref": "Genesis 23:1",
     "book": "Genesis",
     "cat": "numbers",
-    "diff": 4
+    "diff": 5
   },
   {
     "id": "gen-122",
@@ -590,7 +590,7 @@
     "ref": "Genesis 23:2",
     "book": "Genesis",
     "cat": "places",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "gen-123",
@@ -604,7 +604,7 @@
     "ref": "Genesis 24:2-9",
     "book": "Genesis",
     "cat": "events",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "gen-124",
@@ -618,7 +618,7 @@
     "ref": "Genesis 24:19",
     "book": "Genesis",
     "cat": "events",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "gen-125",
@@ -632,7 +632,7 @@
     "ref": "Genesis 24:15",
     "book": "Genesis",
     "cat": "structure",
-    "diff": 3,
+    "diff": 4,
     "note": "With 67 verses it is the longest chapter in Genesis."
   },
   {
@@ -647,7 +647,7 @@
     "ref": "Genesis 26:20",
     "book": "Genesis",
     "cat": "places",
-    "diff": 4
+    "diff": 5
   },
   {
     "id": "gen-127",
@@ -675,7 +675,7 @@
     "ref": "Genesis 30:5-8",
     "book": "Genesis",
     "cat": "people",
-    "diff": 3,
+    "diff": 4,
     "note": "Gad and Asher were the sons of Zilpah."
   },
   {
@@ -690,7 +690,7 @@
     "ref": "Genesis 31:23",
     "book": "Genesis",
     "cat": "places",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "gen-130",
@@ -704,7 +704,7 @@
     "ref": "Genesis 31:34",
     "book": "Genesis",
     "cat": "objects",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "gen-131",
@@ -718,7 +718,7 @@
     "ref": "Genesis 32:28",
     "book": "Genesis",
     "cat": "people",
-    "diff": 1
+    "diff": 2
   },
   {
     "id": "gen-132",
@@ -732,7 +732,7 @@
     "ref": "Genesis 32:30",
     "book": "Genesis",
     "cat": "places",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "gen-133",
@@ -746,7 +746,7 @@
     "ref": "Genesis 34:2",
     "book": "Genesis",
     "cat": "people",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "gen-134",
@@ -760,7 +760,7 @@
     "ref": "Genesis 35:4",
     "book": "Genesis",
     "cat": "objects",
-    "diff": 4
+    "diff": 5
   },
   {
     "id": "gen-135",
@@ -774,7 +774,7 @@
     "ref": "Genesis 35:28",
     "book": "Genesis",
     "cat": "numbers",
-    "diff": 4
+    "diff": 5
   },
   {
     "id": "gen-136",
@@ -788,7 +788,7 @@
     "ref": "Genesis 36:31-32",
     "book": "Genesis",
     "cat": "people",
-    "diff": 4,
+    "diff": 5,
     "note": "Bela was the son of Beor, and his city was Dinhabah."
   },
   {
@@ -803,7 +803,7 @@
     "ref": "Genesis 37:2",
     "book": "Genesis",
     "cat": "structure",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "gen-138",
@@ -817,7 +817,7 @@
     "ref": "Genesis 37:9",
     "book": "Genesis",
     "cat": "numbers",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "gen-139",
@@ -831,7 +831,7 @@
     "ref": "Genesis 37:21-22",
     "book": "Genesis",
     "cat": "people",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "gen-140",
@@ -845,7 +845,7 @@
     "ref": "Genesis 37:31-32",
     "book": "Genesis",
     "cat": "objects",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "gen-141",
@@ -859,7 +859,7 @@
     "ref": "Genesis 38:1",
     "book": "Genesis",
     "cat": "people",
-    "diff": 4
+    "diff": 5
   },
   {
     "id": "gen-142",
@@ -873,7 +873,7 @@
     "ref": "Genesis 38:18",
     "book": "Genesis",
     "cat": "objects",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "gen-143",
@@ -887,7 +887,7 @@
     "ref": "Genesis 40:20-22",
     "book": "Genesis",
     "cat": "events",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "gen-144",
@@ -901,7 +901,7 @@
     "ref": "Genesis 41:2",
     "book": "Genesis",
     "cat": "numbers",
-    "diff": 1
+    "diff": 2
   },
   {
     "id": "gen-145",
@@ -915,7 +915,7 @@
     "ref": "Genesis 41:34",
     "book": "Genesis",
     "cat": "numbers",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "gen-146",
@@ -929,7 +929,7 @@
     "ref": "Genesis 41:46",
     "book": "Genesis",
     "cat": "numbers",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "gen-147",
@@ -943,7 +943,7 @@
     "ref": "Genesis 42:24",
     "book": "Genesis",
     "cat": "people",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "gen-148",
@@ -957,7 +957,7 @@
     "ref": "Genesis 44:2",
     "book": "Genesis",
     "cat": "objects",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "gen-149",
@@ -971,7 +971,7 @@
     "ref": "Genesis 46:1-2",
     "book": "Genesis",
     "cat": "places",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "gen-150",
@@ -985,7 +985,7 @@
     "ref": "Genesis 46:34",
     "book": "Genesis",
     "cat": "objects",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "gen-151",
@@ -999,7 +999,7 @@
     "ref": "Genesis 47:22",
     "book": "Genesis",
     "cat": "events",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "gen-152",
@@ -1013,7 +1013,7 @@
     "ref": "Genesis 47:28",
     "book": "Genesis",
     "cat": "numbers",
-    "diff": 4
+    "diff": 5
   },
   {
     "id": "gen-153",
@@ -1027,7 +1027,7 @@
     "ref": "Genesis 48:14",
     "book": "Genesis",
     "cat": "people",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "gen-154",
@@ -1041,7 +1041,7 @@
     "ref": "Genesis 49:9",
     "book": "Genesis",
     "cat": "sayings",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "gen-155",
@@ -1055,7 +1055,7 @@
     "ref": "Genesis 49:13",
     "book": "Genesis",
     "cat": "sayings",
-    "diff": 4
+    "diff": 5
   },
   {
     "id": "gen-156",
@@ -1069,7 +1069,7 @@
     "ref": "Genesis 49:27",
     "book": "Genesis",
     "cat": "sayings",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "gen-157",
@@ -1083,7 +1083,7 @@
     "ref": "Genesis 50:3",
     "book": "Genesis",
     "cat": "numbers",
-    "diff": 4,
+    "diff": 5,
     "note": "Forty days were required for the embalming."
   },
   {
@@ -1098,7 +1098,7 @@
     "ref": "Genesis 50:20",
     "book": "Genesis",
     "cat": "sayings",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "gen-159",
@@ -1112,7 +1112,7 @@
     "ref": "Genesis 50:23",
     "book": "Genesis",
     "cat": "people",
-    "diff": 4
+    "diff": 5
   },
   {
     "id": "gen-160",
@@ -1126,7 +1126,7 @@
     "ref": "Genesis 50:25",
     "book": "Genesis",
     "cat": "objects",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "exo-061",
@@ -1140,7 +1140,7 @@
     "ref": "Exodus 1:8",
     "book": "Exodus",
     "cat": "people",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "exo-062",
@@ -1154,7 +1154,7 @@
     "ref": "Exodus 2:1",
     "book": "Exodus",
     "cat": "people",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "exo-063",
@@ -1168,7 +1168,7 @@
     "ref": "Exodus 2:16",
     "book": "Exodus",
     "cat": "numbers",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "exo-064",
@@ -1182,7 +1182,7 @@
     "ref": "Exodus 3:5",
     "book": "Exodus",
     "cat": "objects",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "exo-065",
@@ -1210,7 +1210,7 @@
     "ref": "Exodus 3:14",
     "book": "Exodus",
     "cat": "sayings",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "exo-067",
@@ -1224,7 +1224,7 @@
     "ref": "Exodus 6:3",
     "book": "Exodus",
     "cat": "sayings",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "exo-068",
@@ -1238,7 +1238,7 @@
     "ref": "Exodus 6:16",
     "book": "Exodus",
     "cat": "numbers",
-    "diff": 4,
+    "diff": 5,
     "note": "His son Kohath lived 133 years."
   },
   {
@@ -1253,7 +1253,7 @@
     "ref": "Exodus 6:20",
     "book": "Exodus",
     "cat": "people",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "exo-070",
@@ -1267,7 +1267,7 @@
     "ref": "Exodus 6:21",
     "book": "Exodus",
     "cat": "people",
-    "diff": 4
+    "diff": 5
   },
   {
     "id": "exo-071",
@@ -1281,7 +1281,7 @@
     "ref": "Exodus 6:23",
     "book": "Exodus",
     "cat": "people",
-    "diff": 4,
+    "diff": 5,
     "note": "She was the daughter of Amminadab and sister of Nahshon."
   },
   {
@@ -1296,7 +1296,7 @@
     "ref": "Exodus 6:25",
     "book": "Exodus",
     "cat": "people",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "exo-073",
@@ -1310,7 +1310,7 @@
     "ref": "Exodus 7:7",
     "book": "Exodus",
     "cat": "numbers",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "exo-074",
@@ -1324,7 +1324,7 @@
     "ref": "Exodus 7:20",
     "book": "Exodus",
     "cat": "events",
-    "diff": 1
+    "diff": 2
   },
   {
     "id": "exo-075",
@@ -1338,7 +1338,7 @@
     "ref": "Exodus 8:20-24",
     "book": "Exodus",
     "cat": "events",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "exo-076",
@@ -1352,7 +1352,7 @@
     "ref": "Exodus 9:8-10",
     "book": "Exodus",
     "cat": "objects",
-    "diff": 4
+    "diff": 5
   },
   {
     "id": "exo-077",
@@ -1366,7 +1366,7 @@
     "ref": "Exodus 10:19",
     "book": "Exodus",
     "cat": "objects",
-    "diff": 4,
+    "diff": 5,
     "note": "An east wind had brought the locusts."
   },
   {
@@ -1381,7 +1381,7 @@
     "ref": "Exodus 10:22",
     "book": "Exodus",
     "cat": "numbers",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "exo-079",
@@ -1395,7 +1395,7 @@
     "ref": "Exodus 12:6",
     "book": "Exodus",
     "cat": "law-worship",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "exo-080",
@@ -1409,7 +1409,7 @@
     "ref": "Exodus 12:8",
     "book": "Exodus",
     "cat": "law-worship",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "exo-081",
@@ -1423,7 +1423,7 @@
     "ref": "Exodus 12:29",
     "book": "Exodus",
     "cat": "events",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "exo-082",
@@ -1451,7 +1451,7 @@
     "ref": "Exodus 13:17",
     "book": "Exodus",
     "cat": "places",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "exo-084",
@@ -1465,7 +1465,7 @@
     "ref": "Exodus 13:21",
     "book": "Exodus",
     "cat": "objects",
-    "diff": 1,
+    "diff": 2,
     "note": "By night it was a pillar of fire."
   },
   {
@@ -1494,7 +1494,7 @@
     "ref": "Exodus 15:1",
     "book": "Exodus",
     "cat": "structure",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "exo-087",
@@ -1508,7 +1508,7 @@
     "ref": "Exodus 15:20",
     "book": "Exodus",
     "cat": "people",
-    "diff": 1
+    "diff": 2
   },
   {
     "id": "exo-088",
@@ -1522,7 +1522,7 @@
     "ref": "Exodus 15:22",
     "book": "Exodus",
     "cat": "places",
-    "diff": 4
+    "diff": 5
   },
   {
     "id": "exo-089",
@@ -1536,7 +1536,7 @@
     "ref": "Exodus 15:25",
     "book": "Exodus",
     "cat": "objects",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "exo-090",
@@ -1550,7 +1550,7 @@
     "ref": "Exodus 15:27",
     "book": "Exodus",
     "cat": "numbers",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "exo-091",
@@ -1564,7 +1564,7 @@
     "ref": "Exodus 16:13",
     "book": "Exodus",
     "cat": "objects",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "exo-092",
@@ -1578,7 +1578,7 @@
     "ref": "Exodus 16:31",
     "book": "Exodus",
     "cat": "objects",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "exo-093",
@@ -1592,7 +1592,7 @@
     "ref": "Exodus 16:35",
     "book": "Exodus",
     "cat": "numbers",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "exo-094",
@@ -1606,7 +1606,7 @@
     "ref": "Exodus 17:7",
     "book": "Exodus",
     "cat": "places",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "exo-095",
@@ -1620,7 +1620,7 @@
     "ref": "Exodus 17:9",
     "book": "Exodus",
     "cat": "people",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "exo-096",
@@ -1634,7 +1634,7 @@
     "ref": "Exodus 17:15",
     "book": "Exodus",
     "cat": "sayings",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "exo-097",
@@ -1648,7 +1648,7 @@
     "ref": "Exodus 18:17-21",
     "book": "Exodus",
     "cat": "people",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "exo-098",
@@ -1662,7 +1662,7 @@
     "ref": "Exodus 19:1",
     "book": "Exodus",
     "cat": "numbers",
-    "diff": 4
+    "diff": 5
   },
   {
     "id": "exo-099",
@@ -1676,7 +1676,7 @@
     "ref": "Exodus 19:4",
     "book": "Exodus",
     "cat": "sayings",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "exo-100",
@@ -1704,7 +1704,7 @@
     "ref": "Exodus 20:17",
     "book": "Exodus",
     "cat": "law-worship",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "exo-102",
@@ -1718,7 +1718,7 @@
     "ref": "Exodus 21:2",
     "book": "Exodus",
     "cat": "law-worship",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "exo-103",
@@ -1732,7 +1732,7 @@
     "ref": "Exodus 22:26",
     "book": "Exodus",
     "cat": "law-worship",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "exo-104",
@@ -1746,7 +1746,7 @@
     "ref": "Exodus 23:16",
     "book": "Exodus",
     "cat": "law-worship",
-    "diff": 4,
+    "diff": 5,
     "note": "The first two are unleavened bread and harvest."
   },
   {
@@ -1761,7 +1761,7 @@
     "ref": "Exodus 24:16",
     "book": "Exodus",
     "cat": "numbers",
-    "diff": 4
+    "diff": 5
   },
   {
     "id": "exo-106",
@@ -1775,7 +1775,7 @@
     "ref": "Exodus 25:32",
     "book": "Exodus",
     "cat": "numbers",
-    "diff": 3,
+    "diff": 4,
     "note": "Three branches came out of each side."
   },
   {
@@ -1790,7 +1790,7 @@
     "ref": "Exodus 26:16",
     "book": "Exodus",
     "cat": "numbers",
-    "diff": 4
+    "diff": 5
   },
   {
     "id": "exo-108",
@@ -1804,7 +1804,7 @@
     "ref": "Exodus 27:12",
     "book": "Exodus",
     "cat": "numbers",
-    "diff": 4
+    "diff": 5
   },
   {
     "id": "exo-109",
@@ -1818,7 +1818,7 @@
     "ref": "Exodus 28:9-12",
     "book": "Exodus",
     "cat": "objects",
-    "diff": 4
+    "diff": 5
   },
   {
     "id": "exo-110",
@@ -1832,7 +1832,7 @@
     "ref": "Exodus 29:20",
     "book": "Exodus",
     "cat": "law-worship",
-    "diff": 4
+    "diff": 5
   },
   {
     "id": "exo-111",
@@ -1846,7 +1846,7 @@
     "ref": "Exodus 30:10",
     "book": "Exodus",
     "cat": "law-worship",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "exo-112",
@@ -1860,7 +1860,7 @@
     "ref": "Exodus 31:2",
     "book": "Exodus",
     "cat": "people",
-    "diff": 4,
+    "diff": 5,
     "note": "Hur was his grandfather."
   },
   {
@@ -1875,7 +1875,7 @@
     "ref": "Exodus 31:6",
     "book": "Exodus",
     "cat": "people",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "exo-114",
@@ -1903,7 +1903,7 @@
     "ref": "Exodus 32:19",
     "book": "Exodus",
     "cat": "events",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "exo-116",
@@ -1917,7 +1917,7 @@
     "ref": "Exodus 33:7",
     "book": "Exodus",
     "cat": "places",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "exo-117",
@@ -1931,7 +1931,7 @@
     "ref": "Exodus 33:11",
     "book": "Exodus",
     "cat": "sayings",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "exo-118",
@@ -1945,7 +1945,7 @@
     "ref": "Exodus 33:23",
     "book": "Exodus",
     "cat": "events",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "exo-119",
@@ -1959,7 +1959,7 @@
     "ref": "Exodus 34:6",
     "book": "Exodus",
     "cat": "structure",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "exo-120",
@@ -1973,7 +1973,7 @@
     "ref": "Exodus 34:33",
     "book": "Exodus",
     "cat": "objects",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "exo-121",
@@ -1987,6 +1987,6 @@
     "ref": "Exodus 38:26",
     "book": "Exodus",
     "cat": "numbers",
-    "diff": 4
+    "diff": 5
   }
 ]

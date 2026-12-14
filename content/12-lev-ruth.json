@@ -11,7 +11,7 @@
     "ref": "Leviticus 19:2",
     "book": "Leviticus",
     "cat": "sayings",
-    "diff": 1
+    "diff": 2
   },
   {
     "id": "lev-020",
@@ -25,7 +25,7 @@
     "ref": "Leviticus 23:3",
     "book": "Leviticus",
     "cat": "law-worship",
-    "diff": 1
+    "diff": 2
   },
   {
     "id": "lev-021",
@@ -39,7 +39,7 @@
     "ref": "Leviticus 11:7",
     "book": "Leviticus",
     "cat": "objects",
-    "diff": 2,
+    "diff": 3,
     "note": "The other three chew the cud but lack divided hoofs."
   },
   {
@@ -54,7 +54,7 @@
     "ref": "Leviticus 13:45",
     "book": "Leviticus",
     "cat": "sayings",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "lev-023",
@@ -68,7 +68,7 @@
     "ref": "Leviticus 19:9-10",
     "book": "Leviticus",
     "cat": "law-worship",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "lev-024",
@@ -82,7 +82,7 @@
     "ref": "Leviticus 25:10",
     "book": "Leviticus",
     "cat": "numbers",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "lev-025",
@@ -96,7 +96,7 @@
     "ref": "Leviticus 10:12",
     "book": "Leviticus",
     "cat": "people",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "lev-026",
@@ -110,7 +110,7 @@
     "ref": "Leviticus 23:42",
     "book": "Leviticus",
     "cat": "numbers",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "lev-027",
@@ -124,7 +124,7 @@
     "ref": "Leviticus 23:24",
     "book": "Leviticus",
     "cat": "law-worship",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "lev-028",
@@ -138,7 +138,7 @@
     "ref": "Leviticus 12:8",
     "book": "Leviticus",
     "cat": "law-worship",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "lev-029",
@@ -152,7 +152,7 @@
     "ref": "Leviticus 18:21",
     "book": "Leviticus",
     "cat": "law-worship",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "lev-030",
@@ -166,7 +166,7 @@
     "ref": "Leviticus 11:9",
     "book": "Leviticus",
     "cat": "objects",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "lev-031",
@@ -180,7 +180,7 @@
     "ref": "Leviticus 19:14",
     "book": "Leviticus",
     "cat": "law-worship",
-    "diff": 3,
+    "diff": 4,
     "note": "The same verse forbids reviling the deaf."
   },
   {
@@ -195,7 +195,7 @@
     "ref": "Leviticus 8:8",
     "book": "Leviticus",
     "cat": "objects",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "lev-033",
@@ -209,7 +209,7 @@
     "ref": "Leviticus 16:4",
     "book": "Leviticus",
     "cat": "objects",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "lev-034",
@@ -223,7 +223,7 @@
     "ref": "Leviticus 25:29",
     "book": "Leviticus",
     "cat": "law-worship",
-    "diff": 4,
+    "diff": 5,
     "note": "After that the house passed to the buyer for good and was not released in the jubilee."
   },
   {
@@ -238,7 +238,7 @@
     "ref": "Leviticus 26:26",
     "book": "Leviticus",
     "cat": "numbers",
-    "diff": 4
+    "diff": 5
   },
   {
     "id": "lev-036",
@@ -252,7 +252,7 @@
     "ref": "Leviticus 27:3",
     "book": "Leviticus",
     "cat": "numbers",
-    "diff": 4,
+    "diff": 5,
     "note": "A woman of the same age was valued at thirty shekels."
   },
   {
@@ -281,7 +281,7 @@
     "ref": "Numbers 14:6-9",
     "book": "Numbers",
     "cat": "people",
-    "diff": 1
+    "diff": 2
   },
   {
     "id": "num-033",
@@ -309,7 +309,7 @@
     "ref": "Numbers 20:11",
     "book": "Numbers",
     "cat": "events",
-    "diff": 1
+    "diff": 2
   },
   {
     "id": "num-035",
@@ -323,7 +323,7 @@
     "ref": "Numbers 10:14",
     "book": "Numbers",
     "cat": "people",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "num-036",
@@ -337,7 +337,7 @@
     "ref": "Numbers 10:25",
     "book": "Numbers",
     "cat": "people",
-    "diff": 4
+    "diff": 5
   },
   {
     "id": "num-037",
@@ -351,7 +351,7 @@
     "ref": "Numbers 3:46",
     "book": "Numbers",
     "cat": "numbers",
-    "diff": 4
+    "diff": 5
   },
   {
     "id": "num-038",
@@ -365,7 +365,7 @@
     "ref": "Numbers 4:3",
     "book": "Numbers",
     "cat": "numbers",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "num-039",
@@ -379,7 +379,7 @@
     "ref": "Numbers 5:17",
     "book": "Numbers",
     "cat": "law-worship",
-    "diff": 4
+    "diff": 5
   },
   {
     "id": "num-040",
@@ -393,7 +393,7 @@
     "ref": "Numbers 6:6",
     "book": "Numbers",
     "cat": "law-worship",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "num-041",
@@ -407,7 +407,7 @@
     "ref": "Numbers 9:10-11",
     "book": "Numbers",
     "cat": "law-worship",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "num-042",
@@ -421,7 +421,7 @@
     "ref": "Numbers 9:15-16",
     "book": "Numbers",
     "cat": "objects",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "num-043",
@@ -435,7 +435,7 @@
     "ref": "Numbers 11:34",
     "book": "Numbers",
     "cat": "places",
-    "diff": 4,
+    "diff": 5,
     "note": "The name means graves of craving."
   },
   {
@@ -450,7 +450,7 @@
     "ref": "Numbers 11:16",
     "book": "Numbers",
     "cat": "numbers",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "num-045",
@@ -464,7 +464,7 @@
     "ref": "Numbers 12:1",
     "book": "Numbers",
     "cat": "people",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "num-046",
@@ -478,7 +478,7 @@
     "ref": "Numbers 13:8",
     "book": "Numbers",
     "cat": "people",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "num-047",
@@ -492,7 +492,7 @@
     "ref": "Numbers 13:22",
     "book": "Numbers",
     "cat": "places",
-    "diff": 4
+    "diff": 5
   },
   {
     "id": "num-048",
@@ -506,7 +506,7 @@
     "ref": "Numbers 13:33",
     "book": "Numbers",
     "cat": "sayings",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "num-049",
@@ -520,7 +520,7 @@
     "ref": "Numbers 16:31-33",
     "book": "Numbers",
     "cat": "events",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "num-050",
@@ -534,7 +534,7 @@
     "ref": "Numbers 16:35",
     "book": "Numbers",
     "cat": "numbers",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "num-051",
@@ -548,7 +548,7 @@
     "ref": "Numbers 20:14-21",
     "book": "Numbers",
     "cat": "places",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "num-052",
@@ -562,7 +562,7 @@
     "ref": "Numbers 21:26",
     "book": "Numbers",
     "cat": "places",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "num-053",
@@ -576,7 +576,7 @@
     "ref": "Numbers 22:5",
     "book": "Numbers",
     "cat": "places",
-    "diff": 4
+    "diff": 5
   },
   {
     "id": "num-054",
@@ -590,7 +590,7 @@
     "ref": "Numbers 24:10",
     "book": "Numbers",
     "cat": "numbers",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "num-055",
@@ -604,7 +604,7 @@
     "ref": "Numbers 26:51",
     "book": "Numbers",
     "cat": "numbers",
-    "diff": 4
+    "diff": 5
   },
   {
     "id": "num-056",
@@ -618,7 +618,7 @@
     "ref": "Numbers 29:13",
     "book": "Numbers",
     "cat": "law-worship",
-    "diff": 4,
+    "diff": 5,
     "note": "The number drops by one each day, down to seven on the seventh day."
   },
   {
@@ -633,7 +633,7 @@
     "ref": "Numbers 32:33",
     "book": "Numbers",
     "cat": "places",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "num-058",
@@ -647,7 +647,7 @@
     "ref": "Numbers 32:23",
     "book": "Numbers",
     "cat": "sayings",
-    "diff": 3,
+    "diff": 4,
     "note": "He said it to the tribes asking to settle east of the Jordan."
   },
   {
@@ -662,7 +662,7 @@
     "ref": "Numbers 33:39",
     "book": "Numbers",
     "cat": "numbers",
-    "diff": 4
+    "diff": 5
   },
   {
     "id": "num-060",
@@ -676,7 +676,7 @@
     "ref": "Numbers 36:6",
     "book": "Numbers",
     "cat": "law-worship",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "deu-025",
@@ -718,7 +718,7 @@
     "ref": "Deuteronomy 9:16",
     "book": "Deuteronomy",
     "cat": "objects",
-    "diff": 1
+    "diff": 2
   },
   {
     "id": "deu-028",
@@ -732,7 +732,7 @@
     "ref": "Deuteronomy 6:5",
     "book": "Deuteronomy",
     "cat": "sayings",
-    "diff": 2,
+    "diff": 3,
     "note": "Some translations read \"strength\" for the same word."
   },
   {
@@ -747,7 +747,7 @@
     "ref": "Deuteronomy 2:9",
     "book": "Deuteronomy",
     "cat": "people",
-    "diff": 3,
+    "diff": 4,
     "note": "Mount Seir, in the same chapter, belongs to the descendants of Esau."
   },
   {
@@ -762,7 +762,7 @@
     "ref": "Deuteronomy 3:9",
     "book": "Deuteronomy",
     "cat": "places",
-    "diff": 4,
+    "diff": 5,
     "note": "The Amorites called it Senir."
   },
   {
@@ -777,7 +777,7 @@
     "ref": "Deuteronomy 6:16",
     "book": "Deuteronomy",
     "cat": "places",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "deu-032",
@@ -791,7 +791,7 @@
     "ref": "Deuteronomy 7:1",
     "book": "Deuteronomy",
     "cat": "numbers",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "deu-033",
@@ -805,7 +805,7 @@
     "ref": "Deuteronomy 10:3",
     "book": "Deuteronomy",
     "cat": "objects",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "deu-034",
@@ -819,7 +819,7 @@
     "ref": "Deuteronomy 10:6",
     "book": "Deuteronomy",
     "cat": "places",
-    "diff": 4
+    "diff": 5
   },
   {
     "id": "deu-035",
@@ -833,7 +833,7 @@
     "ref": "Deuteronomy 27:4",
     "book": "Deuteronomy",
     "cat": "places",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "deu-036",
@@ -847,7 +847,7 @@
     "ref": "Deuteronomy 27:15-26",
     "book": "Deuteronomy",
     "cat": "numbers",
-    "diff": 4
+    "diff": 5
   },
   {
     "id": "deu-037",
@@ -861,7 +861,7 @@
     "ref": "Deuteronomy 14:28-29",
     "book": "Deuteronomy",
     "cat": "law-worship",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "deu-038",
@@ -875,7 +875,7 @@
     "ref": "Deuteronomy 17:6",
     "book": "Deuteronomy",
     "cat": "law-worship",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "deu-039",
@@ -889,7 +889,7 @@
     "ref": "Deuteronomy 21:17",
     "book": "Deuteronomy",
     "cat": "law-worship",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "deu-040",
@@ -903,7 +903,7 @@
     "ref": "Deuteronomy 22:8",
     "book": "Deuteronomy",
     "cat": "objects",
-    "diff": 4
+    "diff": 5
   },
   {
     "id": "deu-041",
@@ -917,7 +917,7 @@
     "ref": "Deuteronomy 23:3",
     "book": "Deuteronomy",
     "cat": "law-worship",
-    "diff": 4,
+    "diff": 5,
     "note": "Children of Edomites and Egyptians could be admitted in the third generation."
   },
   {
@@ -932,7 +932,7 @@
     "ref": "Deuteronomy 24:1",
     "book": "Deuteronomy",
     "cat": "law-worship",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "deu-043",
@@ -946,7 +946,7 @@
     "ref": "Deuteronomy 24:5",
     "book": "Deuteronomy",
     "cat": "law-worship",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "deu-044",
@@ -960,7 +960,7 @@
     "ref": "Deuteronomy 25:3",
     "book": "Deuteronomy",
     "cat": "numbers",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "deu-045",
@@ -974,7 +974,7 @@
     "ref": "Deuteronomy 28:13",
     "book": "Deuteronomy",
     "cat": "sayings",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "deu-046",
@@ -988,7 +988,7 @@
     "ref": "Deuteronomy 31:26",
     "book": "Deuteronomy",
     "cat": "objects",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "deu-047",
@@ -1002,7 +1002,7 @@
     "ref": "Deuteronomy 33:24",
     "book": "Deuteronomy",
     "cat": "structure",
-    "diff": 4
+    "diff": 5
   },
   {
     "id": "deu-048",
@@ -1016,7 +1016,7 @@
     "ref": "Deuteronomy 34:8",
     "book": "Deuteronomy",
     "cat": "numbers",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "jos-027",
@@ -1059,7 +1059,7 @@
     "ref": "Joshua 2:1",
     "book": "Joshua",
     "cat": "people",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "jos-030",
@@ -1073,7 +1073,7 @@
     "ref": "Joshua 2:1",
     "book": "Joshua",
     "cat": "places",
-    "diff": 4
+    "diff": 5
   },
   {
     "id": "jos-031",
@@ -1087,7 +1087,7 @@
     "ref": "Joshua 2:15",
     "book": "Joshua",
     "cat": "events",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "jos-032",
@@ -1101,7 +1101,7 @@
     "ref": "Joshua 3:4",
     "book": "Joshua",
     "cat": "numbers",
-    "diff": 4
+    "diff": 5
   },
   {
     "id": "jos-033",
@@ -1115,7 +1115,7 @@
     "ref": "Joshua 5:2-3",
     "book": "Joshua",
     "cat": "objects",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "jos-034",
@@ -1129,7 +1129,7 @@
     "ref": "Joshua 5:15",
     "book": "Joshua",
     "cat": "events",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "jos-035",
@@ -1143,7 +1143,7 @@
     "ref": "Joshua 6:26",
     "book": "Joshua",
     "cat": "sayings",
-    "diff": 3,
+    "diff": 4,
     "note": "The gates would be set up at the cost of his youngest."
   },
   {
@@ -1158,7 +1158,7 @@
     "ref": "Joshua 7:21",
     "book": "Joshua",
     "cat": "places",
-    "diff": 4
+    "diff": 5
   },
   {
     "id": "jos-037",
@@ -1172,7 +1172,7 @@
     "ref": "Joshua 7:24-26",
     "book": "Joshua",
     "cat": "places",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "jos-038",
@@ -1186,7 +1186,7 @@
     "ref": "Joshua 9:27",
     "book": "Joshua",
     "cat": "events",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "jos-039",
@@ -1200,7 +1200,7 @@
     "ref": "Joshua 10:11",
     "book": "Joshua",
     "cat": "events",
-    "diff": 2,
+    "diff": 3,
     "note": "More died from the hailstones than from the sword."
   },
   {
@@ -1215,7 +1215,7 @@
     "ref": "Joshua 10:12",
     "book": "Joshua",
     "cat": "places",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "jos-041",
@@ -1229,7 +1229,7 @@
     "ref": "Joshua 11:9",
     "book": "Joshua",
     "cat": "events",
-    "diff": 4,
+    "diff": 5,
     "note": "He also burned their chariots."
   },
   {
@@ -1244,7 +1244,7 @@
     "ref": "Joshua 13:14",
     "book": "Joshua",
     "cat": "people",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "jos-043",
@@ -1258,7 +1258,7 @@
     "ref": "Joshua 14:13-14",
     "book": "Joshua",
     "cat": "places",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "jos-044",
@@ -1272,7 +1272,7 @@
     "ref": "Joshua 14:15",
     "book": "Joshua",
     "cat": "places",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "jos-045",
@@ -1286,7 +1286,7 @@
     "ref": "Joshua 15:63",
     "book": "Joshua",
     "cat": "people",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "jos-046",
@@ -1300,7 +1300,7 @@
     "ref": "Joshua 18:2",
     "book": "Joshua",
     "cat": "numbers",
-    "diff": 4
+    "diff": 5
   },
   {
     "id": "jos-047",
@@ -1314,7 +1314,7 @@
     "ref": "Joshua 19:1",
     "book": "Joshua",
     "cat": "places",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "jos-048",
@@ -1328,7 +1328,7 @@
     "ref": "Joshua 22:13",
     "book": "Joshua",
     "cat": "people",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "jos-049",
@@ -1342,7 +1342,7 @@
     "ref": "Joshua 23:10",
     "book": "Joshua",
     "cat": "numbers",
-    "diff": 4
+    "diff": 5
   },
   {
     "id": "jos-050",
@@ -1356,7 +1356,7 @@
     "ref": "Joshua 24:2",
     "book": "Joshua",
     "cat": "people",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "jos-051",
@@ -1370,7 +1370,7 @@
     "ref": "Joshua 24:12",
     "book": "Joshua",
     "cat": "objects",
-    "diff": 4
+    "diff": 5
   },
   {
     "id": "jos-052",
@@ -1384,7 +1384,7 @@
     "ref": "Joshua 24:26-27",
     "book": "Joshua",
     "cat": "objects",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "jdg-031",
@@ -1412,7 +1412,7 @@
     "ref": "Judges 6:36-40",
     "book": "Judges",
     "cat": "people",
-    "diff": 1
+    "diff": 2
   },
   {
     "id": "jdg-033",
@@ -1426,7 +1426,7 @@
     "ref": "Judges 4:4-5",
     "book": "Judges",
     "cat": "people",
-    "diff": 1
+    "diff": 2
   },
   {
     "id": "jdg-034",
@@ -1440,7 +1440,7 @@
     "ref": "Judges 16:21",
     "book": "Judges",
     "cat": "events",
-    "diff": 1
+    "diff": 2
   },
   {
     "id": "jdg-035",
@@ -1454,7 +1454,7 @@
     "ref": "Judges 1:23",
     "book": "Judges",
     "cat": "places",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "jdg-036",
@@ -1468,7 +1468,7 @@
     "ref": "Judges 3:8",
     "book": "Judges",
     "cat": "people",
-    "diff": 4
+    "diff": 5
   },
   {
     "id": "jdg-037",
@@ -1482,7 +1482,7 @@
     "ref": "Judges 3:9",
     "book": "Judges",
     "cat": "people",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "jdg-038",
@@ -1496,7 +1496,7 @@
     "ref": "Judges 4:6",
     "book": "Judges",
     "cat": "places",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "jdg-039",
@@ -1510,7 +1510,7 @@
     "ref": "Judges 4:19",
     "book": "Judges",
     "cat": "objects",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "jdg-040",
@@ -1524,7 +1524,7 @@
     "ref": "Judges 5:20",
     "book": "Judges",
     "cat": "sayings",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "jdg-041",
@@ -1538,7 +1538,7 @@
     "ref": "Judges 6:24",
     "book": "Judges",
     "cat": "objects",
-    "diff": 4
+    "diff": 5
   },
   {
     "id": "jdg-042",
@@ -1552,7 +1552,7 @@
     "ref": "Judges 7:3",
     "book": "Judges",
     "cat": "numbers",
-    "diff": 3,
+    "diff": 4,
     "note": "Ten thousand remained."
   },
   {
@@ -1567,7 +1567,7 @@
     "ref": "Judges 7:13",
     "book": "Judges",
     "cat": "objects",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "jdg-044",
@@ -1581,7 +1581,7 @@
     "ref": "Judges 7:16",
     "book": "Judges",
     "cat": "objects",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "jdg-045",
@@ -1595,7 +1595,7 @@
     "ref": "Judges 8:5",
     "book": "Judges",
     "cat": "people",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "jdg-046",
@@ -1609,7 +1609,7 @@
     "ref": "Judges 8:16",
     "book": "Judges",
     "cat": "places",
-    "diff": 4,
+    "diff": 5,
     "note": "At Penuel he broke down the tower and killed the men of the city."
   },
   {
@@ -1624,7 +1624,7 @@
     "ref": "Judges 8:27",
     "book": "Judges",
     "cat": "objects",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "jdg-048",
@@ -1638,7 +1638,7 @@
     "ref": "Judges 9:5",
     "book": "Judges",
     "cat": "people",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "jdg-049",
@@ -1652,7 +1652,7 @@
     "ref": "Judges 11:3",
     "book": "Judges",
     "cat": "places",
-    "diff": 4
+    "diff": 5
   },
   {
     "id": "jdg-050",
@@ -1666,7 +1666,7 @@
     "ref": "Judges 11:5-6",
     "book": "Judges",
     "cat": "people",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "jdg-051",
@@ -1680,7 +1680,7 @@
     "ref": "Judges 12:7",
     "book": "Judges",
     "cat": "numbers",
-    "diff": 4
+    "diff": 5
   },
   {
     "id": "jdg-052",
@@ -1694,7 +1694,7 @@
     "ref": "Judges 12:8-9",
     "book": "Judges",
     "cat": "people",
-    "diff": 4
+    "diff": 5
   },
   {
     "id": "jdg-053",
@@ -1708,7 +1708,7 @@
     "ref": "Judges 13:2",
     "book": "Judges",
     "cat": "people",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "jdg-054",
@@ -1722,7 +1722,7 @@
     "ref": "Judges 15:4",
     "book": "Judges",
     "cat": "objects",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "jdg-055",
@@ -1736,7 +1736,7 @@
     "ref": "Judges 15:19",
     "book": "Judges",
     "cat": "places",
-    "diff": 4
+    "diff": 5
   },
   {
     "id": "jdg-056",
@@ -1750,7 +1750,7 @@
     "ref": "Judges 16:1-3",
     "book": "Judges",
     "cat": "places",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "jdg-057",
@@ -1764,7 +1764,7 @@
     "ref": "Judges 18:2",
     "book": "Judges",
     "cat": "numbers",
-    "diff": 4
+    "diff": 5
   },
   {
     "id": "jdg-058",
@@ -1778,7 +1778,7 @@
     "ref": "Judges 19:29",
     "book": "Judges",
     "cat": "numbers",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "jdg-059",
@@ -1792,7 +1792,7 @@
     "ref": "Judges 20:16",
     "book": "Judges",
     "cat": "numbers",
-    "diff": 4
+    "diff": 5
   },
   {
     "id": "jdg-060",
@@ -1806,7 +1806,7 @@
     "ref": "Judges 21:19-21",
     "book": "Judges",
     "cat": "places",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "rut-013",
@@ -1820,7 +1820,7 @@
     "ref": "Ruth 2:2-3",
     "book": "Ruth",
     "cat": "events",
-    "diff": 1
+    "diff": 2
   },
   {
     "id": "rut-014",
@@ -1834,7 +1834,7 @@
     "ref": "Ruth 1:1",
     "book": "Ruth",
     "cat": "structure",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "rut-015",
@@ -1848,7 +1848,7 @@
     "ref": "Ruth 1:1",
     "book": "Ruth",
     "cat": "events",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "rut-016",
@@ -1862,7 +1862,7 @@
     "ref": "Ruth 1:21",
     "book": "Ruth",
     "cat": "sayings",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "rut-017",
@@ -1876,7 +1876,7 @@
     "ref": "Ruth 2:4",
     "book": "Ruth",
     "cat": "sayings",
-    "diff": 3,
+    "diff": 4,
     "note": "The reapers answered, \"The LORD bless you.\""
   },
   {
@@ -1891,7 +1891,7 @@
     "ref": "Ruth 2:14",
     "book": "Ruth",
     "cat": "objects",
-    "diff": 4,
+    "diff": 5,
     "note": "Some translations read \"vinegar\"."
   },
   {
@@ -1906,7 +1906,7 @@
     "ref": "Ruth 2:17",
     "book": "Ruth",
     "cat": "numbers",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "rut-020",
@@ -1920,7 +1920,7 @@
     "ref": "Ruth 3:9",
     "book": "Ruth",
     "cat": "sayings",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "rut-021",
@@ -1934,7 +1934,7 @@
     "ref": "Ruth 3:15",
     "book": "Ruth",
     "cat": "numbers",
-    "diff": 4
+    "diff": 5
   },
   {
     "id": "rut-022",
@@ -1948,7 +1948,7 @@
     "ref": "Ruth 4:11",
     "book": "Ruth",
     "cat": "people",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "rut-023",
@@ -1962,7 +1962,7 @@
     "ref": "Ruth 4:15",
     "book": "Ruth",
     "cat": "numbers",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "rut-024",
@@ -1976,6 +1976,6 @@
     "ref": "Ruth 4:21",
     "book": "Ruth",
     "cat": "people",
-    "diff": 4
+    "diff": 5
   }
 ]

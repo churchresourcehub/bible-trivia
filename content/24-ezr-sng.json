@@ -1,0 +1,29 @@
+[
+{"id":"neh-031","q":"Who led the Jews in rebuilding the wall of Jerusalem after the exile?","a":"Nehemiah","d":["Ezra","Zerubbabel","Daniel"],"ref":"Nehemiah 2:17-18","book":"Nehemiah","cat":"people","diff":1},
+
+{"id":"est-031","q":"Which young Jewish woman became queen of Persia?","a":"Esther","d":["Ruth","Deborah","Miriam"],"ref":"Esther 2:17","book":"Esther","cat":"people","diff":1},
+{"id":"est-032","q":"Who raised Esther as his own daughter after her father and mother died?","a":"Mordecai","d":["Haman","Ezra","Nehemiah"],"ref":"Esther 2:7","book":"Esther","cat":"people","diff":1,"note":"He was her cousin."},
+{"id":"est-033","q":"Who plotted to destroy all the Jews in the kingdom in the days of Queen Esther?","a":"Haman","d":["Mordecai","Sanballat","Nebuchadnezzar"],"ref":"Esther 3:5-6","book":"Esther","cat":"people","diff":1},
+{"id":"est-034","q":"What had Esther not told the king about herself when she became queen?","a":"That she was a Jew","d":["That she was a widow","That she was a slave","That she was a prophet"],"ref":"Esther 2:10","book":"Esther","cat":"events","diff":1,"note":"Mordecai had charged her not to make it known."},
+{"id":"est-035","q":"In the book of Esther, what was the penalty for approaching the king in his inner court without being called?","a":"Death","d":["Exile","Flogging","Prison"],"ref":"Esther 4:11","book":"Esther","cat":"law-worship","diff":1},
+
+{"id":"job-041","q":"Which righteous man lost his wealth, his children and his health when God allowed Satan to test him?","a":"Job","d":["Jonah","Jeremiah","Joseph"],"ref":"Job 1:8-12","book":"Job","cat":"people","diff":1},
+{"id":"job-042","q":"Why did Job's friends come to see him when they heard of his troubles?","a":"To comfort him","d":["To rebuke him","To buy his land","To bury his children"],"ref":"Job 2:11","book":"Job","cat":"events","diff":1},
+
+{"id":"psa-073","q":"In the psalm that begins \"The LORD is my shepherd\", where does the shepherd make the psalmist lie down?","a":"Green pastures","d":["Shady groves","Soft meadows","Quiet valleys"],"ref":"Psalms 23:2","book":"Psalms","cat":"objects","diff":1},
+{"id":"psa-074","q":"In the shepherd psalm, beside what does the LORD lead the psalmist?","a":"Still waters","d":["Flowing rivers","Deep wells","Green hills"],"ref":"Psalms 23:2","book":"Psalms","cat":"objects","diff":1},
+{"id":"psa-075","q":"In the shepherd psalm, with what does the LORD anoint the psalmist's head?","a":"Oil","d":["Water","Wine","Honey"],"ref":"Psalms 23:5","book":"Psalms","cat":"objects","diff":1},
+{"id":"psa-076","q":"At the end of the shepherd psalm, where does the psalmist say he will dwell?","a":"The house of the LORD","d":["The city of David","The gates of Zion","The courts of the king"],"ref":"Psalms 23:6","book":"Psalms","cat":"places","diff":1},
+{"id":"psa-077","q":"Which king's name appears in the titles of more psalms than anyone else's?","a":"David","d":["Solomon","Saul","Hezekiah"],"ref":"Psalms 23:1","book":"Psalms","cat":"people","diff":1},
+{"id":"psa-078","q":"The book of Psalms is a collection of what?","a":"Songs and prayers","d":["Laws and commandments","Letters to churches","Stories of the kings"],"ref":"Psalms 95:1-2","book":"Psalms","cat":"structure","diff":1},
+{"id":"psa-079","q":"Complete the line: \"Create in me a clean ___, O God.\"","a":"heart","d":["spirit","mind","soul"],"ref":"Psalms 51:10","book":"Psalms","cat":"sayings","diff":1},
+{"id":"psa-080","q":"In the psalm of repentance, the psalmist says, \"wash me, and I shall be whiter than\" what?","a":"Snow","d":["Wool","Milk","Linen"],"ref":"Psalms 51:7","book":"Psalms","cat":"objects","diff":1},
+{"id":"psa-081","q":"Complete the line: \"I lift up my eyes to the hills ... My help comes from ___.\"","a":"the LORD","d":["the hills","the heavens","the king"],"ref":"Psalms 121:1-2","book":"Psalms","cat":"sayings","diff":1},
+{"id":"psa-082","q":"Complete the line: \"This is the day that the LORD has made; let us rejoice and be ___ in it.\"","a":"glad","d":["thankful","joyful","strong"],"ref":"Psalms 118:24","book":"Psalms","cat":"sayings","diff":1},
+{"id":"psa-083","q":"Complete the line: \"O give thanks to the LORD, for he is ___.\"","a":"good","d":["great","holy","mighty"],"ref":"Psalms 136:1","book":"Psalms","cat":"sayings","diff":1},
+
+{"id":"pro-029","q":"The book of Proverbs is mostly a collection of what?","a":"Wise sayings","d":["Songs of praise","Laws for priests","Visions of the future"],"ref":"Proverbs 1:1-6","book":"Proverbs","cat":"structure","diff":1},
+{"id":"pro-030","q":"Complete the proverb: \"Train children in the right way, and when ___, they will not stray.\"","a":"old","d":["tested","tempted","alone"],"ref":"Proverbs 22:6","book":"Proverbs","cat":"sayings","diff":1},
+
+{"id":"ecc-021","q":"Complete the line from the poem on times and seasons: \"a time to mourn, and a time to ___.\"","a":"dance","d":["sing","laugh","rejoice"],"ref":"Ecclesiastes 3:4","book":"Ecclesiastes","cat":"sayings","diff":1,"note":"The same verse pairs weeping with laughing."}
+]

@@ -11,7 +11,7 @@
   "ref": "1 Samuel 1:1, 19-20",
   "book": "1 Samuel",
   "cat": "people",
-  "diff": 2,
+  "diff": 3,
   "note": "Elkanah was an Ephraimite from Ramathaim."
  },
  {
@@ -26,7 +26,7 @@
   "ref": "1 Samuel 1:2",
   "book": "1 Samuel",
   "cat": "people",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "1sa-035",
@@ -40,7 +40,7 @@
   "ref": "1 Samuel 4:18",
   "book": "1 Samuel",
   "cat": "events",
-  "diff": 2,
+  "diff": 3,
   "note": "He had judged Israel forty years."
  },
  {
@@ -55,7 +55,7 @@
   "ref": "1 Samuel 4:15",
   "book": "1 Samuel",
   "cat": "numbers",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "1sa-037",
@@ -69,7 +69,7 @@
   "ref": "1 Samuel 5:2-4",
   "book": "1 Samuel",
   "cat": "objects",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "1sa-038",
@@ -83,7 +83,7 @@
   "ref": "1 Samuel 5:1",
   "book": "1 Samuel",
   "cat": "places",
-  "diff": 3,
+  "diff": 4,
   "note": "It was later moved to Gath and then Ekron."
  },
  {
@@ -98,7 +98,7 @@
   "ref": "1 Samuel 6:4-5",
   "book": "1 Samuel",
   "cat": "objects",
-  "diff": 3,
+  "diff": 4,
   "note": "There were five of each, one for each Philistine lord."
  },
  {
@@ -113,7 +113,7 @@
   "ref": "1 Samuel 7:2",
   "book": "1 Samuel",
   "cat": "numbers",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "1sa-041",
@@ -127,7 +127,7 @@
   "ref": "1 Samuel 8:4-5",
   "book": "1 Samuel",
   "cat": "structure",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "1sa-042",
@@ -141,7 +141,7 @@
   "ref": "1 Samuel 9:1-2",
   "book": "1 Samuel",
   "cat": "people",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "1sa-043",
@@ -155,7 +155,7 @@
   "ref": "1 Samuel 10:22",
   "book": "1 Samuel",
   "cat": "events",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "1sa-044",
@@ -169,7 +169,7 @@
   "ref": "1 Samuel 10:26",
   "book": "1 Samuel",
   "cat": "places",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "1sa-045",
@@ -183,7 +183,7 @@
   "ref": "1 Samuel 13:23-14:5",
   "book": "1 Samuel",
   "cat": "places",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "1sa-046",
@@ -197,7 +197,7 @@
   "ref": "1 Samuel 14:50",
   "book": "1 Samuel",
   "cat": "people",
-  "diff": 2,
+  "diff": 3,
   "note": "He was the son of Ner, Saul's uncle."
  },
  {
@@ -212,7 +212,7 @@
   "ref": "1 Samuel 16:7",
   "book": "1 Samuel",
   "cat": "sayings",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "1sa-048",
@@ -240,7 +240,7 @@
   "ref": "1 Samuel 17:2",
   "book": "1 Samuel",
   "cat": "places",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "1sa-050",
@@ -254,7 +254,7 @@
   "ref": "1 Samuel 17:4",
   "book": "1 Samuel",
   "cat": "numbers",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "1sa-051",
@@ -297,7 +297,7 @@
   "ref": "1 Samuel 18:7",
   "book": "1 Samuel",
   "cat": "sayings",
-  "diff": 1
+  "diff": 2
  },
  {
   "id": "1sa-054",
@@ -311,7 +311,7 @@
   "ref": "1 Samuel 18:17-19",
   "book": "1 Samuel",
   "cat": "people",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "1sa-055",
@@ -325,7 +325,7 @@
   "ref": "1 Samuel 19:13",
   "book": "1 Samuel",
   "cat": "objects",
-  "diff": 3,
+  "diff": 4,
   "note": "She put a net of goats' hair at its head."
  },
  {
@@ -340,7 +340,7 @@
   "ref": "1 Samuel 22:1-2",
   "book": "1 Samuel",
   "cat": "places",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "1sa-057",
@@ -354,7 +354,7 @@
   "ref": "1 Samuel 22:3-4",
   "book": "1 Samuel",
   "cat": "people",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "1sa-058",
@@ -368,7 +368,7 @@
   "ref": "1 Samuel 22:5",
   "book": "1 Samuel",
   "cat": "people",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "1sa-059",
@@ -382,7 +382,7 @@
   "ref": "1 Samuel 22:20",
   "book": "1 Samuel",
   "cat": "people",
-  "diff": 2,
+  "diff": 3,
   "note": "He was a son of Ahimelech."
  },
  {
@@ -397,7 +397,7 @@
   "ref": "1 Samuel 23:19",
   "book": "1 Samuel",
   "cat": "people",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "1sa-061",
@@ -411,7 +411,7 @@
   "ref": "1 Samuel 27:5-6",
   "book": "1 Samuel",
   "cat": "places",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "1sa-062",
@@ -425,7 +425,7 @@
   "ref": "1 Samuel 27:7",
   "book": "1 Samuel",
   "cat": "numbers",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "1sa-063",
@@ -439,7 +439,7 @@
   "ref": "1 Samuel 31:3-4",
   "book": "1 Samuel",
   "cat": "events",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "1sa-064",
@@ -453,7 +453,7 @@
   "ref": "1 Samuel 31:10",
   "book": "1 Samuel",
   "cat": "places",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "2sa-029",
@@ -467,7 +467,7 @@
   "ref": "2 Samuel 1:17-27",
   "book": "2 Samuel",
   "cat": "sayings",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "2sa-030",
@@ -481,7 +481,7 @@
   "ref": "2 Samuel 1:18",
   "book": "2 Samuel",
   "cat": "structure",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "2sa-031",
@@ -495,7 +495,7 @@
   "ref": "2 Samuel 2:18-23",
   "book": "2 Samuel",
   "cat": "people",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "2sa-032",
@@ -509,7 +509,7 @@
   "ref": "2 Samuel 3:27",
   "book": "2 Samuel",
   "cat": "people",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "2sa-033",
@@ -523,7 +523,7 @@
   "ref": "2 Samuel 3:3",
   "book": "2 Samuel",
   "cat": "people",
-  "diff": 4,
+  "diff": 5,
   "note": "Her father was King Talmai."
  },
  {
@@ -538,7 +538,7 @@
   "ref": "2 Samuel 5:4",
   "book": "2 Samuel",
   "cat": "numbers",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "2sa-035",
@@ -552,7 +552,7 @@
   "ref": "2 Samuel 5:18-22",
   "book": "2 Samuel",
   "cat": "places",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "2sa-036",
@@ -566,7 +566,7 @@
   "ref": "2 Samuel 6:10-11",
   "book": "2 Samuel",
   "cat": "people",
-  "diff": 3,
+  "diff": 4,
   "note": "He was a Gittite, and the LORD blessed his household."
  },
  {
@@ -581,7 +581,7 @@
   "ref": "2 Samuel 6:16",
   "book": "2 Samuel",
   "cat": "people",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "2sa-038",
@@ -595,7 +595,7 @@
   "ref": "2 Samuel 9:2-3",
   "book": "2 Samuel",
   "cat": "people",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "2sa-039",
@@ -609,7 +609,7 @@
   "ref": "2 Samuel 10:1-4",
   "book": "2 Samuel",
   "cat": "people",
-  "diff": 3,
+  "diff": 4,
   "note": "He was the son of Nahash."
  },
  {
@@ -624,7 +624,7 @@
   "ref": "2 Samuel 12:3",
   "book": "2 Samuel",
   "cat": "objects",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "2sa-041",
@@ -638,7 +638,7 @@
   "ref": "2 Samuel 12:24",
   "book": "2 Samuel",
   "cat": "people",
-  "diff": 1
+  "diff": 2
  },
  {
   "id": "2sa-042",
@@ -652,7 +652,7 @@
   "ref": "2 Samuel 13:3-5",
   "book": "2 Samuel",
   "cat": "people",
-  "diff": 4,
+  "diff": 5,
   "note": "He was the son of David's brother Shimeah."
  },
  {
@@ -667,7 +667,7 @@
   "ref": "2 Samuel 14:2",
   "book": "2 Samuel",
   "cat": "places",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "2sa-044",
@@ -681,7 +681,7 @@
   "ref": "2 Samuel 14:26",
   "book": "2 Samuel",
   "cat": "numbers",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "2sa-045",
@@ -695,7 +695,7 @@
   "ref": "2 Samuel 16:5-6",
   "book": "2 Samuel",
   "cat": "people",
-  "diff": 2,
+  "diff": 3,
   "note": "He was of the family of the house of Saul."
  },
  {
@@ -710,7 +710,7 @@
   "ref": "2 Samuel 17:23",
   "book": "2 Samuel",
   "cat": "events",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "2sa-047",
@@ -724,7 +724,7 @@
   "ref": "2 Samuel 18:6",
   "book": "2 Samuel",
   "cat": "places",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "2sa-048",
@@ -738,7 +738,7 @@
   "ref": "2 Samuel 18:19-23",
   "book": "2 Samuel",
   "cat": "people",
-  "diff": 3,
+  "diff": 4,
   "note": "He was the son of Zadok."
  },
  {
@@ -753,7 +753,7 @@
   "ref": "2 Samuel 18:33",
   "book": "2 Samuel",
   "cat": "sayings",
-  "diff": 1
+  "diff": 2
  },
  {
   "id": "2sa-050",
@@ -767,7 +767,7 @@
   "ref": "2 Samuel 20:14-22",
   "book": "2 Samuel",
   "cat": "places",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "2sa-051",
@@ -781,7 +781,7 @@
   "ref": "2 Samuel 22:1-51",
   "book": "2 Samuel",
   "cat": "structure",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "2sa-052",
@@ -795,7 +795,7 @@
   "ref": "2 Samuel 23:15-16",
   "book": "2 Samuel",
   "cat": "places",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "2sa-053",
@@ -809,7 +809,7 @@
   "ref": "2 Samuel 23:20",
   "book": "2 Samuel",
   "cat": "people",
-  "diff": 3,
+  "diff": 4,
   "note": "He was the son of Jehoiada."
  },
  {
@@ -824,7 +824,7 @@
   "ref": "2 Samuel 24:24",
   "book": "2 Samuel",
   "cat": "numbers",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "1ki-031",
@@ -838,7 +838,7 @@
   "ref": "1 Kings 1:3-4",
   "book": "1 Kings",
   "cat": "people",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "1ki-032",
@@ -852,7 +852,7 @@
   "ref": "1 Kings 1:38-39",
   "book": "1 Kings",
   "cat": "places",
-  "diff": 3,
+  "diff": 4,
   "note": "Adonijah was feasting at En-rogel at the time."
  },
  {
@@ -867,7 +867,7 @@
   "ref": "1 Kings 2:26",
   "book": "1 Kings",
   "cat": "places",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "1ki-034",
@@ -895,7 +895,7 @@
   "ref": "1 Kings 4:32",
   "book": "1 Kings",
   "cat": "numbers",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "1ki-036",
@@ -909,7 +909,7 @@
   "ref": "1 Kings 6:1",
   "book": "1 Kings",
   "cat": "numbers",
-  "diff": 4,
+  "diff": 5,
   "note": "It was the fourth year of his reign."
  },
  {
@@ -924,7 +924,7 @@
   "ref": "1 Kings 7:1",
   "book": "1 Kings",
   "cat": "numbers",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "1ki-038",
@@ -938,7 +938,7 @@
   "ref": "1 Kings 8:9",
   "book": "1 Kings",
   "cat": "objects",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "1ki-039",
@@ -952,7 +952,7 @@
   "ref": "1 Kings 8:22-53",
   "book": "1 Kings",
   "cat": "structure",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "1ki-040",
@@ -966,7 +966,7 @@
   "ref": "1 Kings 9:26",
   "book": "1 Kings",
   "cat": "places",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "1ki-041",
@@ -980,7 +980,7 @@
   "ref": "1 Kings 10:14",
   "book": "1 Kings",
   "cat": "numbers",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "1ki-042",
@@ -994,7 +994,7 @@
   "ref": "1 Kings 11:14-22",
   "book": "1 Kings",
   "cat": "people",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "1ki-043",
@@ -1008,7 +1008,7 @@
   "ref": "1 Kings 11:40",
   "book": "1 Kings",
   "cat": "people",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "1ki-044",
@@ -1022,7 +1022,7 @@
   "ref": "1 Kings 11:42",
   "book": "1 Kings",
   "cat": "numbers",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "1ki-045",
@@ -1036,7 +1036,7 @@
   "ref": "1 Kings 12:18",
   "book": "1 Kings",
   "cat": "people",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "1ki-046",
@@ -1050,7 +1050,7 @@
   "ref": "1 Kings 13:24",
   "book": "1 Kings",
   "cat": "objects",
-  "diff": 2,
+  "diff": 3,
   "note": "The lion stood beside the body and did not harm the donkey."
  },
  {
@@ -1065,7 +1065,7 @@
   "ref": "1 Kings 16:30-31",
   "book": "1 Kings",
   "cat": "people",
-  "diff": 1
+  "diff": 2
  },
  {
   "id": "1ki-048",
@@ -1079,7 +1079,7 @@
   "ref": "1 Kings 18:3-4",
   "book": "1 Kings",
   "cat": "people",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "1ki-049",
@@ -1093,7 +1093,7 @@
   "ref": "1 Kings 18:20-40",
   "book": "1 Kings",
   "cat": "structure",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "1ki-050",
@@ -1107,7 +1107,7 @@
   "ref": "1 Kings 18:31-32",
   "book": "1 Kings",
   "cat": "numbers",
-  "diff": 2,
+  "diff": 3,
   "note": "One for each tribe of the sons of Jacob."
  },
  {
@@ -1136,7 +1136,7 @@
   "ref": "1 Kings 18:44",
   "book": "1 Kings",
   "cat": "sayings",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "1ki-053",
@@ -1150,7 +1150,7 @@
   "ref": "1 Kings 19:8",
   "book": "1 Kings",
   "cat": "places",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "1ki-054",
@@ -1164,7 +1164,7 @@
   "ref": "1 Kings 19:11-12",
   "book": "1 Kings",
   "cat": "events",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "1ki-055",
@@ -1178,7 +1178,7 @@
   "ref": "1 Kings 19:15",
   "book": "1 Kings",
   "cat": "people",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "1ki-056",
@@ -1192,7 +1192,7 @@
   "ref": "1 Kings 19:19",
   "book": "1 Kings",
   "cat": "events",
-  "diff": 2,
+  "diff": 3,
   "note": "He was plowing with twelve yoke of oxen."
  },
  {
@@ -1207,7 +1207,7 @@
   "ref": "1 Kings 21:1-2",
   "book": "1 Kings",
   "cat": "people",
-  "diff": 1
+  "diff": 2
  },
  {
   "id": "1ki-058",
@@ -1221,7 +1221,7 @@
   "ref": "1 Kings 22:11",
   "book": "1 Kings",
   "cat": "people",
-  "diff": 4,
+  "diff": 5,
   "note": "He was the son of Chenaanah."
  },
  {
@@ -1236,7 +1236,7 @@
   "ref": "2 Kings 1:2",
   "book": "2 Kings",
   "cat": "objects",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "2ki-032",
@@ -1250,7 +1250,7 @@
   "ref": "2 Kings 2:8",
   "book": "2 Kings",
   "cat": "places",
-  "diff": 1
+  "diff": 2
  },
  {
   "id": "2ki-033",
@@ -1278,7 +1278,7 @@
   "ref": "2 Kings 2:19-22",
   "book": "2 Kings",
   "cat": "objects",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "2ki-035",
@@ -1292,7 +1292,7 @@
   "ref": "2 Kings 2:23-24",
   "book": "2 Kings",
   "cat": "objects",
-  "diff": 2,
+  "diff": 3,
   "note": "Two she-bears mauled forty-two of the boys."
  },
  {
@@ -1307,7 +1307,7 @@
   "ref": "2 Kings 4:1-7",
   "book": "2 Kings",
   "cat": "objects",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "2ki-037",
@@ -1321,7 +1321,7 @@
   "ref": "2 Kings 4:42-44",
   "book": "2 Kings",
   "cat": "numbers",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "2ki-038",
@@ -1335,7 +1335,7 @@
   "ref": "2 Kings 5:1",
   "book": "2 Kings",
   "cat": "events",
-  "diff": 1
+  "diff": 2
  },
  {
   "id": "2ki-039",
@@ -1349,7 +1349,7 @@
   "ref": "2 Kings 5:2-3",
   "book": "2 Kings",
   "cat": "people",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "2ki-040",
@@ -1363,7 +1363,7 @@
   "ref": "2 Kings 5:10",
   "book": "2 Kings",
   "cat": "numbers",
-  "diff": 1
+  "diff": 2
  },
  {
   "id": "2ki-041",
@@ -1377,7 +1377,7 @@
   "ref": "2 Kings 6:5-7",
   "book": "2 Kings",
   "cat": "objects",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "2ki-042",
@@ -1391,7 +1391,7 @@
   "ref": "2 Kings 6:13-17",
   "book": "2 Kings",
   "cat": "places",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "2ki-043",
@@ -1405,7 +1405,7 @@
   "ref": "2 Kings 7:3-8",
   "book": "2 Kings",
   "cat": "numbers",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "2ki-044",
@@ -1419,7 +1419,7 @@
   "ref": "2 Kings 9:30-33",
   "book": "2 Kings",
   "cat": "events",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "2ki-045",
@@ -1433,7 +1433,7 @@
   "ref": "2 Kings 10:1-7",
   "book": "2 Kings",
   "cat": "numbers",
-  "diff": 3,
+  "diff": 4,
   "note": "Their heads were sent to Jehu at Jezreel in baskets."
  },
  {
@@ -1448,7 +1448,7 @@
   "ref": "2 Kings 11:4-12",
   "book": "2 Kings",
   "cat": "people",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "2ki-047",
@@ -1462,7 +1462,7 @@
   "ref": "2 Kings 11:21",
   "book": "2 Kings",
   "cat": "numbers",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "2ki-048",
@@ -1476,7 +1476,7 @@
   "ref": "2 Kings 14:8-10",
   "book": "2 Kings",
   "cat": "people",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "2ki-049",
@@ -1490,7 +1490,7 @@
   "ref": "2 Kings 14:25",
   "book": "2 Kings",
   "cat": "people",
-  "diff": 3,
+  "diff": 4,
   "note": "He was from Gath-hepher."
  },
  {
@@ -1505,7 +1505,7 @@
   "ref": "2 Kings 15:13",
   "book": "2 Kings",
   "cat": "numbers",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "2ki-051",
@@ -1519,7 +1519,7 @@
   "ref": "2 Kings 15:29",
   "book": "2 Kings",
   "cat": "people",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "2ki-052",
@@ -1533,7 +1533,7 @@
   "ref": "2 Kings 18:26",
   "book": "2 Kings",
   "cat": "objects",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "2ki-053",
@@ -1547,7 +1547,7 @@
   "ref": "2 Kings 19:1-2",
   "book": "2 Kings",
   "cat": "people",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "2ki-054",
@@ -1561,7 +1561,7 @@
   "ref": "2 Kings 19:37",
   "book": "2 Kings",
   "cat": "objects",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "2ki-055",
@@ -1575,7 +1575,7 @@
   "ref": "2 Kings 21:1",
   "book": "2 Kings",
   "cat": "numbers",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "2ki-056",
@@ -1589,7 +1589,7 @@
   "ref": "2 Kings 24:17",
   "book": "2 Kings",
   "cat": "people",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "2ki-057",
@@ -1603,7 +1603,7 @@
   "ref": "2 Kings 25:22",
   "book": "2 Kings",
   "cat": "people",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "2ki-058",
@@ -1617,7 +1617,7 @@
   "ref": "2 Kings 25:27",
   "book": "2 Kings",
   "cat": "people",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "1ch-013",
@@ -1631,7 +1631,7 @@
   "ref": "1 Chronicles 1:17-27",
   "book": "1 Chronicles",
   "cat": "people",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "1ch-014",
@@ -1645,7 +1645,7 @@
   "ref": "1 Chronicles 1:34",
   "book": "1 Chronicles",
   "cat": "people",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "1ch-015",
@@ -1659,7 +1659,7 @@
   "ref": "1 Chronicles 2:13-15",
   "book": "1 Chronicles",
   "cat": "numbers",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "1ch-016",
@@ -1673,7 +1673,7 @@
   "ref": "1 Chronicles 2:15-16",
   "book": "1 Chronicles",
   "cat": "people",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "1ch-017",
@@ -1687,7 +1687,7 @@
   "ref": "1 Chronicles 6:1-3",
   "book": "1 Chronicles",
   "cat": "people",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "1ch-018",
@@ -1701,7 +1701,7 @@
   "ref": "1 Chronicles 6:33",
   "book": "1 Chronicles",
   "cat": "people",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "1ch-019",
@@ -1715,7 +1715,7 @@
   "ref": "1 Chronicles 11:1-3",
   "book": "1 Chronicles",
   "cat": "structure",
-  "diff": 1
+  "diff": 2
  },
  {
   "id": "1ch-020",
@@ -1729,7 +1729,7 @@
   "ref": "1 Chronicles 12:32",
   "book": "1 Chronicles",
   "cat": "sayings",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "1ch-021",
@@ -1743,7 +1743,7 @@
   "ref": "1 Chronicles 13:9",
   "book": "1 Chronicles",
   "cat": "places",
-  "diff": 4,
+  "diff": 5,
   "note": "2 Samuel 6 calls it the threshing floor of Nacon."
  },
  {
@@ -1758,7 +1758,7 @@
   "ref": "1 Chronicles 15:2",
   "book": "1 Chronicles",
   "cat": "law-worship",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "1ch-023",
@@ -1772,7 +1772,7 @@
   "ref": "1 Chronicles 16:4-5",
   "book": "1 Chronicles",
   "cat": "law-worship",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "1ch-024",
@@ -1786,7 +1786,7 @@
   "ref": "1 Chronicles 17:3-10",
   "book": "1 Chronicles",
   "cat": "people",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "1ch-025",
@@ -1800,7 +1800,7 @@
   "ref": "1 Chronicles 20:5",
   "book": "1 Chronicles",
   "cat": "people",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "1ch-026",
@@ -1814,7 +1814,7 @@
   "ref": "1 Chronicles 27:1",
   "book": "1 Chronicles",
   "cat": "numbers",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "1ch-027",
@@ -1828,7 +1828,7 @@
   "ref": "1 Chronicles 29:10-11",
   "book": "1 Chronicles",
   "cat": "sayings",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "1ch-028",
@@ -1842,7 +1842,7 @@
   "ref": "1 Chronicles 29:30",
   "book": "1 Chronicles",
   "cat": "structure",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "2ch-019",
@@ -1856,7 +1856,7 @@
   "ref": "2 Chronicles 1:1-9:31",
   "book": "2 Chronicles",
   "cat": "structure",
-  "diff": 1
+  "diff": 2
  },
  {
   "id": "2ch-020",
@@ -1870,7 +1870,7 @@
   "ref": "2 Chronicles 1:3",
   "book": "2 Chronicles",
   "cat": "places",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "2ch-021",
@@ -1898,7 +1898,7 @@
   "ref": "2 Chronicles 4:7",
   "book": "2 Chronicles",
   "cat": "law-worship",
-  "diff": 3,
+  "diff": 4,
   "note": "Five stood on the south side and five on the north."
  },
  {
@@ -1913,7 +1913,7 @@
   "ref": "2 Chronicles 9:17-18",
   "book": "2 Chronicles",
   "cat": "numbers",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "2ch-024",
@@ -1927,7 +1927,7 @@
   "ref": "2 Chronicles 11:1-17",
   "book": "2 Chronicles",
   "cat": "structure",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "2ch-025",
@@ -1941,7 +1941,7 @@
   "ref": "2 Chronicles 12:9-10",
   "book": "2 Chronicles",
   "cat": "objects",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "2ch-026",
@@ -1955,7 +1955,7 @@
   "ref": "2 Chronicles 17:7-9",
   "book": "2 Chronicles",
   "cat": "law-worship",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "2ch-027",
@@ -1969,7 +1969,7 @@
   "ref": "2 Chronicles 19:1-2",
   "book": "2 Chronicles",
   "cat": "people",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "2ch-028",
@@ -1983,7 +1983,7 @@
   "ref": "2 Chronicles 20:21",
   "book": "2 Chronicles",
   "cat": "events",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "2ch-029",
@@ -1997,7 +1997,7 @@
   "ref": "2 Chronicles 20:26",
   "book": "2 Chronicles",
   "cat": "places",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "2ch-030",
@@ -2011,7 +2011,7 @@
   "ref": "2 Chronicles 21:12",
   "book": "2 Chronicles",
   "cat": "people",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "2ch-031",
@@ -2025,7 +2025,7 @@
   "ref": "2 Chronicles 23:13",
   "book": "2 Chronicles",
   "cat": "sayings",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "2ch-032",
@@ -2039,7 +2039,7 @@
   "ref": "2 Chronicles 24:15",
   "book": "2 Chronicles",
   "cat": "numbers",
-  "diff": 4,
+  "diff": 5,
   "note": "He was buried in the city of David among the kings."
  },
  {
@@ -2054,7 +2054,7 @@
   "ref": "2 Chronicles 25:14",
   "book": "2 Chronicles",
   "cat": "law-worship",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "2ch-034",
@@ -2068,7 +2068,7 @@
   "ref": "2 Chronicles 26:3",
   "book": "2 Chronicles",
   "cat": "numbers",
-  "diff": 3,
+  "diff": 4,
   "note": "He was sixteen when he began to reign."
  },
  {
@@ -2083,7 +2083,7 @@
   "ref": "2 Chronicles 28:24",
   "book": "2 Chronicles",
   "cat": "law-worship",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "2ch-036",
@@ -2097,7 +2097,7 @@
   "ref": "2 Chronicles 32:7-8",
   "book": "2 Chronicles",
   "cat": "sayings",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "2ch-037",
@@ -2111,7 +2111,7 @@
   "ref": "2 Chronicles 34:3",
   "book": "2 Chronicles",
   "cat": "numbers",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "2ch-038",
@@ -2125,7 +2125,7 @@
   "ref": "2 Chronicles 35:18",
   "book": "2 Chronicles",
   "cat": "law-worship",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "2ch-039",
@@ -2139,7 +2139,7 @@
   "ref": "2 Chronicles 35:23",
   "book": "2 Chronicles",
   "cat": "events",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "2ch-040",
@@ -2153,7 +2153,7 @@
   "ref": "2 Chronicles 36:22-23",
   "book": "2 Chronicles",
   "cat": "structure",
-  "diff": 1,
+  "diff": 2,
   "note": "Ezra opens by repeating the closing verses of 2 Chronicles."
  }
 ]

@@ -1,0 +1,327 @@
+[
+  {
+    "id": "isa-078",
+    "q": "Which book stands first among the books of the prophets in the Old Testament?",
+    "a": "Isaiah",
+    "d": ["Jeremiah", "Ezekiel", "Daniel"],
+    "ref": "Isaiah 1:1",
+    "book": "Isaiah",
+    "cat": "structure",
+    "diff": 2
+  },
+  {
+    "id": "isa-079",
+    "q": "In the Christmas reading from Isaiah about the child born for us, on what part of his body does authority rest?",
+    "a": "His shoulders",
+    "d": ["His head", "His hands", "His back"],
+    "ref": "Isaiah 9:6",
+    "book": "Isaiah",
+    "cat": "objects",
+    "diff": 2
+  },
+  {
+    "id": "isa-080",
+    "q": "Isaiah says the Lord God will swallow up death forever and wipe away what from all faces?",
+    "a": "Tears",
+    "d": ["Dust", "Sweat", "Ashes"],
+    "ref": "Isaiah 25:8",
+    "book": "Isaiah",
+    "cat": "objects",
+    "diff": 2
+  },
+  {
+    "id": "isa-081",
+    "q": "\"Comfort, O comfort my\" whom, \"says your God\"?",
+    "a": "People",
+    "d": ["Children", "Servants", "Flock"],
+    "ref": "Isaiah 40:1",
+    "book": "Isaiah",
+    "cat": "sayings",
+    "diff": 2
+  },
+  {
+    "id": "isa-082",
+    "q": "In Isaiah's call to prepare the way of the Lord, every valley shall be lifted up. What shall every mountain and hill be made?",
+    "a": "Low",
+    "d": ["High", "Holy", "Green"],
+    "ref": "Isaiah 40:3-4",
+    "book": "Isaiah",
+    "cat": "sayings",
+    "diff": 2
+  },
+  {
+    "id": "isa-083",
+    "q": "According to Isaiah, the Lord will feed his flock like whom?",
+    "a": "A shepherd",
+    "d": ["A father", "A king", "A farmer"],
+    "ref": "Isaiah 40:11",
+    "book": "Isaiah",
+    "cat": "people",
+    "diff": 2,
+    "note": "The verse goes on to say he will gather the lambs in his arms."
+  },
+  {
+    "id": "isa-084",
+    "q": "\"They shall run and not be weary, they shall walk and not\" what?",
+    "a": "Faint",
+    "d": ["Fall", "Stumble", "Fear"],
+    "ref": "Isaiah 40:31",
+    "book": "Isaiah",
+    "cat": "sayings",
+    "diff": 2
+  },
+  {
+    "id": "isa-085",
+    "q": "\"Do not fear, for I have redeemed you; I have called you by name, you are\" what?",
+    "a": "Mine",
+    "d": ["Chosen", "Free", "Holy"],
+    "ref": "Isaiah 43:1",
+    "book": "Isaiah",
+    "cat": "sayings",
+    "diff": 2
+  },
+  {
+    "id": "isa-086",
+    "q": "Isaiah says of the suffering servant, \"by his bruises we are\" what?",
+    "a": "Healed",
+    "d": ["Saved", "Forgiven", "Cleansed"],
+    "ref": "Isaiah 53:5",
+    "book": "Isaiah",
+    "cat": "sayings",
+    "diff": 2
+  },
+  {
+    "id": "isa-087",
+    "q": "Isaiah's suffering servant did not open his mouth. He was like which animal led to the slaughter?",
+    "a": "A lamb",
+    "d": ["An ox", "A goat", "A dove"],
+    "ref": "Isaiah 53:7",
+    "book": "Isaiah",
+    "cat": "objects",
+    "diff": 2
+  },
+  {
+    "id": "isa-088",
+    "q": "\"Seek the Lord while he may be found, call upon him while he is\" what?",
+    "a": "Near",
+    "d": ["Listening", "Waiting", "Willing"],
+    "ref": "Isaiah 55:6",
+    "book": "Isaiah",
+    "cat": "sayings",
+    "diff": 2
+  },
+  {
+    "id": "isa-089",
+    "q": "In Isaiah's picture of the people going out in joy, what will all the trees of the field do?",
+    "a": "Clap their hands",
+    "d": ["Burst into song", "Bow to the ground", "Drop their fruit"],
+    "ref": "Isaiah 55:12",
+    "book": "Isaiah",
+    "cat": "objects",
+    "diff": 2,
+    "note": "In the same verse it is the mountains and the hills that burst into song."
+  },
+  {
+    "id": "isa-090",
+    "q": "In Isaiah, the one anointed by the spirit of the Lord God is sent to proclaim liberty to whom?",
+    "a": "The captives",
+    "d": ["The exiles", "The nations", "The elders"],
+    "ref": "Isaiah 61:1",
+    "book": "Isaiah",
+    "cat": "people",
+    "diff": 2,
+    "note": "Jesus read this passage aloud in the synagogue at Nazareth."
+  },
+  {
+    "id": "jer-073",
+    "q": "Which book comes immediately after Isaiah in the Old Testament?",
+    "a": "Jeremiah",
+    "d": ["Ezekiel", "Lamentations", "Daniel"],
+    "ref": "Jeremiah 1:1",
+    "book": "Jeremiah",
+    "cat": "structure",
+    "diff": 2
+  },
+  {
+    "id": "jer-074",
+    "q": "Jeremiah says those who trust in the Lord shall be like what, planted by water?",
+    "a": "A tree",
+    "d": ["A vine", "A reed", "A lily"],
+    "ref": "Jeremiah 17:7-8",
+    "book": "Jeremiah",
+    "cat": "objects",
+    "diff": 2
+  },
+  {
+    "id": "jer-075",
+    "q": "At the potter's house, what did the potter do when the vessel he was making was spoiled in his hand?",
+    "a": "Reworked it into another vessel",
+    "d": ["Smashed it on the ground", "Set it aside to dry", "Sold it for a lower price"],
+    "ref": "Jeremiah 18:4",
+    "book": "Jeremiah",
+    "cat": "events",
+    "diff": 2
+  },
+  {
+    "id": "jer-076",
+    "q": "\"When you search for me, you will find me; if you seek me with all your\" what?",
+    "a": "Heart",
+    "d": ["Strength", "Mind", "Soul"],
+    "ref": "Jeremiah 29:13",
+    "book": "Jeremiah",
+    "cat": "sayings",
+    "diff": 2
+  },
+  {
+    "id": "eze-059",
+    "q": "In the valley of dry bones, the bodies had sinews, flesh and skin but were not yet alive. What came into them so that they lived?",
+    "a": "Breath",
+    "d": ["Blood", "Fire", "Water"],
+    "ref": "Ezekiel 37:8-10",
+    "book": "Ezekiel",
+    "cat": "objects",
+    "diff": 2
+  },
+  {
+    "id": "eze-060",
+    "q": "According to what God told Ezekiel, whom do the dry bones in the valley stand for?",
+    "a": "The whole house of Israel",
+    "d": ["The fallen army of Babylon", "The kings of Judah", "The priests of the temple"],
+    "ref": "Ezekiel 37:11",
+    "book": "Ezekiel",
+    "cat": "people",
+    "diff": 2
+  },
+  {
+    "id": "dan-056",
+    "q": "What did Daniel ask to be given to drink in place of the king's wine?",
+    "a": "Water",
+    "d": ["Milk", "Broth", "Grape juice"],
+    "ref": "Daniel 1:12",
+    "book": "Daniel",
+    "cat": "objects",
+    "diff": 2
+  },
+  {
+    "id": "dan-057",
+    "q": "After the trial period on their simple diet, how did Daniel and his friends look compared with the young men who ate the royal rations?",
+    "a": "Better and fatter",
+    "d": ["Thinner and weaker", "Paler and sadder", "Exactly the same"],
+    "ref": "Daniel 1:15",
+    "book": "Daniel",
+    "cat": "events",
+    "diff": 2
+  },
+  {
+    "id": "dan-058",
+    "q": "In Nebuchadnezzar's dream of the great statue, of what metal was its head?",
+    "a": "Gold",
+    "d": ["Silver", "Bronze", "Iron"],
+    "ref": "Daniel 2:32",
+    "book": "Daniel",
+    "cat": "objects",
+    "diff": 2,
+    "note": "Daniel told Nebuchadnezzar, \"You are the head of gold.\""
+  },
+  {
+    "id": "dan-059",
+    "q": "What was the signal for everyone to fall down and worship Nebuchadnezzar's golden statue?",
+    "a": "The sound of music",
+    "d": ["A roll of thunder", "The rising of the sun", "The lighting of a fire"],
+    "ref": "Daniel 3:5",
+    "book": "Daniel",
+    "cat": "events",
+    "diff": 2
+  },
+  {
+    "id": "dan-060",
+    "q": "When Shadrach, Meshach and Abednego came out of the furnace, what harm had the fire done to them?",
+    "a": "None at all",
+    "d": ["Burned their hands", "Singed their hair", "Scorched their clothes"],
+    "ref": "Daniel 3:27",
+    "book": "Daniel",
+    "cat": "events",
+    "diff": 1,
+    "note": "Not even the smell of fire came from them."
+  },
+  {
+    "id": "dan-061",
+    "q": "How long was Daniel shut in the lions' den?",
+    "a": "One night",
+    "d": ["Three days", "Seven days", "Forty days"],
+    "ref": "Daniel 6:18-19",
+    "book": "Daniel",
+    "cat": "numbers",
+    "diff": 2
+  },
+  {
+    "id": "dan-062",
+    "q": "After Daniel was lifted out of the den, what was done with the men who had accused him?",
+    "a": "They were thrown to the lions",
+    "d": ["They were sent into exile", "They were put in prison", "They were removed from office"],
+    "ref": "Daniel 6:24",
+    "book": "Daniel",
+    "cat": "events",
+    "diff": 2
+  },
+  {
+    "id": "amo-024",
+    "q": "\"Let justice roll down like waters, and righteousness like an ever-flowing\" what?",
+    "a": "Stream",
+    "d": ["Spring", "Fountain", "Tide"],
+    "ref": "Amos 5:24",
+    "book": "Amos",
+    "cat": "sayings",
+    "diff": 2
+  },
+  {
+    "id": "jon-027",
+    "q": "Who told the sailors what to do with Jonah so that the sea would quiet down?",
+    "a": "Jonah himself",
+    "d": ["The ship's captain", "The oldest sailor", "An angel"],
+    "ref": "Jonah 1:12",
+    "book": "Jonah",
+    "cat": "people",
+    "diff": 2
+  },
+  {
+    "id": "jon-028",
+    "q": "As a sign of repentance, what did everyone in Nineveh, great and small, put on?",
+    "a": "Sackcloth",
+    "d": ["White robes", "Chains", "Black veils"],
+    "ref": "Jonah 3:5",
+    "book": "Jonah",
+    "cat": "objects",
+    "diff": 2
+  },
+  {
+    "id": "hab-015",
+    "q": "\"The LORD is in his holy temple; let all the earth keep\" what \"before him\"?",
+    "a": "Silence",
+    "d": ["Watch", "Faith", "Festival"],
+    "ref": "Habakkuk 2:20",
+    "book": "Habakkuk",
+    "cat": "sayings",
+    "diff": 2
+  },
+  {
+    "id": "zec-025",
+    "q": "\"Not by might, nor by power, but by my\" what, \"says the LORD of hosts\"?",
+    "a": "Spirit",
+    "d": ["Word", "Hand", "Name"],
+    "ref": "Zechariah 4:6",
+    "book": "Zechariah",
+    "cat": "sayings",
+    "diff": 2
+  },
+  {
+    "id": "mal-019",
+    "q": "Malachi asks who can endure the day of the Lord's coming, for he is like a refiner's what?",
+    "a": "Fire",
+    "d": ["Hammer", "Furnace", "Silver"],
+    "ref": "Malachi 3:2",
+    "book": "Malachi",
+    "cat": "objects",
+    "diff": 2
+  }
+]

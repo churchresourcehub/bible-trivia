@@ -11,7 +11,7 @@
   "ref": "Acts 1:1",
   "book": "Acts",
   "cat": "people",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "act-052",
@@ -25,7 +25,7 @@
   "ref": "Acts 1:3",
   "book": "Acts",
   "cat": "numbers",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "act-053",
@@ -39,7 +39,7 @@
   "ref": "Acts 1:8",
   "book": "Acts",
   "cat": "sayings",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "act-054",
@@ -53,7 +53,7 @@
   "ref": "Acts 1:12",
   "book": "Acts",
   "cat": "places",
-  "diff": 2,
+  "diff": 3,
   "note": "It is described as a sabbath day's journey from Jerusalem."
  },
  {
@@ -68,7 +68,7 @@
   "ref": "Acts 1:19",
   "book": "Acts",
   "cat": "places",
-  "diff": 3,
+  "diff": 4,
   "note": "Acts translates the name as Field of Blood."
  },
  {
@@ -83,7 +83,7 @@
   "ref": "Acts 2:1-4",
   "book": "Acts",
   "cat": "structure",
-  "diff": 1
+  "diff": 2
  },
  {
   "id": "act-057",
@@ -97,7 +97,7 @@
   "ref": "Acts 2:3",
   "book": "Acts",
   "cat": "objects",
-  "diff": 1
+  "diff": 2
  },
  {
   "id": "act-058",
@@ -111,7 +111,7 @@
   "ref": "Acts 2:16-17",
   "book": "Acts",
   "cat": "people",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "act-059",
@@ -125,7 +125,7 @@
   "ref": "Acts 3:11",
   "book": "Acts",
   "cat": "places",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "act-060",
@@ -139,7 +139,7 @@
   "ref": "Acts 4:4",
   "book": "Acts",
   "cat": "numbers",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "act-061",
@@ -153,7 +153,7 @@
   "ref": "Acts 5:1-10",
   "book": "Acts",
   "cat": "people",
-  "diff": 1
+  "diff": 2
  },
  {
   "id": "act-062",
@@ -167,7 +167,7 @@
   "ref": "Acts 5:36",
   "book": "Acts",
   "cat": "numbers",
-  "diff": 4,
+  "diff": 5,
   "note": "Gamaliel also cites Judas the Galilean, who rose up at the time of the census."
  },
  {
@@ -182,7 +182,7 @@
   "ref": "Acts 7:2",
   "book": "Acts",
   "cat": "places",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "act-064",
@@ -196,7 +196,7 @@
   "ref": "Acts 7:58",
   "book": "Acts",
   "cat": "people",
-  "diff": 1
+  "diff": 2
  },
  {
   "id": "act-065",
@@ -210,7 +210,7 @@
   "ref": "Acts 8:28",
   "book": "Acts",
   "cat": "objects",
-  "diff": 1
+  "diff": 2
  },
  {
   "id": "act-066",
@@ -224,7 +224,7 @@
   "ref": "Acts 8:40",
   "book": "Acts",
   "cat": "places",
-  "diff": 3,
+  "diff": 4,
   "note": "From there he proclaimed the good news in all the towns until he came to Caesarea."
  },
  {
@@ -239,7 +239,7 @@
   "ref": "Acts 9:9",
   "book": "Acts",
   "cat": "numbers",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "act-068",
@@ -253,7 +253,7 @@
   "ref": "Acts 9:25",
   "book": "Acts",
   "cat": "events",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "act-069",
@@ -267,7 +267,7 @@
   "ref": "Acts 12:2",
   "book": "Acts",
   "cat": "people",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "act-070",
@@ -281,7 +281,7 @@
   "ref": "Acts 12:4",
   "book": "Acts",
   "cat": "numbers",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "act-071",
@@ -295,7 +295,7 @@
   "ref": "Acts 12:12",
   "book": "Acts",
   "cat": "people",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "act-072",
@@ -309,7 +309,7 @@
   "ref": "Acts 12:23",
   "book": "Acts",
   "cat": "events",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "act-073",
@@ -323,7 +323,7 @@
   "ref": "Acts 13:1",
   "book": "Acts",
   "cat": "people",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "act-074",
@@ -337,7 +337,7 @@
   "ref": "Acts 13:4",
   "book": "Acts",
   "cat": "places",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "act-075",
@@ -351,7 +351,7 @@
   "ref": "Acts 13:6-8",
   "book": "Acts",
   "cat": "people",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "act-076",
@@ -365,7 +365,7 @@
   "ref": "Acts 14:19",
   "book": "Acts",
   "cat": "places",
-  "diff": 3,
+  "diff": 4,
   "note": "Jews from Antioch and Iconium had won over the crowds."
  },
  {
@@ -380,7 +380,7 @@
   "ref": "Acts 16:25-26",
   "book": "Acts",
   "cat": "events",
-  "diff": 1
+  "diff": 2
  },
  {
   "id": "act-078",
@@ -394,7 +394,7 @@
   "ref": "Acts 16:30",
   "book": "Acts",
   "cat": "sayings",
-  "diff": 1
+  "diff": 2
  },
  {
   "id": "act-079",
@@ -408,7 +408,7 @@
   "ref": "Acts 17:2",
   "book": "Acts",
   "cat": "numbers",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "act-080",
@@ -422,7 +422,7 @@
   "ref": "Acts 17:23",
   "book": "Acts",
   "cat": "sayings",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "act-081",
@@ -436,7 +436,7 @@
   "ref": "Acts 18:2",
   "book": "Acts",
   "cat": "people",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "act-082",
@@ -450,7 +450,7 @@
   "ref": "Acts 18:3",
   "book": "Acts",
   "cat": "objects",
-  "diff": 1
+  "diff": 2
  },
  {
   "id": "act-083",
@@ -464,7 +464,7 @@
   "ref": "Acts 18:11",
   "book": "Acts",
   "cat": "numbers",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "act-084",
@@ -478,7 +478,7 @@
   "ref": "Acts 19:9",
   "book": "Acts",
   "cat": "people",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "act-085",
@@ -492,7 +492,7 @@
   "ref": "Acts 19:14",
   "book": "Acts",
   "cat": "numbers",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "act-086",
@@ -506,7 +506,7 @@
   "ref": "Acts 19:34",
   "book": "Acts",
   "cat": "objects",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "act-087",
@@ -520,7 +520,7 @@
   "ref": "Acts 21:9",
   "book": "Acts",
   "cat": "numbers",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "act-088",
@@ -534,7 +534,7 @@
   "ref": "Acts 21:11",
   "book": "Acts",
   "cat": "objects",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "act-089",
@@ -548,7 +548,7 @@
   "ref": "Acts 22:3",
   "book": "Acts",
   "cat": "places",
-  "diff": 1,
+  "diff": 2,
   "note": "Tarsus was in Cilicia."
  },
  {
@@ -563,7 +563,7 @@
   "ref": "Acts 22:28",
   "book": "Acts",
   "cat": "events",
-  "diff": 3,
+  "diff": 4,
   "note": "Paul answered that he was born a citizen."
  },
  {
@@ -578,7 +578,7 @@
   "ref": "Acts 23:2",
   "book": "Acts",
   "cat": "people",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "act-092",
@@ -592,7 +592,7 @@
   "ref": "Acts 23:12-13",
   "book": "Acts",
   "cat": "numbers",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "act-093",
@@ -606,7 +606,7 @@
   "ref": "Acts 23:23",
   "book": "Acts",
   "cat": "numbers",
-  "diff": 4,
+  "diff": 5,
   "note": "The escort also had two hundred soldiers and two hundred spearmen."
  },
  {
@@ -621,7 +621,7 @@
   "ref": "Acts 24:24",
   "book": "Acts",
   "cat": "people",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "act-095",
@@ -635,7 +635,7 @@
   "ref": "Acts 25:11",
   "book": "Acts",
   "cat": "events",
-  "diff": 1
+  "diff": 2
  },
  {
   "id": "act-096",
@@ -649,7 +649,7 @@
   "ref": "Acts 27:1",
   "book": "Acts",
   "cat": "people",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "act-097",
@@ -663,7 +663,7 @@
   "ref": "Acts 27:27",
   "book": "Acts",
   "cat": "numbers",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "act-098",
@@ -677,7 +677,7 @@
   "ref": "Acts 28:7-8",
   "book": "Acts",
   "cat": "people",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "act-099",
@@ -691,7 +691,7 @@
   "ref": "Acts 28:15",
   "book": "Acts",
   "cat": "places",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "act-100",
@@ -705,7 +705,7 @@
   "ref": "Acts 28:31",
   "book": "Acts",
   "cat": "structure",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "rom-017",
@@ -719,7 +719,7 @@
   "ref": "Romans 4:19",
   "book": "Romans",
   "cat": "numbers",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "rom-018",
@@ -733,7 +733,7 @@
   "ref": "Romans 5:3-4",
   "book": "Romans",
   "cat": "sayings",
-  "diff": 3,
+  "diff": 4,
   "note": "Suffering produces endurance, endurance produces character, and character produces hope."
  },
  {
@@ -748,7 +748,7 @@
   "ref": "Romans 7:7",
   "book": "Romans",
   "cat": "law-worship",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "rom-020",
@@ -762,7 +762,7 @@
   "ref": "Romans 7:24",
   "book": "Romans",
   "cat": "structure",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "rom-021",
@@ -776,7 +776,7 @@
   "ref": "Romans 8:15",
   "book": "Romans",
   "cat": "objects",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "rom-022",
@@ -790,7 +790,7 @@
   "ref": "Romans 8:28",
   "book": "Romans",
   "cat": "structure",
-  "diff": 1
+  "diff": 2
  },
  {
   "id": "rom-023",
@@ -804,7 +804,7 @@
   "ref": "Romans 9:13",
   "book": "Romans",
   "cat": "sayings",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "rom-024",
@@ -818,7 +818,7 @@
   "ref": "Romans 9:20-21",
   "book": "Romans",
   "cat": "objects",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "rom-025",
@@ -832,7 +832,7 @@
   "ref": "Romans 11:4",
   "book": "Romans",
   "cat": "numbers",
-  "diff": 3,
+  "diff": 4,
   "note": "Paul is quoting God's reply to Elijah."
  },
  {
@@ -847,7 +847,7 @@
   "ref": "Romans 11:17",
   "book": "Romans",
   "cat": "objects",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "rom-027",
@@ -861,7 +861,7 @@
   "ref": "Romans 12:20",
   "book": "Romans",
   "cat": "objects",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "rom-028",
@@ -875,7 +875,7 @@
   "ref": "Romans 14:2",
   "book": "Romans",
   "cat": "objects",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "rom-029",
@@ -889,7 +889,7 @@
   "ref": "Romans 16:1",
   "book": "Romans",
   "cat": "places",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "rom-030",
@@ -903,7 +903,7 @@
   "ref": "Romans 16:3-4",
   "book": "Romans",
   "cat": "people",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "rom-031",
@@ -917,7 +917,7 @@
   "ref": "Romans 16:13",
   "book": "Romans",
   "cat": "people",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "rom-032",
@@ -931,7 +931,7 @@
   "ref": "Romans 16:23",
   "book": "Romans",
   "cat": "people",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "1co-017",
@@ -945,7 +945,7 @@
   "ref": "1 Corinthians 1:1",
   "book": "1 Corinthians",
   "cat": "people",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "1co-018",
@@ -959,7 +959,7 @@
   "ref": "1 Corinthians 1:14",
   "book": "1 Corinthians",
   "cat": "people",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "1co-019",
@@ -973,7 +973,7 @@
   "ref": "1 Corinthians 1:22",
   "book": "1 Corinthians",
   "cat": "sayings",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "1co-020",
@@ -987,7 +987,7 @@
   "ref": "1 Corinthians 3:2",
   "book": "1 Corinthians",
   "cat": "objects",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "1co-021",
@@ -1001,7 +1001,7 @@
   "ref": "1 Corinthians 5:7",
   "book": "1 Corinthians",
   "cat": "objects",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "1co-022",
@@ -1015,7 +1015,7 @@
   "ref": "1 Corinthians 6:19",
   "book": "1 Corinthians",
   "cat": "sayings",
-  "diff": 1
+  "diff": 2
  },
  {
   "id": "1co-023",
@@ -1029,7 +1029,7 @@
   "ref": "1 Corinthians 7:1-40",
   "book": "1 Corinthians",
   "cat": "structure",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "1co-024",
@@ -1043,7 +1043,7 @@
   "ref": "1 Corinthians 9:9",
   "book": "1 Corinthians",
   "cat": "law-worship",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "1co-025",
@@ -1057,7 +1057,7 @@
   "ref": "1 Corinthians 9:25",
   "book": "1 Corinthians",
   "cat": "objects",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "1co-026",
@@ -1071,7 +1071,7 @@
   "ref": "1 Corinthians 10:8",
   "book": "1 Corinthians",
   "cat": "numbers",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "1co-027",
@@ -1085,7 +1085,7 @@
   "ref": "1 Corinthians 11:10",
   "book": "1 Corinthians",
   "cat": "sayings",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "1co-028",
@@ -1099,7 +1099,7 @@
   "ref": "1 Corinthians 12:28",
   "book": "1 Corinthians",
   "cat": "structure",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "1co-029",
@@ -1127,7 +1127,7 @@
   "ref": "1 Corinthians 15:8",
   "book": "1 Corinthians",
   "cat": "people",
-  "diff": 2,
+  "diff": 3,
   "note": "He describes himself as one untimely born."
  },
  {
@@ -1142,7 +1142,7 @@
   "ref": "1 Corinthians 15:32",
   "book": "1 Corinthians",
   "cat": "places",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "1co-032",
@@ -1156,7 +1156,7 @@
   "ref": "1 Corinthians 16:12",
   "book": "1 Corinthians",
   "cat": "people",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "2co-011",
@@ -1170,7 +1170,7 @@
   "ref": "2 Corinthians 1:8",
   "book": "2 Corinthians",
   "cat": "places",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "2co-012",
@@ -1184,7 +1184,7 @@
   "ref": "2 Corinthians 3:6",
   "book": "2 Corinthians",
   "cat": "sayings",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "2co-013",
@@ -1198,7 +1198,7 @@
   "ref": "2 Corinthians 4:7",
   "book": "2 Corinthians",
   "cat": "objects",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "2co-014",
@@ -1212,7 +1212,7 @@
   "ref": "2 Corinthians 6:15",
   "book": "2 Corinthians",
   "cat": "people",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "2co-015",
@@ -1226,7 +1226,7 @@
   "ref": "2 Corinthians 11:14",
   "book": "2 Corinthians",
   "cat": "sayings",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "2co-016",
@@ -1240,7 +1240,7 @@
   "ref": "2 Corinthians 11:25",
   "book": "2 Corinthians",
   "cat": "numbers",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "2co-017",
@@ -1254,7 +1254,7 @@
   "ref": "2 Corinthians 12:2",
   "book": "2 Corinthians",
   "cat": "numbers",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "2co-018",
@@ -1268,7 +1268,7 @@
   "ref": "2 Corinthians 12:9",
   "book": "2 Corinthians",
   "cat": "sayings",
-  "diff": 1
+  "diff": 2
  },
  {
   "id": "2co-019",
@@ -1282,7 +1282,7 @@
   "ref": "2 Corinthians 13:1",
   "book": "2 Corinthians",
   "cat": "numbers",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "2co-020",
@@ -1296,7 +1296,7 @@
   "ref": "2 Corinthians 13:13",
   "book": "2 Corinthians",
   "cat": "structure",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "gal-011",
@@ -1310,7 +1310,7 @@
   "ref": "Galatians 1:6",
   "book": "Galatians",
   "cat": "structure",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "gal-012",
@@ -1324,7 +1324,7 @@
   "ref": "Galatians 1:21",
   "book": "Galatians",
   "cat": "places",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "gal-013",
@@ -1338,7 +1338,7 @@
   "ref": "Galatians 2:9",
   "book": "Galatians",
   "cat": "people",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "gal-014",
@@ -1352,7 +1352,7 @@
   "ref": "Galatians 3:1",
   "book": "Galatians",
   "cat": "sayings",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "gal-015",
@@ -1366,7 +1366,7 @@
   "ref": "Galatians 3:13",
   "book": "Galatians",
   "cat": "structure",
-  "diff": 3,
+  "diff": 4,
   "note": "The line comes from Deuteronomy 21:23."
  },
  {
@@ -1381,7 +1381,7 @@
   "ref": "Galatians 4:15",
   "book": "Galatians",
   "cat": "objects",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "gal-017",
@@ -1395,7 +1395,7 @@
   "ref": "Galatians 5:22-23",
   "book": "Galatians",
   "cat": "structure",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "gal-018",
@@ -1409,7 +1409,7 @@
   "ref": "Galatians 6:2",
   "book": "Galatians",
   "cat": "sayings",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "gal-019",
@@ -1423,7 +1423,7 @@
   "ref": "Galatians 6:7",
   "book": "Galatians",
   "cat": "sayings",
-  "diff": 1
+  "diff": 2
  },
  {
   "id": "gal-020",
@@ -1437,7 +1437,7 @@
   "ref": "Galatians 6:16",
   "book": "Galatians",
   "cat": "sayings",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "eph-010",
@@ -1451,7 +1451,7 @@
   "ref": "Ephesians 2:20",
   "book": "Ephesians",
   "cat": "people",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "eph-011",
@@ -1465,7 +1465,7 @@
   "ref": "Ephesians 3:8",
   "book": "Ephesians",
   "cat": "sayings",
-  "diff": 3,
+  "diff": 4,
   "note": "In 1 Corinthians 15:9 he calls himself the least of the apostles."
  },
  {
@@ -1480,7 +1480,7 @@
   "ref": "Ephesians 3:14",
   "book": "Ephesians",
   "cat": "structure",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "eph-013",
@@ -1494,7 +1494,7 @@
   "ref": "Ephesians 4:11",
   "book": "Ephesians",
   "cat": "structure",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "eph-014",
@@ -1508,7 +1508,7 @@
   "ref": "Ephesians 4:26",
   "book": "Ephesians",
   "cat": "sayings",
-  "diff": 1
+  "diff": 2
  },
  {
   "id": "eph-015",
@@ -1522,7 +1522,7 @@
   "ref": "Ephesians 5:25",
   "book": "Ephesians",
   "cat": "sayings",
-  "diff": 1
+  "diff": 2
  },
  {
   "id": "eph-016",
@@ -1536,7 +1536,7 @@
   "ref": "Ephesians 6:16",
   "book": "Ephesians",
   "cat": "objects",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "eph-017",
@@ -1550,7 +1550,7 @@
   "ref": "Ephesians 6:20",
   "book": "Ephesians",
   "cat": "sayings",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "eph-018",
@@ -1564,7 +1564,7 @@
   "ref": "Ephesians 6:24",
   "book": "Ephesians",
   "cat": "structure",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "php-010",
@@ -1578,7 +1578,7 @@
   "ref": "Philippians 1:1",
   "book": "Philippians",
   "cat": "people",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "php-011",
@@ -1592,7 +1592,7 @@
   "ref": "Philippians 1:13",
   "book": "Philippians",
   "cat": "people",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "php-012",
@@ -1606,7 +1606,7 @@
   "ref": "Philippians 2:11",
   "book": "Philippians",
   "cat": "sayings",
-  "diff": 1
+  "diff": 2
  },
  {
   "id": "php-013",
@@ -1620,7 +1620,7 @@
   "ref": "Philippians 2:12",
   "book": "Philippians",
   "cat": "sayings",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "php-014",
@@ -1634,7 +1634,7 @@
   "ref": "Philippians 3:5",
   "book": "Philippians",
   "cat": "law-worship",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "php-015",
@@ -1648,7 +1648,7 @@
   "ref": "Philippians 4:4",
   "book": "Philippians",
   "cat": "structure",
-  "diff": 1
+  "diff": 2
  },
  {
   "id": "php-016",
@@ -1662,7 +1662,7 @@
   "ref": "Philippians 4:7",
   "book": "Philippians",
   "cat": "sayings",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "php-017",
@@ -1676,7 +1676,7 @@
   "ref": "Philippians 4:8",
   "book": "Philippians",
   "cat": "structure",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "php-018",
@@ -1690,7 +1690,7 @@
   "ref": "Philippians 4:15",
   "book": "Philippians",
   "cat": "places",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "col-008",
@@ -1704,7 +1704,7 @@
   "ref": "Colossians 2:14",
   "book": "Colossians",
   "cat": "events",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "col-009",
@@ -1718,7 +1718,7 @@
   "ref": "Colossians 2:16",
   "book": "Colossians",
   "cat": "law-worship",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "col-010",
@@ -1732,7 +1732,7 @@
   "ref": "Colossians 2:18",
   "book": "Colossians",
   "cat": "law-worship",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "col-011",
@@ -1746,7 +1746,7 @@
   "ref": "Colossians 3:11",
   "book": "Colossians",
   "cat": "people",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "col-012",
@@ -1760,7 +1760,7 @@
   "ref": "Colossians 4:6",
   "book": "Colossians",
   "cat": "objects",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "col-013",
@@ -1774,7 +1774,7 @@
   "ref": "Colossians 4:11",
   "book": "Colossians",
   "cat": "people",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "col-014",
@@ -1788,7 +1788,7 @@
   "ref": "Colossians 4:13",
   "book": "Colossians",
   "cat": "places",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "1th-008",
@@ -1802,7 +1802,7 @@
   "ref": "1 Thessalonians 1:9",
   "book": "1 Thessalonians",
   "cat": "objects",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "1th-009",
@@ -1816,7 +1816,7 @@
   "ref": "1 Thessalonians 2:7",
   "book": "1 Thessalonians",
   "cat": "sayings",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "1th-010",
@@ -1830,7 +1830,7 @@
   "ref": "1 Thessalonians 2:14",
   "book": "1 Thessalonians",
   "cat": "places",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "1th-011",
@@ -1844,7 +1844,7 @@
   "ref": "1 Thessalonians 2:18",
   "book": "1 Thessalonians",
   "cat": "people",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "1th-012",
@@ -1858,7 +1858,7 @@
   "ref": "1 Thessalonians 4:17",
   "book": "1 Thessalonians",
   "cat": "places",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "1th-013",
@@ -1872,7 +1872,7 @@
   "ref": "1 Thessalonians 5:3",
   "book": "1 Thessalonians",
   "cat": "sayings",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "1th-014",
@@ -1886,7 +1886,7 @@
   "ref": "1 Thessalonians 5:19",
   "book": "1 Thessalonians",
   "cat": "sayings",
-  "diff": 2,
+  "diff": 3,
   "note": "\"Do not grieve the Holy Spirit of God\" is in Ephesians 4:30."
  },
  {
@@ -1901,7 +1901,7 @@
   "ref": "2 Thessalonians 1:7",
   "book": "2 Thessalonians",
   "cat": "people",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "2th-007",
@@ -1915,7 +1915,7 @@
   "ref": "2 Thessalonians 2:3",
   "book": "2 Thessalonians",
   "cat": "events",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "2th-008",
@@ -1929,7 +1929,7 @@
   "ref": "2 Thessalonians 2:4",
   "book": "2 Thessalonians",
   "cat": "places",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "2th-009",
@@ -1943,7 +1943,7 @@
   "ref": "2 Thessalonians 2:8",
   "book": "2 Thessalonians",
   "cat": "objects",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "2th-010",
@@ -1957,7 +1957,7 @@
   "ref": "2 Thessalonians 3:11",
   "book": "2 Thessalonians",
   "cat": "sayings",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "1ti-008",
@@ -1971,7 +1971,7 @@
   "ref": "1 Timothy 1:4",
   "book": "1 Timothy",
   "cat": "objects",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "1ti-009",
@@ -1985,7 +1985,7 @@
   "ref": "1 Timothy 1:15",
   "book": "1 Timothy",
   "cat": "sayings",
-  "diff": 1
+  "diff": 2
  },
  {
   "id": "1ti-010",
@@ -1999,7 +1999,7 @@
   "ref": "1 Timothy 2:1-2",
   "book": "1 Timothy",
   "cat": "people",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "1ti-011",
@@ -2013,7 +2013,7 @@
   "ref": "1 Timothy 4:12",
   "book": "1 Timothy",
   "cat": "sayings",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "1ti-012",
@@ -2027,7 +2027,7 @@
   "ref": "1 Timothy 5:19",
   "book": "1 Timothy",
   "cat": "law-worship",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "1ti-013",
@@ -2055,7 +2055,7 @@
   "ref": "1 Timothy 6:20",
   "book": "1 Timothy",
   "cat": "sayings",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "2ti-007",
@@ -2069,7 +2069,7 @@
   "ref": "2 Timothy 1:5",
   "book": "2 Timothy",
   "cat": "people",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "2ti-008",
@@ -2083,7 +2083,7 @@
   "ref": "2 Timothy 1:15",
   "book": "2 Timothy",
   "cat": "people",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "2ti-009",
@@ -2097,7 +2097,7 @@
   "ref": "2 Timothy 1:16",
   "book": "2 Timothy",
   "cat": "people",
-  "diff": 3,
+  "diff": 4,
   "note": "He had searched eagerly for Paul in Rome and found him."
  },
  {
@@ -2112,7 +2112,7 @@
   "ref": "2 Timothy 4:10",
   "book": "2 Timothy",
   "cat": "places",
-  "diff": 4,
+  "diff": 5,
   "note": "The same verse sends Crescens to Galatia."
  },
  {
@@ -2127,7 +2127,7 @@
   "ref": "2 Timothy 4:11",
   "book": "2 Timothy",
   "cat": "people",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "2ti-012",
@@ -2141,7 +2141,7 @@
   "ref": "2 Timothy 4:13",
   "book": "2 Timothy",
   "cat": "objects",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "tit-005",
@@ -2155,7 +2155,7 @@
   "ref": "Titus 3:15",
   "book": "Titus",
   "cat": "structure",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "tit-006",
@@ -2169,7 +2169,7 @@
   "ref": "Titus 3:10",
   "book": "Titus",
   "cat": "numbers",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "tit-007",
@@ -2183,7 +2183,7 @@
   "ref": "Titus 3:12",
   "book": "Titus",
   "cat": "people",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "tit-008",
@@ -2197,7 +2197,7 @@
   "ref": "Titus 3:13",
   "book": "Titus",
   "cat": "people",
-  "diff": 3
+  "diff": 4
  },
  {
   "id": "phm-005",
@@ -2211,7 +2211,7 @@
   "ref": "Philemon 2",
   "book": "Philemon",
   "cat": "people",
-  "diff": 4
+  "diff": 5
  },
  {
   "id": "phm-006",
@@ -2225,7 +2225,7 @@
   "ref": "Philemon 16",
   "book": "Philemon",
   "cat": "sayings",
-  "diff": 2
+  "diff": 3
  },
  {
   "id": "phm-007",
@@ -2239,7 +2239,7 @@
   "ref": "Philemon 18",
   "book": "Philemon",
   "cat": "events",
-  "diff": 2,
+  "diff": 3,
   "note": "Paul adds in his own hand that he will repay it."
  },
  {
@@ -2254,6 +2254,6 @@
   "ref": "Philemon 25",
   "book": "Philemon",
   "cat": "numbers",
-  "diff": 3
+  "diff": 4
  }
 ]

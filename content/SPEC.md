@@ -35,11 +35,14 @@ A JSON array of objects, nothing else in the file:
 - `cat`: one of `people`, `places`, `events`, `numbers`, `sayings` (who said it, finish the line, to whom),
   `law-worship` (laws, feasts, offerings, tabernacle, temple, priesthood), `objects` (things, animals, plants, terms),
   `structure` (where something is found, what a book contains, order of material).
-- `diff`: 1 to 4.
-  - 1 = any churchgoer knows it (Noah's ark, David and Goliath). AT MOST 5% of your questions.
-  - 2 = a regular Bible reader knows it. About 25%.
-  - 3 = a seminary graduate should know it but may have let it slip. About 40%.
-  - 4 = detail most pastors would have to look up (minor figures, exact numbers, obscure places, which chapter). About 30%.
+- `diff`: 1 to 5. (Until December 2026 the scale was 1 to 4; every question then in the bank was moved up one.)
+  - 1 = beginner. Someone who went to Sunday school as a child, or has heard the main stories, knows it: who built
+    the ark, who killed Goliath, where Jesus was born, who betrayed him, how many disciples. No minor characters,
+    no numbers beyond the famous ones, nothing that needs the book open.
+  - 2 = easy. Any regular churchgoer knows it.
+  - 3 = medium. A regular Bible reader knows it.
+  - 4 = hard. A seminary graduate should know it but may have let it slip.
+  - 5 = expert. Detail most pastors would have to look up (minor figures, exact numbers, obscure places, which chapter).
 - `note`: optional, at most 25 words, one plain factual sentence adding context. No preaching, no application.
 
 ## Rules
@@ -78,9 +81,18 @@ When adding to a section that already has a file:
 
 ## Chapter and verse
 
-Never ask for a chapter or verse number (or which psalm) in a level 1 or level 2 question. Such questions are level 3
-or 4 only, and the app hides them from the Beginner and Easy settings. The build enforces this.
+Never ask for a chapter or verse number (or which psalm) below level 4. Such questions are level 4
+or 5 only, and the app hides them from the Beginner and Easy settings. The build enforces this.
 
 ## Namesake words
 
 Words in `words.json` are 4 to 7 letters. Nothing longer.
+
+## Level 1 and 2 questions (December 2026)
+
+The bank is short of level 1 and level 2 questions. When writing them:
+- A level 1 or 2 question may test a famous fact even if the wording of an existing level 4 or 5 question happens to
+  mention it; players at the lower settings never see those. Do not repeat a fact that an existing level 1, 2 or 3
+  question already tests.
+- Level 2 means any regular churchgoer knows it without study: the well-known details of the well-known stories.
+- No chapter, verse or psalm numbers as answers. No "which Gospel" or "which book" questions unless obvious.

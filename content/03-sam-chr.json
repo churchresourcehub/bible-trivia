@@ -11,7 +11,7 @@
     "ref": "1 Samuel 1:3",
     "book": "1 Samuel",
     "cat": "places",
-    "diff": 2,
+    "diff": 3,
     "note": "Hannah prayed there for a son."
   },
   {
@@ -26,7 +26,7 @@
     "ref": "1 Samuel 1:3",
     "book": "1 Samuel",
     "cat": "people",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "1sa-003",
@@ -40,7 +40,7 @@
     "ref": "1 Samuel 2:1-10",
     "book": "1 Samuel",
     "cat": "structure",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "1sa-004",
@@ -54,7 +54,7 @@
     "ref": "1 Samuel 4:21",
     "book": "1 Samuel",
     "cat": "people",
-    "diff": 3,
+    "diff": 4,
     "note": "She said the glory had departed from Israel."
   },
   {
@@ -69,7 +69,7 @@
     "ref": "1 Samuel 6:1",
     "book": "1 Samuel",
     "cat": "numbers",
-    "diff": 4
+    "diff": 5
   },
   {
     "id": "1sa-006",
@@ -83,7 +83,7 @@
     "ref": "1 Samuel 6:12",
     "book": "1 Samuel",
     "cat": "places",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "1sa-007",
@@ -97,7 +97,7 @@
     "ref": "1 Samuel 7:12",
     "book": "1 Samuel",
     "cat": "objects",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "1sa-008",
@@ -111,7 +111,7 @@
     "ref": "1 Samuel 8:2",
     "book": "1 Samuel",
     "cat": "places",
-    "diff": 4
+    "diff": 5
   },
   {
     "id": "1sa-009",
@@ -125,7 +125,7 @@
     "ref": "1 Samuel 9:3",
     "book": "1 Samuel",
     "cat": "objects",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "1sa-010",
@@ -139,7 +139,7 @@
     "ref": "1 Samuel 10:17-21",
     "book": "1 Samuel",
     "cat": "places",
-    "diff": 4
+    "diff": 5
   },
   {
     "id": "1sa-011",
@@ -153,7 +153,7 @@
     "ref": "1 Samuel 11:2",
     "book": "1 Samuel",
     "cat": "events",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "1sa-012",
@@ -167,7 +167,7 @@
     "ref": "1 Samuel 14:27",
     "book": "1 Samuel",
     "cat": "objects",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "1sa-013",
@@ -181,7 +181,7 @@
     "ref": "1 Samuel 14:50",
     "book": "1 Samuel",
     "cat": "people",
-    "diff": 4
+    "diff": 5
   },
   {
     "id": "1sa-014",
@@ -195,7 +195,7 @@
     "ref": "1 Samuel 15:8-9",
     "book": "1 Samuel",
     "cat": "people",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "1sa-015",
@@ -209,7 +209,7 @@
     "ref": "1 Samuel 15:22",
     "book": "1 Samuel",
     "cat": "sayings",
-    "diff": 2,
+    "diff": 3,
     "note": "He said it to Saul after the campaign against Amalek."
   },
   {
@@ -224,7 +224,7 @@
     "ref": "1 Samuel 16:6",
     "book": "1 Samuel",
     "cat": "people",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "1sa-017",
@@ -252,7 +252,7 @@
     "ref": "1 Samuel 18:25",
     "book": "1 Samuel",
     "cat": "numbers",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "1sa-019",
@@ -266,7 +266,7 @@
     "ref": "1 Samuel 21:1-6",
     "book": "1 Samuel",
     "cat": "law-worship",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "1sa-020",
@@ -280,7 +280,7 @@
     "ref": "1 Samuel 21:12-13",
     "book": "1 Samuel",
     "cat": "people",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "1sa-021",
@@ -294,7 +294,7 @@
     "ref": "1 Samuel 22:18",
     "book": "1 Samuel",
     "cat": "events",
-    "diff": 3,
+    "diff": 4,
     "note": "Saul's own guards had refused to strike the priests."
   },
   {
@@ -309,7 +309,7 @@
     "ref": "1 Samuel 22:18",
     "book": "1 Samuel",
     "cat": "numbers",
-    "diff": 4
+    "diff": 5
   },
   {
     "id": "1sa-023",
@@ -323,7 +323,7 @@
     "ref": "1 Samuel 23:1-12",
     "book": "1 Samuel",
     "cat": "places",
-    "diff": 4
+    "diff": 5
   },
   {
     "id": "1sa-024",
@@ -337,7 +337,7 @@
     "ref": "1 Samuel 24:1-4",
     "book": "1 Samuel",
     "cat": "places",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "1sa-025",
@@ -351,7 +351,7 @@
     "ref": "1 Samuel 25:3",
     "book": "1 Samuel",
     "cat": "people",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "1sa-026",
@@ -365,7 +365,7 @@
     "ref": "1 Samuel 25:44",
     "book": "1 Samuel",
     "cat": "people",
-    "diff": 4,
+    "diff": 5,
     "note": "Adriel was the husband of her sister Merab."
   },
   {
@@ -380,7 +380,7 @@
     "ref": "1 Samuel 26:12",
     "book": "1 Samuel",
     "cat": "objects",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "1sa-028",
@@ -394,7 +394,7 @@
     "ref": "1 Samuel 26:6-8",
     "book": "1 Samuel",
     "cat": "events",
-    "diff": 4
+    "diff": 5
   },
   {
     "id": "1sa-029",
@@ -408,7 +408,7 @@
     "ref": "1 Samuel 28:7",
     "book": "1 Samuel",
     "cat": "places",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "1sa-030",
@@ -422,7 +422,7 @@
     "ref": "1 Samuel 30:10",
     "book": "1 Samuel",
     "cat": "numbers",
-    "diff": 4,
+    "diff": 5,
     "note": "The other four hundred went on with David in pursuit."
   },
   {
@@ -437,7 +437,7 @@
     "ref": "1 Samuel 31:1-8",
     "book": "1 Samuel",
     "cat": "places",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "1sa-032",
@@ -451,7 +451,7 @@
     "ref": "1 Samuel 31:11-13",
     "book": "1 Samuel",
     "cat": "places",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "2sa-001",
@@ -465,7 +465,7 @@
     "ref": "2 Samuel 1:8-13",
     "book": "2 Samuel",
     "cat": "people",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "2sa-002",
@@ -479,7 +479,7 @@
     "ref": "2 Samuel 2:1-4",
     "book": "2 Samuel",
     "cat": "places",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "2sa-003",
@@ -493,7 +493,7 @@
     "ref": "2 Samuel 2:8-9",
     "book": "2 Samuel",
     "cat": "people",
-    "diff": 3,
+    "diff": 4,
     "note": "Many translations call him Ish-bosheth."
   },
   {
@@ -508,7 +508,7 @@
     "ref": "2 Samuel 2:8",
     "book": "2 Samuel",
     "cat": "places",
-    "diff": 4
+    "diff": 5
   },
   {
     "id": "2sa-005",
@@ -522,7 +522,7 @@
     "ref": "2 Samuel 2:11",
     "book": "2 Samuel",
     "cat": "numbers",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "2sa-006",
@@ -536,7 +536,7 @@
     "ref": "2 Samuel 4:5-8",
     "book": "2 Samuel",
     "cat": "events",
-    "diff": 4
+    "diff": 5
   },
   {
     "id": "2sa-007",
@@ -550,7 +550,7 @@
     "ref": "2 Samuel 5:6-7",
     "book": "2 Samuel",
     "cat": "events",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "2sa-008",
@@ -564,7 +564,7 @@
     "ref": "2 Samuel 6:6-7",
     "book": "2 Samuel",
     "cat": "events",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "2sa-009",
@@ -578,7 +578,7 @@
     "ref": "2 Samuel 7:11-16",
     "book": "2 Samuel",
     "cat": "structure",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "2sa-010",
@@ -592,7 +592,7 @@
     "ref": "2 Samuel 9:6-13",
     "book": "2 Samuel",
     "cat": "people",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "2sa-011",
@@ -606,7 +606,7 @@
     "ref": "2 Samuel 9:4-5",
     "book": "2 Samuel",
     "cat": "places",
-    "diff": 4
+    "diff": 5
   },
   {
     "id": "2sa-012",
@@ -620,7 +620,7 @@
     "ref": "2 Samuel 11:3",
     "book": "2 Samuel",
     "cat": "people",
-    "diff": 1
+    "diff": 2
   },
   {
     "id": "2sa-013",
@@ -634,7 +634,7 @@
     "ref": "2 Samuel 11:3",
     "book": "2 Samuel",
     "cat": "people",
-    "diff": 4
+    "diff": 5
   },
   {
     "id": "2sa-014",
@@ -648,7 +648,7 @@
     "ref": "2 Samuel 11:1",
     "book": "2 Samuel",
     "cat": "places",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "2sa-015",
@@ -662,7 +662,7 @@
     "ref": "2 Samuel 12:7",
     "book": "2 Samuel",
     "cat": "sayings",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "2sa-016",
@@ -676,7 +676,7 @@
     "ref": "2 Samuel 12:25",
     "book": "2 Samuel",
     "cat": "people",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "2sa-017",
@@ -690,7 +690,7 @@
     "ref": "2 Samuel 13:28-29",
     "book": "2 Samuel",
     "cat": "events",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "2sa-018",
@@ -704,7 +704,7 @@
     "ref": "2 Samuel 13:37-38",
     "book": "2 Samuel",
     "cat": "places",
-    "diff": 3,
+    "diff": 4,
     "note": "Its king, Talmai, was his mother's father."
   },
   {
@@ -719,7 +719,7 @@
     "ref": "2 Samuel 15:12",
     "book": "2 Samuel",
     "cat": "people",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "2sa-020",
@@ -733,7 +733,7 @@
     "ref": "2 Samuel 15:32-37",
     "book": "2 Samuel",
     "cat": "people",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "2sa-021",
@@ -747,7 +747,7 @@
     "ref": "2 Samuel 17:25",
     "book": "2 Samuel",
     "cat": "events",
-    "diff": 4
+    "diff": 5
   },
   {
     "id": "2sa-022",
@@ -761,7 +761,7 @@
     "ref": "2 Samuel 18:9",
     "book": "2 Samuel",
     "cat": "objects",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "2sa-023",
@@ -775,7 +775,7 @@
     "ref": "2 Samuel 19:31-37",
     "book": "2 Samuel",
     "cat": "people",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "2sa-024",
@@ -789,7 +789,7 @@
     "ref": "2 Samuel 20:1",
     "book": "2 Samuel",
     "cat": "sayings",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "2sa-025",
@@ -803,7 +803,7 @@
     "ref": "2 Samuel 21:8-10",
     "book": "2 Samuel",
     "cat": "people",
-    "diff": 4
+    "diff": 5
   },
   {
     "id": "2sa-026",
@@ -817,7 +817,7 @@
     "ref": "2 Samuel 23:1",
     "book": "2 Samuel",
     "cat": "structure",
-    "diff": 4
+    "diff": 5
   },
   {
     "id": "2sa-027",
@@ -831,7 +831,7 @@
     "ref": "2 Samuel 24:15",
     "book": "2 Samuel",
     "cat": "numbers",
-    "diff": 4
+    "diff": 5
   },
   {
     "id": "2sa-028",
@@ -845,7 +845,7 @@
     "ref": "2 Samuel 24:18-24",
     "book": "2 Samuel",
     "cat": "people",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "1ki-001",
@@ -859,7 +859,7 @@
     "ref": "1 Kings 1:5",
     "book": "1 Kings",
     "cat": "people",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "1ki-002",
@@ -873,7 +873,7 @@
     "ref": "1 Kings 3:24",
     "book": "1 Kings",
     "cat": "objects",
-    "diff": 1
+    "diff": 2
   },
   {
     "id": "1ki-003",
@@ -887,7 +887,7 @@
     "ref": "1 Kings 4:32",
     "book": "1 Kings",
     "cat": "numbers",
-    "diff": 4
+    "diff": 5
   },
   {
     "id": "1ki-004",
@@ -901,7 +901,7 @@
     "ref": "1 Kings 5:8-10",
     "book": "1 Kings",
     "cat": "people",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "1ki-005",
@@ -915,7 +915,7 @@
     "ref": "1 Kings 6:38",
     "book": "1 Kings",
     "cat": "numbers",
-    "diff": 2,
+    "diff": 3,
     "note": "His own house took thirteen years."
   },
   {
@@ -930,7 +930,7 @@
     "ref": "1 Kings 6:23",
     "book": "1 Kings",
     "cat": "law-worship",
-    "diff": 4
+    "diff": 5
   },
   {
     "id": "1ki-007",
@@ -944,7 +944,7 @@
     "ref": "1 Kings 7:21",
     "book": "1 Kings",
     "cat": "law-worship",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "1ki-008",
@@ -958,7 +958,7 @@
     "ref": "1 Kings 9:11-13",
     "book": "1 Kings",
     "cat": "places",
-    "diff": 4
+    "diff": 5
   },
   {
     "id": "1ki-009",
@@ -972,7 +972,7 @@
     "ref": "1 Kings 10:10",
     "book": "1 Kings",
     "cat": "numbers",
-    "diff": 4
+    "diff": 5
   },
   {
     "id": "1ki-010",
@@ -986,7 +986,7 @@
     "ref": "1 Kings 11:3",
     "book": "1 Kings",
     "cat": "numbers",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "1ki-011",
@@ -1000,7 +1000,7 @@
     "ref": "1 Kings 11:29-31",
     "book": "1 Kings",
     "cat": "people",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "1ki-012",
@@ -1014,7 +1014,7 @@
     "ref": "1 Kings 12:1",
     "book": "1 Kings",
     "cat": "places",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "1ki-013",
@@ -1028,7 +1028,7 @@
     "ref": "1 Kings 12:14",
     "book": "1 Kings",
     "cat": "sayings",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "1ki-014",
@@ -1042,7 +1042,7 @@
     "ref": "1 Kings 12:28-29",
     "book": "1 Kings",
     "cat": "places",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "1ki-015",
@@ -1056,7 +1056,7 @@
     "ref": "1 Kings 14:21",
     "book": "1 Kings",
     "cat": "people",
-    "diff": 4,
+    "diff": 5,
     "note": "She was an Ammonite."
   },
   {
@@ -1071,7 +1071,7 @@
     "ref": "1 Kings 14:1-2",
     "book": "1 Kings",
     "cat": "people",
-    "diff": 4
+    "diff": 5
   },
   {
     "id": "1ki-017",
@@ -1085,7 +1085,7 @@
     "ref": "1 Kings 14:31",
     "book": "1 Kings",
     "cat": "people",
-    "diff": 3,
+    "diff": 4,
     "note": "Chronicles calls him Abijah."
   },
   {
@@ -1100,7 +1100,7 @@
     "ref": "1 Kings 15:13",
     "book": "1 Kings",
     "cat": "events",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "1ki-019",
@@ -1114,7 +1114,7 @@
     "ref": "1 Kings 15:27-29",
     "book": "1 Kings",
     "cat": "events",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "1ki-020",
@@ -1128,7 +1128,7 @@
     "ref": "1 Kings 16:15-18",
     "book": "1 Kings",
     "cat": "events",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "1ki-021",
@@ -1142,7 +1142,7 @@
     "ref": "1 Kings 16:21-22",
     "book": "1 Kings",
     "cat": "people",
-    "diff": 4
+    "diff": 5
   },
   {
     "id": "1ki-022",
@@ -1156,7 +1156,7 @@
     "ref": "1 Kings 16:24",
     "book": "1 Kings",
     "cat": "events",
-    "diff": 3,
+    "diff": 4,
     "note": "He paid Shemer two talents of silver for it."
   },
   {
@@ -1171,7 +1171,7 @@
     "ref": "1 Kings 16:31",
     "book": "1 Kings",
     "cat": "people",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "1ki-024",
@@ -1185,7 +1185,7 @@
     "ref": "1 Kings 16:34",
     "book": "1 Kings",
     "cat": "events",
-    "diff": 4,
+    "diff": 5,
     "note": "Hiel of Bethel lost Abiram and Segub."
   },
   {
@@ -1200,7 +1200,7 @@
     "ref": "1 Kings 17:3-6",
     "book": "1 Kings",
     "cat": "places",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "1ki-026",
@@ -1214,7 +1214,7 @@
     "ref": "1 Kings 17:9-16",
     "book": "1 Kings",
     "cat": "places",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "1ki-027",
@@ -1228,7 +1228,7 @@
     "ref": "1 Kings 18:22",
     "book": "1 Kings",
     "cat": "numbers",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "1ki-028",
@@ -1242,7 +1242,7 @@
     "ref": "1 Kings 19:18",
     "book": "1 Kings",
     "cat": "numbers",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "1ki-029",
@@ -1256,7 +1256,7 @@
     "ref": "1 Kings 22:8-17",
     "book": "1 Kings",
     "cat": "people",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "1ki-030",
@@ -1270,7 +1270,7 @@
     "ref": "1 Kings 22:29-35",
     "book": "1 Kings",
     "cat": "places",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "2ki-001",
@@ -1284,7 +1284,7 @@
     "ref": "2 Kings 2:11",
     "book": "2 Kings",
     "cat": "events",
-    "diff": 1
+    "diff": 2
   },
   {
     "id": "2ki-002",
@@ -1298,7 +1298,7 @@
     "ref": "2 Kings 2:9",
     "book": "2 Kings",
     "cat": "sayings",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "2ki-003",
@@ -1312,7 +1312,7 @@
     "ref": "2 Kings 3:4-5",
     "book": "2 Kings",
     "cat": "people",
-    "diff": 4
+    "diff": 5
   },
   {
     "id": "2ki-004",
@@ -1326,7 +1326,7 @@
     "ref": "2 Kings 5:20-27",
     "book": "2 Kings",
     "cat": "people",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "2ki-005",
@@ -1340,7 +1340,7 @@
     "ref": "2 Kings 5:12",
     "book": "2 Kings",
     "cat": "places",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "2ki-006",
@@ -1354,7 +1354,7 @@
     "ref": "2 Kings 9:24",
     "book": "2 Kings",
     "cat": "events",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "2ki-007",
@@ -1368,7 +1368,7 @@
     "ref": "2 Kings 10:15-16",
     "book": "2 Kings",
     "cat": "people",
-    "diff": 4,
+    "diff": 5,
     "note": "He was the son of Rechab."
   },
   {
@@ -1383,7 +1383,7 @@
     "ref": "2 Kings 11:1",
     "book": "2 Kings",
     "cat": "events",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "2ki-009",
@@ -1397,7 +1397,7 @@
     "ref": "2 Kings 11:2",
     "book": "2 Kings",
     "cat": "people",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "2ki-010",
@@ -1411,7 +1411,7 @@
     "ref": "2 Kings 13:21",
     "book": "2 Kings",
     "cat": "events",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "2ki-011",
@@ -1425,7 +1425,7 @@
     "ref": "2 Kings 14:19",
     "book": "2 Kings",
     "cat": "places",
-    "diff": 4
+    "diff": 5
   },
   {
     "id": "2ki-012",
@@ -1439,7 +1439,7 @@
     "ref": "2 Kings 15:8-12",
     "book": "2 Kings",
     "cat": "people",
-    "diff": 4
+    "diff": 5
   },
   {
     "id": "2ki-013",
@@ -1453,7 +1453,7 @@
     "ref": "2 Kings 15:19-20",
     "book": "2 Kings",
     "cat": "events",
-    "diff": 4
+    "diff": 5
   },
   {
     "id": "2ki-014",
@@ -1467,7 +1467,7 @@
     "ref": "2 Kings 18:9-10",
     "book": "2 Kings",
     "cat": "events",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "2ki-015",
@@ -1481,7 +1481,7 @@
     "ref": "2 Kings 17:1-6",
     "book": "2 Kings",
     "cat": "people",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "2ki-016",
@@ -1495,7 +1495,7 @@
     "ref": "2 Kings 17:7-23",
     "book": "2 Kings",
     "cat": "structure",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "2ki-017",
@@ -1509,7 +1509,7 @@
     "ref": "2 Kings 18:4",
     "book": "2 Kings",
     "cat": "objects",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "2ki-018",
@@ -1523,7 +1523,7 @@
     "ref": "2 Kings 18:13",
     "book": "2 Kings",
     "cat": "numbers",
-    "diff": 4
+    "diff": 5
   },
   {
     "id": "2ki-019",
@@ -1537,7 +1537,7 @@
     "ref": "2 Kings 19:35",
     "book": "2 Kings",
     "cat": "numbers",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "2ki-020",
@@ -1551,7 +1551,7 @@
     "ref": "2 Kings 20:6",
     "book": "2 Kings",
     "cat": "numbers",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "2ki-021",
@@ -1565,7 +1565,7 @@
     "ref": "2 Kings 20:12",
     "book": "2 Kings",
     "cat": "people",
-    "diff": 4
+    "diff": 5
   },
   {
     "id": "2ki-022",
@@ -1579,7 +1579,7 @@
     "ref": "2 Kings 22:1",
     "book": "2 Kings",
     "cat": "numbers",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "2ki-023",
@@ -1593,7 +1593,7 @@
     "ref": "2 Kings 22:8",
     "book": "2 Kings",
     "cat": "law-worship",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "2ki-024",
@@ -1607,7 +1607,7 @@
     "ref": "2 Kings 22:14",
     "book": "2 Kings",
     "cat": "people",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "2ki-025",
@@ -1621,7 +1621,7 @@
     "ref": "2 Kings 23:29",
     "book": "2 Kings",
     "cat": "places",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "2ki-026",
@@ -1635,7 +1635,7 @@
     "ref": "2 Kings 23:34",
     "book": "2 Kings",
     "cat": "people",
-    "diff": 4
+    "diff": 5
   },
   {
     "id": "2ki-027",
@@ -1649,7 +1649,7 @@
     "ref": "2 Kings 24:12-15",
     "book": "2 Kings",
     "cat": "events",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "2ki-028",
@@ -1663,7 +1663,7 @@
     "ref": "2 Kings 24:18-25:7",
     "book": "2 Kings",
     "cat": "people",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "2ki-029",
@@ -1677,7 +1677,7 @@
     "ref": "2 Kings 25:6-7",
     "book": "2 Kings",
     "cat": "places",
-    "diff": 4
+    "diff": 5
   },
   {
     "id": "2ki-030",
@@ -1691,7 +1691,7 @@
     "ref": "2 Kings 25:8-10",
     "book": "2 Kings",
     "cat": "events",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "1ch-001",
@@ -1705,7 +1705,7 @@
     "ref": "1 Chronicles 1:1",
     "book": "1 Chronicles",
     "cat": "structure",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "1ch-002",
@@ -1719,7 +1719,7 @@
     "ref": "1 Chronicles 1:1-9:44",
     "book": "1 Chronicles",
     "cat": "structure",
-    "diff": 4
+    "diff": 5
   },
   {
     "id": "1ch-003",
@@ -1733,7 +1733,7 @@
     "ref": "1 Chronicles 4:10",
     "book": "1 Chronicles",
     "cat": "sayings",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "1ch-004",
@@ -1747,7 +1747,7 @@
     "ref": "1 Chronicles 5:1",
     "book": "1 Chronicles",
     "cat": "people",
-    "diff": 4
+    "diff": 5
   },
   {
     "id": "1ch-005",
@@ -1761,7 +1761,7 @@
     "ref": "1 Chronicles 8:34",
     "book": "1 Chronicles",
     "cat": "people",
-    "diff": 4
+    "diff": 5
   },
   {
     "id": "1ch-006",
@@ -1775,7 +1775,7 @@
     "ref": "1 Chronicles 11:6",
     "book": "1 Chronicles",
     "cat": "events",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "1ch-007",
@@ -1789,7 +1789,7 @@
     "ref": "1 Chronicles 13:5-7",
     "book": "1 Chronicles",
     "cat": "places",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "1ch-008",
@@ -1803,7 +1803,7 @@
     "ref": "1 Chronicles 21:1",
     "book": "1 Chronicles",
     "cat": "events",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "1ch-009",
@@ -1817,7 +1817,7 @@
     "ref": "1 Chronicles 21:25",
     "book": "1 Chronicles",
     "cat": "numbers",
-    "diff": 4
+    "diff": 5
   },
   {
     "id": "1ch-010",
@@ -1831,7 +1831,7 @@
     "ref": "1 Chronicles 22:8",
     "book": "1 Chronicles",
     "cat": "sayings",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "1ch-011",
@@ -1845,7 +1845,7 @@
     "ref": "1 Chronicles 24:4-18",
     "book": "1 Chronicles",
     "cat": "law-worship",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "1ch-012",
@@ -1859,7 +1859,7 @@
     "ref": "1 Chronicles 29:27",
     "book": "1 Chronicles",
     "cat": "numbers",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "2ch-001",
@@ -1873,7 +1873,7 @@
     "ref": "2 Chronicles 3:1",
     "book": "2 Chronicles",
     "cat": "places",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "2ch-002",
@@ -1887,7 +1887,7 @@
     "ref": "2 Chronicles 2:13",
     "book": "2 Chronicles",
     "cat": "people",
-    "diff": 4
+    "diff": 5
   },
   {
     "id": "2ch-003",
@@ -1901,7 +1901,7 @@
     "ref": "2 Chronicles 7:12-14",
     "book": "2 Chronicles",
     "cat": "sayings",
-    "diff": 2
+    "diff": 3
   },
   {
     "id": "2ch-004",
@@ -1915,7 +1915,7 @@
     "ref": "2 Chronicles 11:2-4",
     "book": "2 Chronicles",
     "cat": "people",
-    "diff": 4
+    "diff": 5
   },
   {
     "id": "2ch-005",
@@ -1929,7 +1929,7 @@
     "ref": "2 Chronicles 13:4",
     "book": "2 Chronicles",
     "cat": "places",
-    "diff": 4
+    "diff": 5
   },
   {
     "id": "2ch-006",
@@ -1943,7 +1943,7 @@
     "ref": "2 Chronicles 14:9",
     "book": "2 Chronicles",
     "cat": "events",
-    "diff": 4
+    "diff": 5
   },
   {
     "id": "2ch-007",
@@ -1957,7 +1957,7 @@
     "ref": "2 Chronicles 16:7-10",
     "book": "2 Chronicles",
     "cat": "people",
-    "diff": 4
+    "diff": 5
   },
   {
     "id": "2ch-008",
@@ -1971,7 +1971,7 @@
     "ref": "2 Chronicles 16:12",
     "book": "2 Chronicles",
     "cat": "events",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "2ch-009",
@@ -1985,7 +1985,7 @@
     "ref": "2 Chronicles 20:14-15",
     "book": "2 Chronicles",
     "cat": "sayings",
-    "diff": 4
+    "diff": 5
   },
   {
     "id": "2ch-010",
@@ -1999,7 +1999,7 @@
     "ref": "2 Chronicles 21:18-19",
     "book": "2 Chronicles",
     "cat": "events",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "2ch-011",
@@ -2013,7 +2013,7 @@
     "ref": "2 Chronicles 24:20-21",
     "book": "2 Chronicles",
     "cat": "events",
-    "diff": 3,
+    "diff": 4,
     "note": "He was the son of the priest Jehoiada."
   },
   {
@@ -2028,7 +2028,7 @@
     "ref": "2 Chronicles 26:16-19",
     "book": "2 Chronicles",
     "cat": "law-worship",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "2ch-013",
@@ -2042,7 +2042,7 @@
     "ref": "2 Chronicles 28:9-15",
     "book": "2 Chronicles",
     "cat": "people",
-    "diff": 4
+    "diff": 5
   },
   {
     "id": "2ch-014",
@@ -2056,7 +2056,7 @@
     "ref": "2 Chronicles 30:2-15",
     "book": "2 Chronicles",
     "cat": "law-worship",
-    "diff": 4
+    "diff": 5
   },
   {
     "id": "2ch-015",
@@ -2070,7 +2070,7 @@
     "ref": "2 Chronicles 33:11-12",
     "book": "2 Chronicles",
     "cat": "places",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "2ch-016",
@@ -2084,7 +2084,7 @@
     "ref": "2 Chronicles 35:25",
     "book": "2 Chronicles",
     "cat": "people",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "2ch-017",
@@ -2098,7 +2098,7 @@
     "ref": "2 Chronicles 36:21",
     "book": "2 Chronicles",
     "cat": "numbers",
-    "diff": 3
+    "diff": 4
   },
   {
     "id": "2ch-018",
@@ -2112,6 +2112,6 @@
     "ref": "2 Chronicles 36:22-23",
     "book": "2 Chronicles",
     "cat": "structure",
-    "diff": 2
+    "diff": 3
   }
 ]

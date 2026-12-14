@@ -1,0 +1,185 @@
+[
+  {
+    "id": "isa-073",
+    "q": "\"The people who walked in darkness have seen a great\" what?",
+    "a": "Light",
+    "d": ["Star", "Fire", "King"],
+    "ref": "Isaiah 9:2",
+    "book": "Isaiah",
+    "cat": "sayings",
+    "diff": 1
+  },
+  {
+    "id": "isa-074",
+    "q": "In the words often read at Christmas, \"a child has been born for us, a\" what \"given to us\"?",
+    "a": "Son",
+    "d": ["King", "Savior", "Shepherd"],
+    "ref": "Isaiah 9:6",
+    "book": "Isaiah",
+    "cat": "sayings",
+    "diff": 1
+  },
+  {
+    "id": "isa-075",
+    "q": "What name did Isaiah say would be given to the son who was promised as a sign?",
+    "a": "Immanuel",
+    "d": ["Samuel", "Ishmael", "Ezekiel"],
+    "ref": "Isaiah 7:14",
+    "book": "Isaiah",
+    "cat": "people",
+    "diff": 1
+  },
+  {
+    "id": "isa-076",
+    "q": "Isaiah says that all of us have gone astray like which animals?",
+    "a": "Sheep",
+    "d": ["Goats", "Oxen", "Doves"],
+    "ref": "Isaiah 53:6",
+    "book": "Isaiah",
+    "cat": "objects",
+    "diff": 1
+  },
+  {
+    "id": "isa-077",
+    "q": "\"The wolf shall live with the lamb,\" says Isaiah, \"and a little child shall\" do what?",
+    "a": "Lead them",
+    "d": ["Feed them", "Name them", "Follow them"],
+    "ref": "Isaiah 11:6",
+    "book": "Isaiah",
+    "cat": "sayings",
+    "diff": 1
+  },
+  {
+    "id": "jer-070",
+    "q": "God told Jeremiah, \"I appointed you\" to be what \"to the nations\"?",
+    "a": "A prophet",
+    "d": ["A king", "A judge", "A shepherd"],
+    "ref": "Jeremiah 1:5",
+    "book": "Jeremiah",
+    "cat": "people",
+    "diff": 1
+  },
+  {
+    "id": "jer-071",
+    "q": "At the potter's house, Jeremiah heard that Israel is in God's hand like what in the potter's hand?",
+    "a": "Clay",
+    "d": ["Water", "Stone", "Dust"],
+    "ref": "Jeremiah 18:6",
+    "book": "Jeremiah",
+    "cat": "objects",
+    "diff": 1
+  },
+  {
+    "id": "jer-072",
+    "q": "\"For surely I know the plans I have for you,\" says the Lord, \"to give you a future with\" what?",
+    "a": "Hope",
+    "d": ["Peace", "Joy", "Rest"],
+    "ref": "Jeremiah 29:11",
+    "book": "Jeremiah",
+    "cat": "sayings",
+    "diff": 1,
+    "note": "The words come from a letter Jeremiah sent to the exiles in Babylon."
+  },
+  {
+    "id": "lam-017",
+    "q": "Complete the line from Lamentations that became a well-known hymn: \"great is your\" what?",
+    "a": "Faithfulness",
+    "d": ["Kindness", "Goodness", "Holiness"],
+    "ref": "Lamentations 3:23",
+    "book": "Lamentations",
+    "cat": "sayings",
+    "diff": 1
+  },
+  {
+    "id": "eze-057",
+    "q": "Which prophet's book tells of a vision of a valley full of dry bones?",
+    "a": "Ezekiel",
+    "d": ["Isaiah", "Jeremiah", "Daniel"],
+    "ref": "Ezekiel 37:1-2",
+    "book": "Ezekiel",
+    "cat": "structure",
+    "diff": 1
+  },
+  {
+    "id": "eze-058",
+    "q": "What happened to the dry bones in the valley after the prophet spoke to them as God commanded?",
+    "a": "They came to life",
+    "d": ["They turned to dust", "They were buried", "They were burned"],
+    "ref": "Ezekiel 37:7-10",
+    "book": "Ezekiel",
+    "cat": "events",
+    "diff": 1,
+    "note": "The bones came together, were covered with flesh and skin, and then received breath."
+  },
+  {
+    "id": "dan-049",
+    "q": "To what land was Daniel taken from Jerusalem as a young man?",
+    "a": "Babylon",
+    "d": ["Egypt", "Assyria", "Persia"],
+    "ref": "Daniel 1:1-6",
+    "book": "Daniel",
+    "cat": "places",
+    "diff": 1
+  },
+  {
+    "id": "dan-050",
+    "q": "Which king had troubling dreams that Daniel interpreted for him?",
+    "a": "Nebuchadnezzar",
+    "d": ["Darius", "Cyrus", "Pharaoh"],
+    "ref": "Daniel 2:1",
+    "book": "Daniel",
+    "cat": "people",
+    "diff": 1
+  },
+  {
+    "id": "dan-051",
+    "q": "In the book of Daniel, what did the king set up and command all peoples to fall down and worship?",
+    "a": "A golden statue",
+    "d": ["A golden calf", "A bronze serpent", "A stone altar"],
+    "ref": "Daniel 3:1-5",
+    "book": "Daniel",
+    "cat": "objects",
+    "diff": 1
+  },
+  {
+    "id": "dan-052",
+    "q": "Daniel's three friends are remembered as Shadrach, Meshach and who?",
+    "a": "Abednego",
+    "d": ["Belshazzar", "Belteshazzar", "Mordecai"],
+    "ref": "Daniel 3:12",
+    "book": "Daniel",
+    "cat": "people",
+    "diff": 1
+  },
+  {
+    "id": "dan-053",
+    "q": "Into what were Daniel's three friends thrown for refusing to bow down?",
+    "a": "A fiery furnace",
+    "d": ["A den of lions", "A deep cistern", "A prison cell"],
+    "ref": "Daniel 3:19-23",
+    "book": "Daniel",
+    "cat": "events",
+    "diff": 1
+  },
+  {
+    "id": "dan-054",
+    "q": "Why was Daniel thrown into the den of lions?",
+    "a": "He prayed to his God",
+    "d": ["He refused the king's food", "He would not bow to a statue", "He misread the king's dream"],
+    "ref": "Daniel 6:10-16",
+    "book": "Daniel",
+    "cat": "events",
+    "diff": 1,
+    "note": "A royal decree had forbidden prayer to anyone but the king."
+  },
+  {
+    "id": "dan-055",
+    "q": "Who told the king the meaning of the writing on the wall?",
+    "a": "Daniel",
+    "d": ["Joseph", "Ezekiel", "Mordecai"],
+    "ref": "Daniel 5:17-28",
+    "book": "Daniel",
+    "cat": "people",
+    "diff": 1
+  }
+]
