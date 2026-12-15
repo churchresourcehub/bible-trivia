@@ -919,7 +919,15 @@ VIEWS.fourfold = (mode) => {
           h('button', { class: 'btn', onclick: () => { tiles = shuffle(tiles); draw(); } }, 'Shuffle'),
           h('button', { class: 'btn', disabled: !sel.size, onclick: () => { sel.clear(); draw(); } }, 'Clear'),
           h('button', { class: 'btn primary', disabled: sel.size !== 4, onclick: submit }, 'Submit')));
+    fit();
   };
+  // Each tile starts at the large size and steps down only as far as its own words need to fit.
+  const fit = () => st.host.querySelectorAll('.tile').forEach((el) => {
+    let fs = 19;
+    el.style.fontSize = fs + 'px';
+    while (fs > 11 && (el.scrollWidth > el.clientWidth || el.scrollHeight > el.clientHeight)) { fs -= 0.5; el.style.fontSize = fs + 'px'; }
+    if (el.scrollWidth > el.clientWidth) el.style.overflowWrap = 'anywhere';
+  });
   const finish = (won) => { F.over = true; F.won = won; bump('ffPlayed'); if (won) { bump('ffWon'); S.xp += 40; save(); sfx.win(); confetti(); } };
   const submit = () => {
     const picks = [...sel]; const counts = [0, 0, 0, 0];
